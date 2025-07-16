@@ -2,11 +2,14 @@ import { herbs } from '@/lib/herbs';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ArrowLeft, Beaker, Droplets, Leaf, TreePine } from 'lucide-react';
+import { ArrowLeft, Beaker, Droplets, Leaf, TreePine, TriangleAlert } from 'lucide-react';
+import { HerbDisclaimer } from '@/components/herb-disclaimer';
+import React from 'react';
+import { ClientOnly } from '@/components/client-only';
 
 function EyeIcon() {
   return (
-     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6 text-[#C72C6B]"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6 text-[#C72C6B]"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
   );
 }
 
@@ -24,7 +27,7 @@ export default async function HerbPage({ params }: { params: { slug: string } })
   }
 
   return (
-    <div className="animate-fade-in bg-background min-h-screen">
+    <div className="bg-background min-h-screen">
        <header className="py-6">
         <div className="container mx-auto text-center">
             <h1 className="font-headline text-4xl text-primary flex items-center justify-center gap-3">
@@ -35,7 +38,7 @@ export default async function HerbPage({ params }: { params: { slug: string } })
 
       <main className="container mx-auto px-4 pb-12 font-body">
          <div className="mb-8">
-          <Link href="/" className="inline-flex items-center gap-2 text-primary hover:underline transition-all hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-md">
+          <Link href="/plantas" className="inline-flex items-center gap-2 text-primary hover:underline transition-all hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-md">
             <ArrowLeft size={16} />
             Voltar para a Biblioteca
           </Link>
@@ -48,6 +51,12 @@ export default async function HerbPage({ params }: { params: { slug: string } })
                   <h1 className="font-headline text-4xl lg:text-5xl text-[#C72C6B] mb-1">{herb.name}</h1>
                   <p className="text-lg text-[#C72C6B]/80 italic mb-3">({herb.scientificName})</p>
                   <p className="text-muted-foreground text-lg">{herb.subtitle}</p>
+              </div>
+              
+              <div className="mb-12">
+                <ClientOnly>
+                    <HerbDisclaimer herb={herb} />
+                </ClientOnly>
               </div>
 
               <div className="grid md:grid-cols-3 gap-8">

@@ -291,5 +291,26 @@ export const recipes: Recipe[] = [
             ],
             bestTime: 'Banhos noturnos para relaxamento.'
         }
+    },
+    {
+        key: 'melissa',
+        title: 'Sabonete Calmante de Melissa',
+        herb: 'Melissa',
+        description: 'Para acalmar a pele, o coração e a mente',
+        color: '#a7f3d0',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de melissa', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de melissa ou lavanda', amount: '3-5 gotas' },
+            { name: 'Pétalas de rosa branca (opcional)', amount: 'uma pitada' }
+        ],
+        indications: {
+            idealFor: [
+                'Uso noturno para relaxar antes de dormir',
+                'Peles reativas, tensas ou inflamadas por estresse',
+                'Rituais de autocuidado, luto ou recuperação emocional',
+            ],
+            bestTime: 'Banhos noturnos para paz e tranquilidade.'
+        }
     }
 ];

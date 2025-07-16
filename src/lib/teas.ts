@@ -364,5 +364,32 @@ export const teas: Tea[] = [
             title: 'Cuidados Importantes',
             points: ['Evitar excesso em gestantes ou quem tem histórico de doenças hormônio-dependentes.']
         }
+    },
+    {
+        key: 'melissa',
+        title: 'Chá de Melissa',
+        subtitle: 'O Guardião do Coração Calmo',
+        description: 'Para ansiedade, sono e equilíbrio emocional',
+        canDrink: 'Sim, é um dos chás mais seguros e eficazes para ansiedade leve. Pode ser usado por crianças, idosos e gestantes (com moderação).',
+        whoShouldNot: [
+            'Pessoas que usam antidepressivos ou hipotensores (usar com moderação e orientação)',
+        ],
+        benefits: [
+            { icon: '😴', title: 'Indutor do Sono', text: 'Promove um sono natural e reparador, sem sonolência residual.' },
+            { icon: '💖', title: 'Calmante Cardíaco', text: 'Alivia palpitações e taquicardia de origem nervosa.' },
+            { icon: '🧠', title: 'Ansiolítico Suave', text: 'Reduz a agitação mental, angústia e tensão.' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '1 colher de sopa de folhas secas ou frescas' },
+                { icon: '💧', text: '200 ml de água fervente' },
+                { icon: '⏰', text: 'Deixar em infusão por 5-10 minutos, com a xícara tampada' },
+                { icon: '☕', text: 'Beber de 1 a 3 vezes ao dia, especialmente à noite.' }
+            ],
+            tip: {
+                title: 'Elixir do Sono da Alma',
+                text: 'Combine com camomila e um toque de erva-doce para um efeito relaxante potencializado.'
+            }
+        }
     }
 ];

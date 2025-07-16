@@ -412,5 +412,33 @@ export const herbs: Herb[] = [
         description: 'Ferva 1L de água com 1 colher de sopa de sementes. Coe e jogue do pescoço para baixo com intenção de reconectar-se ao prazer da vida e ao afeto. Ideal para reaproximar casais.',
     },
     pregnancyWarning: 'Evitar excesso em gestantes ou quem tem histórico de doenças hormônio-dependentes.',
+  },
+  {
+    id: 14,
+    slug: 'melissa',
+    name: 'Melissa',
+    icon: '✨',
+    scientificName: 'Melissa officinalis',
+    subtitle: 'A Guardiã do Coração Calmo, do Sono e da Intuição Suave',
+    color: '#a7f3d0', // very light, calming green
+    activePrinciples: [
+      { name: 'Citral e citronelal', description: 'calmantes, relaxantes musculares' },
+      { name: 'Flavonoides', description: 'antioxidantes, protetores cardíacos' },
+      { name: 'Ácido rosmarínico', description: 'ansiolítico natural, neuroprotetor' },
+      { name: 'Óleo essencial', description: 'suave, equilibrante, antidepressivo leve' },
+    ],
+    therapeuticUses: {
+      nervousSystem: ['Alivia ansiedade, estresse e agitação mental', 'Induz ao sono natural, sem dependência', 'Reduz sintomas de TPM emocional e irritabilidade'],
+      circulatorySystem: ['Regula batimentos cardíacos acelerados por nervosismo', 'Acalma palpitações leves', 'Pode ajudar em hipertensão leve de origem emocional'],
+      digestiveSystem: ['Alivia má digestão ligada ao estresse', 'Reduz gases e cólicas intestinais', 'Relaxa o corpo e as vísceras (efeito antiespasmódico)'],
+    },
+    spiritualUses: {
+      emotionalHealing: ['Curar corações magoados ou em luto', 'Acalmar casas tensas ou com conflitos familiares', 'Abrir caminhos de amor suave e proteção de Vênus'],
+    },
+    ritual: {
+      title: 'Banho Ritual de Ternura',
+      description: 'Ferva 1L de água. Junte 2 colheres de folhas de melissa, 1 rosa branca e 1 pitada de açúcar cristal. Abafe, coe e tome o banho do pescoço para baixo à noite.',
+    },
+    specialWarning: 'Evitar uso excessivo com antidepressivos ou hipotensores.',
   }
 ];

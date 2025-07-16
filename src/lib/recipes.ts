@@ -377,5 +377,26 @@ export const recipes: Recipe[] = [
             bestTime: 'Uso pontual para limpeza pesada, preferencialmente à noite.'
         },
         warning: 'Uso exclusivamente EXTERNO. A guiné é uma planta de poder e deve ser usada com respeito e intenção clara.'
+    },
+    {
+        key: 'guaco',
+        title: 'Sabonete do Descarrego do Pulmão',
+        herb: 'Guaco',
+        description: 'Para liberar emoções guardadas no peito e auxiliar na respiração',
+        color: '#34d399',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão concentrada de guaco', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de eucalipto ou hortelã', amount: '3 gotas' },
+            { name: 'Álcool de cereais', amount: '1 colher de sopa' }
+        ],
+        indications: {
+            idealFor: [
+                'Pessoas que guardam emoções no peito',
+                'Para quem sente dores nos ombros e tórax',
+                'Auxiliar em banhos para alívio de sintomas de gripe e resfriado'
+            ],
+            bestTime: 'Banhos noturnos para relaxar a respiração e liberar tensões.'
+        }
     }
 ];

@@ -451,5 +451,34 @@ export const teas: Tea[] = [
                 text: 'Não é um chá para o dia a dia. Use quando sentir necessidade de uma limpeza mais forte.'
             }
         }
+    },
+    {
+        key: 'guaco',
+        title: 'Chá de Guaco',
+        subtitle: 'O Xarope da Natureza',
+        description: 'Para tosse, gripe, asma, bronquite e congestão.',
+        canDrink: 'Sim, é um dos chás mais eficazes para o sistema respiratório. Uso moderado e em ciclos.',
+        whoShouldNot: [
+            'Gestantes',
+            'Pessoas com problemas hepáticos ou que usam anticoagulantes',
+            'Hemofílicos'
+        ],
+        benefits: [
+            { icon: '💨', title: 'Expectorante e Broncodilatador', text: 'Alivia a tosse e ajuda a soltar o catarro, abrindo as vias aéreas.' },
+            { icon: '🌡️', title: 'Anti-inflamatório', text: 'Reduz a inflamação de gripes e resfriados.' },
+            { icon: '🐍', title: 'Liberação Emocional', text: 'Ajuda a liberar tristezas e mágoas guardadas no peito.' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '1 colher de sopa de folhas frescas ou secas' },
+                { icon: '💧', text: '250 ml de água fervente' },
+                { icon: '⏰', text: 'Infusão por 10 minutos, tampado' },
+                { icon: '☕', text: 'Coar e beber até 2 xícaras por dia, por no máximo 10 dias.' }
+            ],
+            tip: {
+                title: 'Uso em Ciclos',
+                text: 'Use por 7 a 10 dias e faça uma pausa. Não é para uso contínuo.'
+            }
+        }
     }
 ];

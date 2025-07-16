@@ -48,6 +48,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'melissa': 'bg-gradient-to-br from-emerald-50 to-teal-100 border-emerald-200',
         'boldo': 'bg-gradient-to-br from-green-100 to-lime-200 border-green-300',
         'guine': 'bg-gradient-to-br from-gray-800 to-gray-900 border-gray-700',
+        'guaco': 'bg-gradient-to-br from-emerald-50 to-teal-100 border-emerald-200',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
@@ -56,6 +57,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'amora': 'text-fuchsia-800', 'camomila': 'text-yellow-800', 'aranto': 'text-slate-800',
         'cravo': 'text-red-800', 'arruda': 'text-green-900', 'doce': 'text-lime-800',
         'melissa': 'text-emerald-800', 'boldo': 'text-green-900', 'guine': 'text-green-100',
+        'guaco': 'text-emerald-800',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
@@ -64,6 +66,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'amora': 'text-fuchsia-600', 'camomila': 'text-yellow-600', 'aranto': 'text-slate-600',
         'cravo': 'text-red-600', 'arruda': 'text-green-700', 'doce': 'text-lime-600',
         'melissa': 'text-emerald-600', 'boldo': 'text-green-700', 'guine': 'text-green-300',
+        'guaco': 'text-emerald-600',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';

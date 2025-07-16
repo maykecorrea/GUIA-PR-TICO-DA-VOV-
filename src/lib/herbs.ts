@@ -533,5 +533,33 @@ export const herbs: Herb[] = [
       description: 'Ferva um punhado de guiné em 1 litro de água. Coe e, após seu banho normal, derrame do pescoço para baixo com firme intenção de corte e libertação.'
     },
     specialWarning: 'Planta de uso exclusivamente EXTERNO. A ingestão é TÓXICA e só deve ser feita com acompanhamento profissional experiente. Evite o uso por muitos dias seguidos. Não indicada para gestantes ou pessoas em depressão profunda sem acompanhamento.',
+  },
+  {
+    id: 18,
+    slug: 'guaco',
+    name: 'Guaco',
+    icon: '🌿',
+    scientificName: 'Mikania glomerata',
+    subtitle: 'A Serpente Verde da Cura, do Alívio e da Respiração Sagrada',
+    color: '#34d399', 
+    activePrinciples: [
+      { name: 'Cumarina', description: 'relaxante brônquico e vasodilatador' },
+      { name: 'Ácido caurenoico', description: 'anti-inflamatório' },
+      { name: 'Taninos e flavonoides', description: 'ação mucolítica e expectorante' }
+    ],
+    therapeuticUses: {
+      respiratory: ['Alivia tosse, gripe, asma e bronquite', 'Dilui secreções e "abre o peito"', 'Age como um "óleo de desobstrução" do corpo'],
+      skin: ['Calmante para pele inflamada', 'Auxilia em coceiras alérgicas e dermatites de fundo emocional', 'Dor muscular (ação rubefaciente suave)'],
+      gynecological: ['Banho de assento suave para aliviar cólicas leves e tensão pré-menstrual']
+    },
+    spiritualUses: {
+      emotionalHealing: ['Abrir o coração fechado', 'Tirar mágoas e tristezas antigas', 'Ajudar a respirar após traumas, luto e rompimentos'],
+      associatedTo: ['Oxóssi (cura do mato)', 'Arcanjo Rafael (cura e expansão)', 'Serpente ancestral (sabedoria, respiração, renascimento)']
+    },
+    ritual: {
+      title: 'Defumação / Inalação Ritual',
+      description: 'Ferva folhas de guaco em água e inale o vapor com olhos fechados e respiração consciente. Use como um "respiro xamânico" em rituais ou antes de dormir.'
+    },
+    specialWarning: 'Não usar por mais de 10 dias seguidos. Proibido para hemofílicos, pessoas com problemas hepáticos ou que usam anticoagulantes. Não usar em gestantes.',
   }
 ];

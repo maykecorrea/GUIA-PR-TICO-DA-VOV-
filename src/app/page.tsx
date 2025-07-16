@@ -25,10 +25,8 @@ function JuremaIcon() {
 export default function Home() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <ClientOnly>
-        <Header />
-        <Nav />
-      </ClientOnly>
+      <Header />
+      <Nav />
       <main className="container mx-auto px-4 py-12" id="introducao">
         <div className="bg-white/70 backdrop-blur-sm rounded-2xl p-8 lg:p-12 shadow-sm border border-black/5"
              style={{backgroundImage: "url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d8f3dc' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E\")"}}>
@@ -72,26 +70,28 @@ export default function Home() {
 
         <section id="plantas" className="py-20">
             <h2 className="font-headline text-4xl text-primary mb-12 text-center">Nossa Biblioteca de Plantas</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-              {herbs.map((herb) => (
-                <Link href={`/herbs/${herb.slug}`} key={herb.id} className="group block" aria-label={`Ver detalhes de ${herb.name}`}>
-                  <div className="h-full overflow-hidden rounded-lg shadow-md transition-all duration-300 ease-in-out hover:shadow-2xl hover:-translate-y-2 border-transparent hover:border-primary/30 bg-card">
-                    <div className="relative aspect-[4/3] w-full">
-                      <img
-                        src={herb.image.url}
-                        alt={herb.name}
-                        data-ai-hint={herb.image.aiHint}
-                        className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
-                      />
+            <ClientOnly>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                {herbs.map((herb) => (
+                  <Link href={`/herbs/${herb.slug}`} key={herb.id} className="group block" aria-label={`Ver detalhes de ${herb.name}`}>
+                    <div className="h-full overflow-hidden rounded-lg shadow-md transition-all duration-300 ease-in-out hover:shadow-2xl hover:-translate-y-2 border-transparent hover:border-primary/30 bg-card">
+                      <div className="relative aspect-[4/3] w-full">
+                        <img
+                          src={herb.image.url}
+                          alt={herb.name}
+                          data-ai-hint={herb.image.aiHint}
+                          className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        />
+                      </div>
+                      <div className="p-4">
+                        <h3 className="font-headline text-2xl text-primary group-hover:text-accent transition-colors">{herb.name}</h3>
+                        <p className="font-body text-sm text-muted-foreground italic">{herb.scientificName}</p>
+                      </div>
                     </div>
-                    <div className="p-4">
-                      <h3 className="font-headline text-2xl text-primary group-hover:text-accent transition-colors">{herb.name}</h3>
-                      <p className="font-body text-sm text-muted-foreground italic">{herb.scientificName}</p>
-                    </div>
-                  </div>
-                </Link>
-              ))}
-            </div>
+                  </Link>
+                ))}
+              </div>
+            </ClientOnly>
         </section>
 
       </main>

@@ -39,6 +39,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'mangueira': 'bg-gradient-to-r from-yellow-50 to-orange-50 border-yellow-200',
     'louro': 'bg-gradient-to-r from-yellow-50 to-amber-50 border-amber-200',
     'oregano': 'bg-gradient-to-r from-amber-50 to-orange-100 border-amber-200',
+    'gengibre': 'bg-gradient-to-r from-orange-50 to-amber-100 border-orange-200',
   };
 
   const titleColors: { [key: string]: string } = {
@@ -51,7 +52,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'rosas': 'text-rose-800', 'artemisia': 'text-indigo-800', 'hibisco': 'text-rose-800',
     'canela': 'text-amber-800', 'cravo-da-india': 'text-red-800', 'erva-doce': 'text-lime-800',
     'copaiba': 'text-amber-800', 'anis-estrelado': 'text-indigo-800', 'mangueira': 'text-yellow-800',
-    'louro': 'text-amber-800', 'oregano': 'text-amber-800',
+    'louro': 'text-amber-800', 'oregano': 'text-amber-800', 'gengibre': 'text-orange-800',
   };
 
    const textColors: { [key: string]: string } = {
@@ -64,7 +65,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'rosas': 'text-rose-700', 'artemisia': 'text-indigo-700', 'hibisco': 'text-rose-700',
     'canela': 'text-amber-700', 'cravo-da-india': 'text-red-700', 'erva-doce': 'text-lime-700',
     'copaiba': 'text-amber-700', 'anis-estrelado': 'text-indigo-700', 'mangueira': 'text-yellow-700',
-    'louro': 'text-amber-700', 'oregano': 'text-amber-700',
+    'louro': 'text-amber-700', 'oregano': 'text-amber-700', 'gengibre': 'text-orange-700',
   };
 
    const stepColors: { [key: string]: string } = {
@@ -77,7 +78,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'rosas': 'bg-rose-500', 'artemisia': 'bg-indigo-500', 'hibisco': 'bg-rose-500',
     'canela': 'bg-amber-500', 'cravo-da-india': 'bg-red-500', 'erva-doce': 'bg-lime-500',
     'copaiba': 'bg-amber-500', 'anis-estrelado': 'bg-indigo-500', 'mangueira': 'bg-yellow-500',
-    'louro': 'bg-yellow-500', 'oregano': 'bg-amber-500',
+    'louro': 'bg-yellow-500', 'oregano': 'bg-amber-500', 'gengibre': 'bg-orange-500',
   };
   
   const colorKey = recipe.key;

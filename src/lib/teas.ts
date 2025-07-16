@@ -880,5 +880,29 @@ export const teas: Tea[] = [
                 'O óleo essencial é muito potente e deve ser usado com extrema cautela.'
             ]
         }
+    },
+    {
+        key: 'gengibre',
+        title: 'Chá de Gengibre',
+        subtitle: 'A Raiz do Fogo e do Movimento',
+        description: 'Para náuseas, gripes, inflamações e vitalidade.',
+        canDrink: 'Sim, é uma das formas mais populares e eficazes de uso.',
+        whoShouldNot: [
+            'Gestantes em excesso (pode estimular contrações).',
+            'Pessoas com hipertireoidismo severo ou gastrite aguda.',
+            'Evitar se estiver tomando anticoagulantes.'
+        ],
+        benefits: [
+            { icon: '🤢', title: 'Combate Náuseas', text: 'Eficaz contra enjoos de viagem, gravidez (com moderação) e digestivos.' },
+            { icon: '🌡️', title: 'Anti-inflamatório', text: 'Alivia dores de garganta, musculares e articulares.' },
+            { icon: '🔥', title: 'Termogênico', text: 'Aquece o corpo, acelera o metabolismo e fortalece a imunidade.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🫚', text: 'Fatie 2 a 3 rodelas finas de gengibre fresco' },
+                { icon: '💧', text: 'Ferva por 5 a 10 minutos em 300 ml de água' },
+                { icon: '🍯', text: 'Coe, adoce com mel se desejar, e tome quente.' }
+            ]
+        }
     }
 ];

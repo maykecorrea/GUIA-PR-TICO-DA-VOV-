@@ -681,5 +681,26 @@ export const recipes: Recipe[] = [
             bestTime: 'Uso pontual para limpezas energéticas ou tratamento de pele.'
         },
         warning: 'O óleo essencial de orégano é muito forte. Use extremamente diluído e faça um teste de toque antes.'
+    },
+    {
+        key: 'gengibre',
+        title: 'Sabonete Estimulante de Gengibre',
+        herb: 'Gengibre',
+        description: 'Para circulação, dores e vitalidade',
+        color: '#f97316',
+        ingredients: [
+            { name: 'Base glicerinada com argila vermelha', amount: '500g' },
+            { name: 'Infusão forte da raiz ralada', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de gengibre', amount: '5 gotas' },
+            { name: 'Óleo essencial de laranja doce (opcional)', amount: '5 gotas' },
+        ],
+        indications: {
+            idealFor: [
+                'Melhorar circulação, celulite e inchaços.',
+                'Revigorar corpo e mente, especialmente em manhãs frias.',
+                'Abrir o chakra raiz e estimular a força vital.',
+            ],
+            bestTime: 'Uso matinal ou antes de atividades físicas.'
+        }
     }
 ];

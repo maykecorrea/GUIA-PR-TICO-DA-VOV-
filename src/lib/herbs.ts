@@ -409,6 +409,7 @@ export const herbs: Herb[] = [
       digestiveSystem: ['Estimula os sucos digestivos', 'Alivia gases, náuseas e má digestão', 'Ajuda em casos de parasitas intestinais'],
       gynecological: ['Ameniza cólicas menstruais', 'Reativa a libido e a circulação pélvica', 'Estimula o útero energeticamente (com moderação)'],
       oralHealth: ['Anti-inflamatório e antisséptico para gengivas e aftas', 'Combate mau hálito e infecções leves na garganta'],
+      general: ['Combate fungos e bactérias, sendo útil para micoses (uso externo)']
     },
     spiritualUses: {
       personalPower: ['Ativação do fogo do plexo solar (autoconfiança)', 'Aumenta o magnetismo pessoal', 'Banimento e blindagem'],
@@ -418,7 +419,7 @@ export const herbs: Herb[] = [
       title: 'Banho Ritual de Poder Pessoal',
       description: 'Ferva 7 cravos em 1L de água (pode adicionar canela). Tome do pescoço para baixo com intenção de expulsar inveja e apatia, e firmar seu poder pessoal.',
     },
-    pregnancyWarning: 'Evitar o uso em gestantes. Usar com cautela em peles sensíveis.',
+    specialWarning: 'Evitar o uso em gestantes. Usar com cautela em peles sensíveis.'
   },
   {
     id: 13,
@@ -673,7 +674,7 @@ export const herbs: Herb[] = [
     subtitle: 'A Guardiã do Corpo Tropical, da Pele e do Espírito Vibrante',
     color: '#ef4444',
     activePrinciples: [
-      { name: 'Óleo essencial', description: 'antisséptico, antimicrobiano, repelente natural' },
+      { name: 'Óleo essencial (rico em sesquiterpenos)', description: 'antisséptico, antimicrobiano, repelente natural' },
       { name: 'Taninos', description: 'adstringentes, cicatrizantes' },
       { name: 'Flavonoides', description: 'antioxidantes, anti-inflamatórios' },
       { name: 'Ácido gálico e polifenóis', description: 'tonificantes e digestivos' }
@@ -681,9 +682,9 @@ export const herbs: Herb[] = [
     therapeuticUses: {
       skin: ['Combate oleosidade e acne', 'Trata feridas leves, picadas, inflamações cutâneas'],
       hair: ['Tônico capilar natural para brilho e força'],
-      general: ['Reduz febres leves', 'Alivia dores de cabeça e musculares'],
+      general: ['Reduz febres leves', 'Alivia dores de cabeça e musculares', 'Age como analgésico leve'],
       digestiveSystem: ['Combate infecções intestinais leves', 'Auxilia na digestão'],
-      urinarySystem: ['Auxilia em infecções urinárias leves']
+      urinarySystem: ['Auxilia em infecções urinárias leves'],
     },
     spiritualUses: {
       psychicProtection: ['Proteção contra inveja', 'Cansaço espiritual', 'Energia de doenças'],
@@ -692,7 +693,7 @@ export const herbs: Herb[] = [
     },
     ritual: {
       title: 'Banho Ritual de Proteção e Vigor',
-      description: 'Ferva 1L de água com folhas de pitanga e alecrim. Coe, deixe esfriar e jogue do pescoço para baixo ao entardecer, com a intenção de renovar suas energias e se proteger.'
+      description: 'Ferva 1L de água com folhas de pitanga e alecrim. Coe, deixe esfriar e jogue do pescoço para baixo ao entardecer, com a intenção de renovar suas energias e se proteger. Pode ser usado com um cristal verde ou citrino.'
     },
     pregnancyWarning: 'Evitar em grandes quantidades durante a gestação.',
   },
@@ -983,5 +984,33 @@ export const herbs: Herb[] = [
       description: 'Ferva 1L de água com um punhado de orégano seco. Coe e jogue do pescoço para baixo em Lua Minguante, com a intenção de cortar energias negativas e fortalecer seu poder pessoal.'
     },
     specialWarning: 'O óleo essencial de orégano é muito forte e deve ser usado diluído. Evitar em gestantes, casos de gastrite severa ou hipertensão não controlada.'
-  }
+  },
+  {
+    id: 34,
+    slug: 'gengibre',
+    name: 'Gengibre',
+    icon: '🫚',
+    scientificName: 'Zingiber officinale',
+    subtitle: 'A Raiz do Fogo, do Movimento e da Cura Profunda',
+    color: '#f97316',
+    activePrinciples: [
+      { name: 'Gingerol', description: 'anti-inflamatório, antioxidante, analgésico' },
+      { name: 'Shogaol', description: 'aquecedor, eficaz para náuseas e cólicas' },
+      { name: 'Óleos voláteis', description: 'estimulantes do sistema circulatório e digestivo' },
+      { name: 'Vitaminas B, C e minerais', description: 'fortalecem imunidade e metabolismo' }
+    ],
+    therapeuticUses: {
+      digestiveSystem: ['Alivia enjoo, refluxo, gases e má digestão', 'Estimula o apetite e a digestão de gorduras', 'Acelera o metabolismo'],
+      respiratory: ['Expectorante natural: dissolve muco e limpa pulmões', 'Alivia sintomas de gripes, resfriados, sinusite e dor de garganta', 'Fortalece as defesas do corpo'],
+      circulatorySystem: ['Ativa o sangue, aquece extremidades e reduz dores musculares', 'Melhora dores articulares e artrite'],
+    },
+    spiritualUses: {
+      energeticCleansing: ['Abridor de caminhos, limpando obstáculos e estagnações', 'Energizador de banhos de vitalidade e autoestima', 'Potencializador de outras ervas'],
+    },
+    ritual: {
+      title: 'Banho Ritual de Abertura de Caminhos',
+      description: 'Ferva 1 litro de água com 4 rodelas de gengibre. Coe e misture com folhas de louro ou alecrim. Jogar do pescoço para baixo pedindo abertura, ânimo e proteção.'
+    },
+    specialWarning: 'Contraindicado para gestantes em excesso, pessoas com hipertireoidismo severo ou gastrite aguda. Evitar se estiver tomando anticoagulantes.',
+  },
 ];

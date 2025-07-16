@@ -904,5 +904,30 @@ export const teas: Tea[] = [
                 { icon: '🍯', text: 'Coe, adoce com mel se desejar, e tome quente.' }
             ]
         }
-    }
+    },
+    {
+        key: 'peixinho',
+        title: 'Chá de Peixinho',
+        subtitle: 'A Planta que Cura e Alimenta',
+        description: 'Para suavizar mucosas, acalmar tosses e como anti-inflamatório leve.',
+        canDrink: 'Sim, pode-se fazer chá com as folhas frescas ou secas.',
+        whoShouldNot: [
+            'Evitar uso prolongado sem orientação.',
+            'Não indicado para gestantes ou lactantes em excesso.'
+        ],
+        benefits: [
+            { icon: '😮‍💨', title: 'Alívio Respiratório', text: 'Suaviza tosses secas, rouquidão e desinflama as vias aéreas.' },
+            { icon: '🩹', title: 'Calmante de Mucosas', text: 'Ajuda a acalmar boca, garganta e estômago.' },
+            { icon: '🌿', title: 'Anti-inflamatório Leve', text: 'Atua como um anti-inflamatório natural e suave.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🍃', text: '1 colher de sopa de folhas picadas' },
+                { icon: '💧', text: '250 ml de água' },
+                { icon: '🔥', text: 'Ferva por 5 minutos' },
+                { icon: '⏰', text: 'Deixe descansar tampado por 10 minutos' },
+                { icon: '☕', text: 'Coar e tomar até 2x ao dia.' }
+            ]
+        }
+    },
 ];

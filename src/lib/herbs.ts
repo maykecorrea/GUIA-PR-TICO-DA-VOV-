@@ -1013,4 +1013,32 @@ export const herbs: Herb[] = [
     },
     specialWarning: 'Contraindicado para gestantes em excesso, pessoas com hipertireoidismo severo ou gastrite aguda. Evitar se estiver tomando anticoagulantes.',
   },
+  {
+    id: 35,
+    slug: 'peixinho',
+    name: 'Peixinho',
+    icon: '🐟',
+    scientificName: 'Stachys byzantina',
+    subtitle: 'A Planta que Cura e Alimenta',
+    color: '#d1d5db',
+    activePrinciples: [
+      { name: 'Taninos', description: 'adstringente, cicatrizante' },
+      { name: 'Óleos essenciais e flavonoides', description: 'antioxidantes e anti-inflamatórios' },
+      { name: 'Mucilagens', description: 'suavizante para mucosas' },
+      { name: 'Fibras e minerais', description: 'uso alimentar' }
+    ],
+    therapeuticUses: {
+        skin: ['Cicatrizante para feridas, cortes e queimaduras leves', 'Alivia hemorroidas, dermatites e picadas de insetos'],
+        respiratory: ['Suaviza tosses secas e irritativas', 'Desinflama as vias respiratórias', 'Auxilia em casos leves de bronquite e rouquidão']
+    },
+    spiritualUses: {
+        emotionalHealing: ['Remove mágoas e ressentimentos antigos', 'Traz ternura e leveza emocional'],
+        psychicProtection: ['Proteção para o lar'],
+    },
+    ritual: {
+        title: 'Banho Espiritual de Leveza',
+        description: 'Faça uma infusão com 5 folhas em 1 litro de água. Espere amornar e jogue do pescoço para baixo, pedindo calma, carinho e cura, com o rezo: "Folha prata da paz, acalma meu ser e limpa minha pele e minha alma."'
+    },
+    pregnancyWarning: 'Evitar uso prolongado sem orientação. Não indicado para gestantes ou lactantes em excesso.'
+  },
 ];

@@ -702,5 +702,24 @@ export const recipes: Recipe[] = [
             ],
             bestTime: 'Uso matinal ou antes de atividades físicas.'
         }
-    }
+    },
+    {
+        key: 'peixinho',
+        title: 'Sabonete Suavizante de Peixinho',
+        herb: 'Peixinho',
+        description: 'Excelente para peles sensíveis, feridas ou inflamações leves',
+        color: '#d1d5db',
+        ingredients: [
+            { name: 'Base branca vegetal (glicerina ou leite de cabra)', amount: '500g' },
+            { name: 'Infusão de folhas de peixinho', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de lavanda, camomila ou tea tree', amount: '5-8 gotas' }
+        ],
+        indications: {
+            idealFor: [
+                'Peles sensíveis ou com coceiras e vermelhidão.',
+                'Uso como cicatrizante suave.',
+            ],
+            bestTime: 'Uso diário, especialmente para peles que precisam de cuidado extra.'
+        }
+    },
 ];

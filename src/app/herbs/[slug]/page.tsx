@@ -2,11 +2,11 @@ import { herbs } from '@/lib/herbs';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ArrowLeft, Beaker, Droplets, Heart, Leaf, Sparkles, TreePine } from 'lucide-react';
+import { ArrowLeft, Beaker, Droplets, Leaf, TreePine } from 'lucide-react';
 
 function EyeIcon() {
   return (
-     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6 text-primary"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6 text-[#C72C6B]"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
   );
 }
 
@@ -59,11 +59,11 @@ export default async function HerbPage({ params }: { params: { slug: string } })
                             Princípios Ativos
                         </CardTitle>
                     </CardHeader>
-                    <CardContent className="space-y-4">
+                    <CardContent className="space-y-4 text-[#C72C6B]/90">
                         <ul className="space-y-3">
                             {herb.activePrinciples.map((item, index) => (
-                                <li key={index} className="flex items-start gap-2">
-                                    <span className="text-[#C72C6B] mt-1">&#x2022;</span>
+                                <li key={index} className="flex items-start gap-3">
+                                    <span className="text-[#C72C6B] mt-1.5">&#x25CF;</span>
                                     <span><span className="font-semibold">{item.name}:</span> {item.description}</span>
                                 </li>
                             ))}
@@ -78,15 +78,15 @@ export default async function HerbPage({ params }: { params: { slug: string } })
                             Usos Terapêuticos
                         </CardTitle>
                     </CardHeader>
-                    <CardContent className="space-y-4">
+                    <CardContent className="space-y-4 text-[#C72C6B]/90">
                         <div>
-                            <h3 className="font-semibold text-primary mb-2">Uso Ginecológico:</h3>
+                            <h3 className="font-semibold text-[#C72C6B] mb-2">Uso Ginecológico:</h3>
                             <ul className="list-disc list-inside space-y-1">
                                 {herb.therapeuticUses.gynecological.map((item, index) => <li key={index}>{item}</li>)}
                             </ul>
                         </div>
                          <div>
-                            <h3 className="font-semibold text-primary mb-2">Para a Pele:</h3>
+                            <h3 className="font-semibold text-[#C72C6B] mb-2 mt-4">Para a Pele:</h3>
                             <ul className="list-disc list-inside space-y-1">
                                 {herb.therapeuticUses.skin.map((item, index) => <li key={index}>{item}</li>)}
                             </ul>
@@ -101,9 +101,9 @@ export default async function HerbPage({ params }: { params: { slug: string } })
                             Uso Espiritual
                         </CardTitle>
                     </CardHeader>
-                    <CardContent className="space-y-4">
+                    <CardContent className="space-y-4 text-[#C72C6B]/90">
                        <div>
-                            <h3 className="font-semibold text-primary mb-2">Limpeza Energética:</h3>
+                            <h3 className="font-semibold text-[#C72C6B] mb-2">Limpeza Energética:</h3>
                             <ul className="list-disc list-inside space-y-1">
                                 {herb.spiritualUses.energeticCleansing.map((item, index) => <li key={index}>{item}</li>)}
                             </ul>

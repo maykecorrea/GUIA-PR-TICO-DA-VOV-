@@ -2,15 +2,16 @@ import { herbs } from '@/lib/herbs';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ArrowLeft, Beaker, Droplets, Leaf, Sparkles, TreePine, Heart, BrainCircuit, HandHeart, Shield, TriangleAlert, Star } from 'lucide-react';
+import { ArrowLeft, Beaker, Droplets, Leaf, Sparkles, TreePine, Heart, BrainCircuit, HandHeart, Shield, TriangleAlert, Star, Wind } from 'lucide-react';
 import { HerbDisclaimer } from '@/components/herb-disclaimer';
 import React from 'react';
 import { ClientOnly } from '@/components/client-only';
 import { cn } from '@/lib/utils';
+import { Alert, AlertTitle, AlertDescription } from '@/components/ui/alert';
 
 function EyeIcon() {
   return (
-     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6 text-primary"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6 text-primary"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
   );
 }
 
@@ -40,7 +41,7 @@ export default async function HerbPage({ params }: { params: { slug: string } })
   }
 
   return (
-    <div className={cn("bg-background min-h-screen", herb.bgColor)}>
+    <div className={cn("min-h-screen", herb.bgColor)}>
        <header className="py-6">
         <div className="container mx-auto text-center">
             <h1 className="font-headline text-4xl text-primary flex items-center justify-center gap-3">
@@ -101,8 +102,16 @@ export default async function HerbPage({ params }: { params: { slug: string } })
                         </CardTitle>
                     </CardHeader>
                     <CardContent className="space-y-4 text-primary/90">
-                         {herb.therapeuticUses.nervousSystem && (
-                          <div>
+                        {herb.therapeuticUses.respiratory && (
+                            <div>
+                                <h3 className="font-semibold text-primary mb-2 flex items-center gap-2"><Wind size={16}/> Respiração e sinusite:</h3>
+                                <ul className="list-disc list-inside space-y-1">
+                                    {herb.therapeuticUses.respiratory.map((item, index) => <li key={index}>{item}</li>)}
+                                </ul>
+                            </div>
+                        )}
+                        {herb.therapeuticUses.nervousSystem && (
+                          <div className={cn(herb.therapeuticUses.respiratory && 'mt-4')}>
                               <h3 className="font-semibold text-primary mb-2">Sistema Nervoso:</h3>
                               <ul className="list-disc list-inside space-y-1">
                                   {herb.therapeuticUses.nervousSystem.map((item, index) => <li key={index}>{item}</li>)}
@@ -110,7 +119,7 @@ export default async function HerbPage({ params }: { params: { slug: string } })
                           </div>
                         )}
                         {herb.therapeuticUses.emotionalSystem && (
-                          <div>
+                          <div className="mt-4">
                               <h3 className="font-semibold text-primary mb-2">Sistema Emocional:</h3>
                               <ul className="list-disc list-inside space-y-1">
                                   {herb.therapeuticUses.emotionalSystem.map((item, index) => <li key={index}>{item}</li>)}
@@ -160,6 +169,22 @@ export default async function HerbPage({ params }: { params: { slug: string } })
                         </CardTitle>
                     </CardHeader>
                     <CardContent className="space-y-4 text-primary/90">
+                        {herb.spiritualUses.clarityAndProtection && (
+                           <div>
+                                <h3 className="font-semibold text-primary mb-2">Planta de clareza e proteção:</h3>
+                                <ul className="list-disc list-inside space-y-1">
+                                    {herb.spiritualUses.clarityAndProtection.map((item, index) => <li key={index}>{item}</li>)}
+                                </ul>
+                            </div>
+                        )}
+                        {herb.spiritualUses.associatedTo && (
+                           <div className="mt-4">
+                                <h3 className="font-semibold text-primary mb-2">Associada a:</h3>
+                                <ul className="list-disc list-inside space-y-1">
+                                    {herb.spiritualUses.associatedTo.map((item, index) => <li key={index}>{item}</li>)}
+                                </ul>
+                            </div>
+                        )}
                        {herb.spiritualUses.energeticCleansing && (
                        <div>
                             <h3 className="font-semibold text-primary mb-2">Purificação Profunda:</h3>

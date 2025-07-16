@@ -17,6 +17,7 @@ export interface Herb {
     nervousSystem?: string[];
     emotionalSystem?: string[];
     digestiveSystem?: string[];
+    respiratory?: string[];
   };
   spiritualUses: {
     energeticCleansing?: string[];
@@ -24,6 +25,8 @@ export interface Herb {
     solarPlant?: string[];
     psychicProtection?: string[];
     emotionalHealing?: string[];
+    clarityAndProtection?: string[];
+    associatedTo?: string[];
   };
   ritual?: {
     title: string;
@@ -231,5 +234,52 @@ export const herbs: Herb[] = [
       description: 'Ferva um punhado de folhas em 1 litro de água, coe e espere esfriar. Após banho higiênico, derrame do coração para baixo mentalizando cura emocional e selamento da aura. Ideal com pontos de Ogum ou Iansã.',
     },
     pregnancyWarning: 'Evitar em excesso durante a gravidez (internamente), pois estimula circulação pélvica.',
-  }
+  },
+  {
+    id: 5,
+    slug: 'hortela',
+    name: 'Hortelã',
+    scientificName: 'Mentha spp.',
+    subtitle: 'A Guardiã do Alento e da Liberdade Interna',
+    bgColor: 'bg-[#F0FFF4]',
+    image: {
+      url: 'https://placehold.co/600x450.png',
+      aiHint: 'mint leaf',
+    },
+    activePrinciples: [
+      { name: 'Mentol e mentona', description: 'ação refrescante, anestésica e antimicrobiana' },
+      { name: 'Flavonoides', description: 'antioxidantes e anti-inflamatórios' },
+      { name: 'Ácido rosmarínico', description: 'poderoso anti-histamínico natural' },
+      { name: 'Óleo essencial volátil', description: 'estimula sistema nervoso, pulmão e fígado' },
+    ],
+    therapeuticUses: {
+        respiratory: [
+            'Desobstrui as vias aéreas',
+            'Ajuda em gripes, tosses, congestão nasal',
+            'Pode ser usada em inalações ou compressas quentes no peito',
+        ],
+        digestiveSystem: [
+            'Estimula bile e sucos gástricos',
+            'Alivia enjoo, má digestão, gases e cólicas',
+            'Excelente pós-alimentação pesada ou TPM',
+        ],
+        nervousSystem: [
+            'Estimulante cerebral leve (melhora foco e atenção)',
+            'Alivia dores de cabeça de tensão',
+            'Refresca estados emocionais sufocantes',
+        ]
+    },
+    spiritualUses: {
+        clarityAndProtection: [
+            'Limpadora da mente e dos "pensamentos-espíritos"',
+            'Quebra ruminações, obsessões, palavras presas',
+            'Libertação energética',
+        ],
+        associatedTo: [
+            'Oxóssi (senhor do ar, da floresta e da inteligência)',
+            'Arcanjo Rafael (cura, respiração e sabedoria)',
+            'Elementais do ar (fadas, duendes, silfos)',
+        ],
+    },
+  },
 ];

@@ -748,5 +748,35 @@ export const herbs: Herb[] = [
       description: 'Infusão de 3 rosas (branca, vermelha e rosa) em 1L de água quente. Pode adicionar mel, anis-estrelado ou água de flor de laranjeira. Jogar do pescoço para baixo, de preferência em noite de Lua Cheia, mentalizando a frase: “Que o amor me envolva. Que minha alma floresça. Que minha beleza seja o espelho do meu coração.”'
     },
     specialWarning: 'Evitar uso de rosas não orgânicas para ingestão (chás) devido a agrotóxicos. Sempre use pétalas de procedência segura e comestível.',
+  },
+  {
+    id: 26,
+    slug: 'hibisco',
+    name: 'Hibisco',
+    icon: '🌺',
+    scientificName: 'Hibiscus sabdariffa',
+    subtitle: 'A Flor do Sangue Feminino, da Beleza e da Liberdade Sexual',
+    color: '#e11d48',
+    activePrinciples: [
+      { name: 'Ácidos orgânicos (málico, cítrico, hibísico)', description: 'diuréticos e desintoxicantes' },
+      { name: 'Antocianinas', description: 'antioxidantes, protetores vasculares e anti-inflamatórios' },
+      { name: 'Flavonoides', description: 'hepatoprotetores e circulatórios' },
+      { name: 'Vitamina C e mucilagens', description: 'imunomoduladores e emolientes' }
+    ],
+    therapeuticUses: {
+      gynecological: ['Regula o ciclo menstrual', 'Estimula menstruação ausente ou atrasada (uso moderado)', 'Alivia sintomas da TPM, como inchaço, irritação e dores abdominais'],
+      circulatorySystem: ['Reduz a pressão arterial naturalmente', 'Protege os vasos sanguíneos e regula o colesterol', 'Melhora a oxigenação do sangue'],
+      general: ['Forte ação diurética e depurativa', 'Auxilia na eliminação de toxinas e na perda de peso', 'Reduz inchaços e melhora circulação']
+    },
+    spiritualUses: {
+      personalPower: ['Aumentar magnetismo sexual saudável', 'Despertar feminilidade e amor próprio'],
+      emotionalHealing: ['Quebrar bloqueios emocionais no chakra sacral'],
+      cellularPurification: ['Ativar memórias uterinas ancestrais']
+    },
+    specialWarning: 'Evitar em gestantes, lactantes, pessoas com pressão muito baixa ou com anemia grave.',
+    ritual: {
+      title: 'Banho Ritual de Libertação e Sensualidade',
+      description: 'Faça uma infusão de hibisco, rosa vermelha e canela. Jogue do pescoço para baixo em rituais lunares (especialmente na Lua Cheia) para renascimento, sensualidade e libertação.'
+    }
   }
 ];

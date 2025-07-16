@@ -672,5 +672,42 @@ export const teas: Tea[] = [
                 'Certifique-se de que as rosas são de cultivo orgânico e próprias para consumo.',
             ]
         }
+    },
+    {
+        key: 'hibisco',
+        title: 'Chá de Hibisco',
+        subtitle: 'A Flor do Sangue Feminino e da Desintoxicação',
+        description: 'Para emagrecimento, TPM, pressão e saúde do fígado.',
+        canDrink: 'Sim, com moderação. É um chá forte e muito usado para detox e saúde feminina.',
+        whoShouldNot: [
+            'Gestantes e lactantes',
+            'Pessoas com pressão muito baixa',
+            'Pessoas com anemia grave',
+            'Uso contínuo sem pausas'
+        ],
+        benefits: [
+            { icon: '💧', title: 'Diurético e Detox', text: 'Auxilia no emagrecimento e na eliminação de toxinas.' },
+            { icon: '🩸', title: 'Alívio da TPM', text: 'Reduz inchaço, irritação e dores menstruais.' },
+            { icon: '💓', title: 'Saúde do Coração', text: 'Ajuda a reduzir a pressão arterial e a regular o colesterol.' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌺', text: '1 colher de sopa de cálices secos' },
+                { icon: '💧', text: '300 ml de água fervente' },
+                { icon: '⏰', text: 'Deixar em infusão por 5 a 10 minutos' },
+                { icon: '☕', text: 'Coar e beber até 2 xícaras por dia.' }
+            ],
+            tip: {
+                title: 'Uso Inteligente',
+                text: 'Tome longe das refeições principais para não atrapalhar a absorção de ferro.'
+            }
+        },
+        careWarning: {
+            title: 'Cuidados Importantes',
+            points: [
+                'É uma planta potente, não deve ser consumida indiscriminadamente.',
+                'Interfere na fertilidade feminina, evite se estiver tentando engravidar.',
+            ]
+        }
     }
 ];

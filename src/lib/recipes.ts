@@ -531,5 +531,26 @@ export const recipes: Recipe[] = [
             ],
             bestTime: 'Uso diário, especialmente em banhos rituais e de autocuidado.'
         }
+    },
+    {
+        key: 'hibisco',
+        title: 'Sabonete Floral da Desintoxicação',
+        herb: 'Hibisco',
+        description: 'Para sensualidade, beleza e amor-próprio',
+        color: '#e11d48',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão concentrada de hibisco seco', amount: '4 colheres (coada)' },
+            { name: 'Pó de hibisco (opcional)', amount: '1 colher de chá (esfoliante)' },
+            { name: 'Óleo essencial de ylang ylang ou rosa', amount: '5-8 gotas' }
+        ],
+        indications: {
+            idealFor: [
+                'Peles oleosas ou inflamadas',
+                'Rituais de autoamor e reconexão com a beleza selvagem',
+            ],
+            bestTime: 'Uso em rituais de autoamor ou quando desejar uma limpeza detox.'
+        },
+        warning: 'Testar em peles claras: o hibisco pode tingir a pele temporariamente.'
     }
 ];

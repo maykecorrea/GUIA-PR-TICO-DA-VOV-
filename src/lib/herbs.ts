@@ -4,11 +4,7 @@ export interface Herb {
   name: string;
   scientificName: string;
   subtitle: string;
-  bgColor: string;
-  image: {
-    url: string;
-    aiHint: string;
-  };
+  color: string;
   activePrinciples: { name: string; description: string }[];
   therapeuticUses: {
     gynecological?: string[];
@@ -33,6 +29,7 @@ export interface Herb {
     description: string;
   };
   pregnancyWarning?: string;
+  specialWarning?: string;
 }
 
 export const herbs: Herb[] = [
@@ -42,11 +39,7 @@ export const herbs: Herb[] = [
     name: 'Folha de Goiaba',
     scientificName: 'Psidium guajava',
     subtitle: 'A guardiã do útero e da pele feminina',
-    bgColor: 'bg-[#FDF6E3]',
-    image: {
-      url: 'https://placehold.co/600x450.png',
-      aiHint: 'guava leaf',
-    },
+    color: '#e53e5f',
     activePrinciples: [
       { name: 'Taninos', description: 'efeito adstringente e antimicrobiano' },
       { name: 'Flavonoides', description: 'ação antioxidante e cicatrizante' },
@@ -54,26 +47,11 @@ export const herbs: Herb[] = [
       { name: 'Ácido gálico', description: 'antisséptico natural' },
     ],
     therapeuticUses: {
-      gynecological: [
-        'Corrimentos vaginais',
-        'Candidíase',
-        'Coceiras e inflamações',
-        'Recuperação pós-parto',
-      ],
-      skin: [
-        'Tratamento de acnes',
-        'Coceiras e micoses',
-        'Equilibra oleosidade',
-      ],
+      gynecological: ['Corrimentos vaginais', 'Candidíase', 'Coceiras e inflamações', 'Recuperação pós-parto'],
+      skin: ['Tratamento de acnes', 'Coceiras e micoses', 'Equilibra oleosidade'],
     },
     spiritualUses: {
-      energeticCleansing: [
-        'Remove energias densas',
-        'Cura do útero e feminino',
-        'Reconexão com a terra',
-        'Rituais pós-menstruação',
-        'Reprograma memórias uterinas',
-      ],
+      energeticCleansing: ['Remove energias densas', 'Cura do útero e feminino', 'Reconexão com a terra', 'Rituais pós-menstruação', 'Reprograma memórias uterinas'],
     },
   },
   {
@@ -82,11 +60,7 @@ export const herbs: Herb[] = [
     name: 'Folha de Mamão',
     scientificName: 'Carica papaya',
     subtitle: 'O remédio da força vital, da desintoxicação e da reconstrução',
-    bgColor: 'bg-orange-50',
-    image: {
-      url: 'https://placehold.co/600x450.png',
-      aiHint: 'papaya leaf',
-    },
+    color: '#f97316',
     activePrinciples: [
       { name: 'Papaína e quimopapaína', description: 'enzimas digestivas potentes' },
       { name: 'Alcaloides (carpaína)', description: 'atua no sistema circulatório e parasitas' },
@@ -94,35 +68,15 @@ export const herbs: Herb[] = [
       { name: 'Antioxidantes, cálcio e vitamina C', description: 'alta concentração' },
     ],
     therapeuticUses: {
-      skin: [
-        'Dermatites e feridas',
-        'Micoses e coceiras crônicas',
-        'Psoríase e eczema',
-        'Renovação celular',
-      ],
-      gynecological: [
-        'Infecções fúngicas',
-        'Higienização profunda',
-        'Desinflamação energética',
-      ],
-      hair: [
-        'Antifúngico para couro cabeludo',
-        'Fortalecedor da raiz',
-      ],
+      skin: ['Dermatites e feridas', 'Micoses e coceiras crônicas', 'Psoríase e eczema', 'Renovação celular'],
+      gynecological: ['Infecções fúngicas', 'Higienização profunda', 'Desinflamação energética'],
+      hair: ['Antifúngico para couro cabeludo', 'Fortalecedor da raiz'],
     },
     spiritualUses: {
-      energeticCleansing: [
-        'Remove larvas astrais',
-        'Limpa obsessores',
-        '"Descama" traumas antigos',
-        'Pós-rituais espirituais',
-      ],
-      archetypes: [
-        'Oxóssi (cura natural)',
-        'Omolu/Obaluaié (regeneração)',
-        'Arcanjo Rafael (cura vibracional)',
-      ],
+      energeticCleansing: ['Remove larvas astrais', 'Limpa obsessores', '"Descama" traumas antigos', 'Pós-rituais espirituais'],
+      archetypes: ['Oxóssi (cura natural)', 'Omolu/Obaluaié (regeneração)', 'Arcanjo Rafael (cura vibracional)'],
     },
+    specialWarning: 'Não usar internamente sem orientação! A folha tem princípios ativos fortes que podem ser tóxicos em alta dose. Para uso interno, sempre com supervisão e em microdoses, pois o excesso sobrecarrega rins e fígado.'
   },
   {
     id: 3,
@@ -130,51 +84,22 @@ export const herbs: Herb[] = [
     name: 'Alecrim',
     scientificName: 'Rosmarinus officinalis',
     subtitle: 'O Guardião da Clareza, Alegria e Vitalidade',
-    bgColor: 'bg-blue-50',
-    image: {
-      url: 'https://placehold.co/600x450.png',
-      aiHint: 'rosemary herb',
-    },
+    color: '#3b82f6',
     activePrinciples: [
-        { name: 'Óleo essencial', description: 'rico em cineol, cânfora e pineno' },
-        { name: 'Ácidos fenólicos e flavonoides', description: 'antioxidantes potentes' },
-        { name: 'Taninos', description: 'ação anti-inflamatória e antibacteriana' },
-        { name: 'Compostos estimulantes', description: 'ativam circulação e sistema nervoso' },
+      { name: 'Óleo essencial', description: 'rico em cineol, cânfora e pineno' },
+      { name: 'Ácidos fenólicos e flavonoides', description: 'antioxidantes potentes' },
+      { name: 'Taninos', description: 'ação anti-inflamatória e antibacteriana' },
+      { name: 'Compostos estimulantes', description: 'ativam circulação e sistema nervoso' },
     ],
     therapeuticUses: {
-      nervousSystem: [
-        'Estimulante da memória e foco',
-        'Fadiga mental e depressão leve',
-        'TPM, ansiedade, esgotamento',
-        'Dores de cabeça emocionais',
-      ],
-      skin: [
-        'Tônico capilar estimulante',
-        'Reduz oleosidade e acne',
-        'Tônico facial refrescante',
-      ],
-       gynecological: [
-        'Equilibra útero (uso externo)',
-        'Melhora dores menstruais',
-        'Tonifica região pélvica',
-      ],
-      hair: [
-        'Tônico capilar estimulante',
-        'Reduz oleosidade e acne'
-      ],
+      nervousSystem: ['Estimulante da memória e foco', 'Fadiga mental e depressão leve', 'TPM, ansiedade, esgotamento', 'Dores de cabeça emocionais'],
+      skin: ['Tônico capilar estimulante', 'Reduz oleosidade e acne', 'Tônico facial refrescante'],
+      gynecological: ['Equilibra útero (uso externo)', 'Melhora dores menstruais', 'Tonifica região pélvica'],
+      hair: ['Tônico capilar estimulante', 'Reduz oleosidade e acne'],
     },
     spiritualUses: {
-      solarPlant: [
-        'Rompe demandas',
-        'Protege contra inveja',
-        '\"Acorda o espírito\"',
-        'Limpeza + ativação de aura',
-      ],
-      archetypes: [
-        'Sol (vitalidade)',
-        'Arcanjo Miguel (proteção)',
-        'Ogum (força e coragem)',
-      ],
+      solarPlant: ['Rompe demandas', 'Protege contra inveja', '"Acorda o espírito"', 'Limpeza + ativação de aura'],
+      archetypes: ['Sol (vitalidade)', 'Arcanjo Miguel (proteção)', 'Ogum (força e coragem)'],
     },
     ritual: {
       title: 'Ritual de Ativação',
@@ -187,11 +112,7 @@ export const herbs: Herb[] = [
     name: 'Manjericão Roxo',
     scientificName: 'Ocimum basilicum var. purpurascens',
     subtitle: 'A Planta da Nobreza Espiritual e da Proteção Profunda',
-    bgColor: 'bg-purple-50',
-    image: {
-      url: 'https://placehold.co/600x450.png',
-      aiHint: 'purple basil',
-    },
+    color: '#8b5cf6',
     activePrinciples: [
       { name: 'Óleos essenciais', description: 'eugenol, linalol, cineol (calmante e bactericida)' },
       { name: 'Antocianinas', description: 'pigmentos roxos com forte ação antioxidante' },
@@ -199,35 +120,13 @@ export const herbs: Herb[] = [
       { name: 'Compostos calmantes', description: 'equilibram sistema nervoso' },
     ],
     therapeuticUses: {
-      emotionalSystem: [
-        'Calmante suave natural',
-        'Alivia estresse e tristeza',
-        'TPM, luto, melancolia',
-        'Crises de pânico',
-      ],
-      skin: [
-        'Calmante para pele inflamada',
-        'Antisséptico natural',
-        'Ameniza coceiras alérgicas',
-      ],
-      digestiveSystem: [
-        'Alivia gases e cólicas',
-        'Acalma estômago nervoso',
-        'Estimula fígado suavemente',
-      ]
+      emotionalSystem: ['Calmante suave natural', 'Alivia estresse e tristeza', 'TPM, luto, melancolia', 'Crises de pânico'],
+      skin: ['Calmante para pele inflamada', 'Antisséptico natural', 'Ameniza coceiras alérgicas'],
+      digestiveSystem: ['Alivia gases e cólicas', 'Acalma estômago nervoso', 'Estimula fígado suavemente'],
     },
     spiritualUses: {
-      psychicProtection: [
-        'Limpeza de miasmas emocionais',
-        'Fechamento de aura',
-        'Fortalece campo energético',
-        'Proteção contra feitiços',
-      ],
-      emotionalHealing: [
-        'Pós-rompimentos amorosos',
-        'Reestrutura identidade espiritual',
-        'Cura traumas do coração',
-      ]
+      psychicProtection: ['Limpeza de miasmas emocionais', 'Fechamento de aura', 'Fortalece campo energético', 'Proteção contra feitiços'],
+      emotionalHealing: ['Pós-rompimentos amorosos', 'Reestrutura identidade espiritual', 'Cura traumas do coração'],
     },
     ritual: {
       title: 'Banho Ritual de Proteção',
@@ -241,11 +140,7 @@ export const herbs: Herb[] = [
     name: 'Hortelã',
     scientificName: 'Mentha spp.',
     subtitle: 'A Guardiã do Alento e da Liberdade Interna',
-    bgColor: 'bg-[#F0FFF4]',
-    image: {
-      url: 'https://placehold.co/600x450.png',
-      aiHint: 'mint leaf',
-    },
+    color: '#10b981',
     activePrinciples: [
       { name: 'Mentol e mentona', description: 'ação refrescante, anestésica e antimicrobiana' },
       { name: 'Flavonoides', description: 'antioxidantes e anti-inflamatórios' },
@@ -253,33 +148,13 @@ export const herbs: Herb[] = [
       { name: 'Óleo essencial volátil', description: 'estimula sistema nervoso, pulmão e fígado' },
     ],
     therapeuticUses: {
-        respiratory: [
-            'Desobstrui as vias aéreas',
-            'Ajuda em gripes, tosses, congestão nasal',
-            'Pode ser usada em inalações ou compressas quentes no peito',
-        ],
-        digestiveSystem: [
-            'Estimula bile e sucos gástricos',
-            'Alivia enjoo, má digestão, gases e cólicas',
-            'Excelente pós-alimentação pesada ou TPM',
-        ],
-        nervousSystem: [
-            'Estimulante cerebral leve (melhora foco e atenção)',
-            'Alivia dores de cabeça de tensão',
-            'Refresca estados emocionais sufocantes',
-        ]
+      respiratory: ['Desobstrui as vias aéreas', 'Ajuda em gripes, tosses, congestão nasal', 'Pode ser usada em inalações ou compressas quentes no peito'],
+      digestiveSystem: ['Estimula bile e sucos gástricos', 'Alivia enjoo, má digestão, gases e cólicas', 'Excelente pós-alimentação pesada ou TPM'],
+      nervousSystem: ['Estimulante cerebral leve (melhora foco e atenção)', 'Alivia dores de cabeça de tensão', 'Refresca estados emocionais sufocantes'],
     },
     spiritualUses: {
-        clarityAndProtection: [
-            'Limpadora da mente e dos "pensamentos-espíritos"',
-            'Quebra ruminações, obsessões, palavras presas',
-            'Libertação energética',
-        ],
-        associatedTo: [
-            'Oxóssi (senhor do ar, da floresta e da inteligência)',
-            'Arcanjo Rafael (cura, respiração e sabedoria)',
-            'Elementais do ar (fadas, duendes, silfos)',
-        ],
+      clarityAndProtection: ['Limpadora da mente e dos "pensamentos-espíritos"', 'Quebra ruminações, obsessões, palavras presas', 'Libertação energética'],
+      associatedTo: ['Oxóssi (senhor do ar, da floresta e da inteligência)', 'Arcanjo Rafael (cura, respiração e sabedoria)', 'Elementais do ar (fadas, duendes, silfos)'],
     },
-  },
+  }
 ];

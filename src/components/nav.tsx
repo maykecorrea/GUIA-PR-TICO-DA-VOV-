@@ -1,27 +1,33 @@
 "use client"
 import Link from 'next/link';
+import { cn } from '@/lib/utils';
 
-export function Nav() {
+export function Nav({ activePath }: { activePath?: string }) {
   const navItems = [
     { name: 'Introdução', href: '/' },
-    { name: 'Plantas Medicinais', href: '/#plantas' },
-    { name: 'Receitas de Sabonetes', href: '/#plantas' },
-    { name: 'Chás Medicinais', href: '#' },
+    { name: 'Plantas Medicinais', href: '/plantas' },
+    { name: 'Receitas de Sabonetes', href: '/receitas' },
+    { name: 'Chás Medicinais', href: '/chas' },
     { name: 'Dicas & Cuidados', href: '/dicas' },
   ];
 
   return (
-    <nav className="bg-primary shadow-md sticky top-0 z-10">
-      <div className="container mx-auto flex justify-center items-center py-3">
-        <ul className="flex items-center space-x-6">
+    <nav className="bg-primary text-primary-foreground sticky top-0 z-50">
+      <div className="max-w-6xl mx-auto px-6">
+        <div className="flex justify-center items-center space-x-1 md:space-x-6 py-2 md:py-4 overflow-x-auto">
           {navItems.map((item) => (
-            <li key={item.name}>
-              <Link href={item.href} className="px-4 py-2 text-sm font-medium rounded-md transition-colors duration-300 text-primary-foreground/80 hover:bg-primary-foreground/10 hover:text-white">
-                  {item.name}
-              </Link>
-            </li>
+            <Link key={item.name} href={item.href}>
+              <button 
+                className={cn(
+                  "nav-btn px-3 md:px-4 py-2 rounded-lg text-sm md:text-base hover:bg-green-600 transition-colors whitespace-nowrap",
+                  activePath === item.href ? "bg-green-600 text-white" : ""
+                )}
+              >
+                {item.name}
+              </button>
+            </Link>
           ))}
-        </ul>
+        </div>
       </div>
     </nav>
   );

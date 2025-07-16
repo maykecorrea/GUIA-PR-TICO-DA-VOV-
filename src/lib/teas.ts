@@ -1,0 +1,128 @@
+export interface Tea {
+    key: string;
+    title: string;
+    subtitle: string;
+    description: string;
+    canDrink?: string;
+    whoShouldNot?: string[];
+    benefits?: { icon: string; title: string; text: string }[];
+    preparation?: {
+        steps: { icon: string; text: string }[];
+        tip?: {
+            title: string;
+            text: string;
+        };
+    };
+    ritual?: {
+        title: string;
+        description: string;
+        steps: string[];
+        prayer: string;
+    };
+    criticalWarning?: {
+        title: string;
+        reasonTitle: string;
+        reasons: string[];
+    };
+    careWarning?: {
+        title: string;
+        points: string[];
+    };
+}
+
+export const teas: Tea[] = [
+    {
+        key: 'pinha',
+        title: 'Chá da Folha de Pinha',
+        subtitle: 'Uso Interno com Cuidado e Sabedoria',
+        description: 'Para purificação celular e espiritual profunda',
+        canDrink: 'Sim, o chá da folha de pinha pode ser tomado em doses leves, com orientação tradicional e consciência de seus princípios ativos — especialmente suas acetogeninas, que são potentes, citotóxicas (eliminam células disfuncionais) e exigem respeito na dosagem.',
+        whoShouldNot: [
+            'Gestantes e lactantes',
+            'Crianças pequenas (menores de 10 anos)',
+            'Pessoas em quimioterapia (sem acompanhamento médico)',
+            'Pessoas com pressão muito baixa ou fraqueza extrema'
+        ],
+        benefits: [
+            { icon: '🦠', title: 'Antitumoral leve', text: 'Pode auxiliar na prevenção ou suporte a tratamentos (com responsabilidade)' },
+            { icon: '🧬', title: 'Purificação uterina', text: 'Alivia cólicas, inflamações, corrimentos' },
+            { icon: '🌡️', title: 'Febres e gripes leves', text: 'Reduz toxinas e atua como antisséptico' },
+            { icon: '💨', title: 'Bronquite, catarro', text: 'Levemente expectorante e anti-inflamatório' },
+            { icon: '⚖️', title: 'Equilíbrio hormonal', text: 'Harmoniza o ciclo menstrual leve' },
+            { icon: '🔥', title: 'Descarrego espiritual', text: 'Limpa mágoas, parasitas energéticos e doenças simbólicas no sangue' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '3 a 5 folhas de pinha frescas ou secas' },
+                { icon: '💧', text: '500 ml de água' },
+                { icon: '🔥', text: 'Ferver a água, desligar o fogo' },
+                { icon: '⏰', text: 'Adicionar as folhas, tampar e deixar em infusão por 10 minutos' },
+                { icon: '☕', text: 'Coar e beber 1 xícara por dia, por no máximo 7 dias' }
+            ],
+            tip: {
+                title: 'Dica xamânica',
+                text: 'Tomar em jejum ou antes de dormir, com a intenção de "limpeza interna celular e emocional"'
+            }
+        },
+        criticalWarning: {
+            title: 'Nunca usar doses concentradas ou prolongadas',
+            reasonTitle: 'Por quê? Porque as acetogeninas:',
+            reasons: [
+                'Têm ação citotóxica real (matam células — inclusive boas se usadas em excesso)',
+                'Em grandes quantidades, sobrecarregam fígado, rins e sistema nervoso',
+                'São remédio forte, não uso diário'
+            ]
+        }
+    },
+    {
+        key: 'hortela',
+        title: 'Chá de Hortelã',
+        subtitle: 'A Guardiã do Alento, do Movimento e da Liberdade Interna',
+        description: 'Para digestão, respiração e clareza mental',
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '1 colher de sopa de folhas frescas ou secas' },
+                { icon: '💧', text: '250 ml de água fervente' },
+                { icon: '⏰', text: 'Tampar e deixar em infusão por 10 minutos' },
+                { icon: '☕', text: 'Beber morno, até 3 xícaras por dia' }
+            ]
+        },
+        careWarning: {
+            title: 'Cuidados Importantes',
+            points: ['Evitar excesso em casos de refluxo ácido severo, pois o mentol relaxa o esfíncter do estômago.', 'A hortelã é uma das melhores ervas para uso interno cotidiano - segura, eficaz e amplamente recomendada.']
+        }
+    },
+    {
+        key: 'alecrim',
+        title: 'Chá de Alecrim',
+        subtitle: 'O Guardião da Clareza, Alegria e Vitalidade',
+        description: 'Para memória, energia e proteção espiritual',
+        benefits: [
+            { icon: '💡', title: 'Estimulante da memória', text: 'Melhora foco, concentração e clareza mental' },
+            { icon: '⚡', title: 'Combate fadiga', text: 'Ideal para depressão leve e esgotamento' },
+            { icon: '🛡️', title: 'Proteção energética', text: 'Rompe demandas e protege contra inveja' },
+            { icon: '💪', title: 'Estimula circulação', text: 'Ativa sistema nervoso e vitalidade' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '1 colher de chá de alecrim seco ou 1 colher de sopa fresco' },
+                { icon: '💧', text: '250 ml de água fervente' },
+                { icon: '⏰', text: 'Infusão por 5-10 minutos (tampado)' },
+                { icon: '☕', text: 'Beber 1-2 xícaras por dia' }
+            ],
+            tip: {
+                title: 'Melhor horário',
+                text: 'Pela manhã ou início da tarde. Evitar à noite pois é estimulante.'
+            }
+        },
+        careWarning: {
+            title: 'Cuidados Importantes',
+            points: [
+                'Evitar à noite (pode causar insônia)',
+                'Não usar em excesso na gravidez',
+                'Pessoas hipertensas: usar com moderação',
+                'Não combinar com estimulantes em excesso'
+            ]
+        }
+    }
+];

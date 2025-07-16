@@ -1,0 +1,126 @@
+export interface Recipe {
+    key: string;
+    title: string;
+    herb: string;
+    description: string;
+    color: string;
+    ingredients: { name: string; amount: string }[];
+    steps?: string[];
+    indications?: {
+        idealFor: string[];
+        bestTime: string;
+    };
+    warning?: string;
+}
+
+export const recipes: Recipe[] = [
+    {
+        key: 'goiaba',
+        title: 'Sabonete Íntimo Feminino',
+        herb: 'Folha de Goiaba',
+        description: 'Para saúde íntima e problemas de pele',
+        color: '#ec4899',
+        ingredients: [
+            { name: 'Base de sabão neutro', amount: '500g' },
+            { name: 'Infusão de folha de goiaba', amount: '4-5 colheres (coada)' },
+            { name: 'Álcool de cereais', amount: '1 colher de sopa' },
+            { name: 'Óleo essencial', amount: '5-8 gotas (Tea Tree ou Lavanda)' }
+        ],
+        steps: [
+            'Prepare infusão forte com folhas de goiaba, ferva 10 min e coe bem',
+            'Derreta a base em banho-maria (60-70°C)',
+            'Incorpore infusão coada e álcool de cereais',
+            'Adicione óleo essencial, misture e despeje nas formas',
+            'Aguarde endurecer (3-4h) e cure por 24h'
+        ]
+    },
+    {
+        key: 'mamao',
+        title: 'Sabonete Detox Energético',
+        herb: 'Folha de Mamão',
+        description: 'Para purificação física e espiritual profunda',
+        color: '#f97316',
+        ingredients: [
+            { name: 'Base vegetal', amount: '500g (sem fragrâncias)' },
+            { name: 'Infusão de mamão', amount: '5 colheres (bem coada)' },
+            { name: 'Óleo essencial', amount: '6-8 gotas (Melaleuca/Cravo)' },
+            { name: 'Álcool de cereais', amount: '1 colher de sopa' },
+            { name: 'Própolis (opcional)', amount: '5-10 gotas' }
+        ],
+        steps: [
+            'Ferva folhas de mamão por 15 min, coe muito bem',
+            'Derreta base em temperatura baixa (60-65°C)',
+            'Incorpore infusão e álcool delicadamente',
+            'Adicione óleo essencial e própolis',
+            'Despeje nas formas e cure por 48h'
+        ],
+        warning: 'Apenas uso externo! Use do pescoço para baixo, evitando chakra coronário. Ideal para banhos pós-rituais espirituais.'
+    },
+    {
+        key: 'alecrim',
+        title: 'Sabonete Energizante Matinal',
+        herb: 'Alecrim',
+        description: 'Para vitalidade, clareza mental e proteção',
+        color: '#3b82f6',
+        ingredients: [
+            { name: 'Base glicerinada', amount: '500g' },
+            { name: 'Infusão de alecrim fresco', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de alecrim', amount: '5 gotas por 100g' },
+            { name: 'Álcool de cereais', amount: '1 colher de sopa' },
+            { name: 'Sinergia opcional', amount: 'hortelã, lavanda ou sálvia' }
+        ],
+        indications: {
+            idealFor: [
+                'Depressão e fadiga crônica',
+                'Falta de libido',
+                'Tristeza sem explicação',
+                'Necessidade de proteção energética'
+            ],
+            bestTime: 'Banhos matinais para ativação da energia vital'
+        }
+    },
+    {
+        key: 'manjericao',
+        title: 'Sabonete de Cura Emocional',
+        herb: 'Manjericão Roxo',
+        description: 'Para proteção psíquica e cura do coração',
+        color: '#8b5cf6',
+        ingredients: [
+            { name: 'Base vegetal', amount: '500g' },
+            { name: 'Infusão de folha roxa', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial', amount: '4-6 gotas (lavanda/manjericão-doce)' },
+            { name: 'Álcool de cereais', amount: '1 colher de sopa' },
+            { name: 'Argila roxa/rosa (opcional)', amount: '1 colher de chá' }
+        ],
+        steps: [
+            'Prepare a infusão forte de manjericão e coe bem.',
+            'Derreta a base de sabão em banho-maria, sem deixar ferver.',
+            'Adicione a argila (se usar) e misture até dissolver.',
+            'Incorpore a infusão e o álcool de cereais.',
+            'Retire do fogo, adicione o óleo essencial e misture.',
+            'Despeje nas formas e cure por 24-48 horas.'
+        ]
+    },
+    {
+        key: 'hortela',
+        title: 'Sabonete Refrescante',
+        herb: 'Hortelã',
+        description: 'Para clareza mental e frescor energético',
+        color: '#10b981',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de hortelã fresca', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de hortelã-pimenta', amount: '5-10 gotas' },
+            { name: 'Álcool de cereais', amount: '1 colher de sopa' },
+            { name: 'Argila verde (opcional)', amount: '1 colher de chá' }
+        ],
+        steps: [
+            'Faça uma infusão bem forte com a hortelã e coe.',
+            'Derreta a base glicerinada em banho-maria.',
+            'Se for usar, misture a argila verde na base derretida.',
+            'Adicione a infusão de hortelã e o álcool de cereais.',
+            'Retire do fogo e acrescente o óleo essencial.',
+            'Despeje nas formas e aguarde a cura.'
+        ]
+    }
+];

@@ -1,0 +1,136 @@
+import { Header } from '@/components/header';
+import { Nav } from '@/components/nav';
+import { teas, Tea } from '@/lib/teas';
+
+function TeaCard({ tea }: { tea: Tea }) {
+  const cardColors: { [key: string]: string } = {
+    'pinha': 'bg-gradient-to-r from-green-50 to-emerald-50 border-green-200',
+    'hortela': 'bg-gradient-to-r from-mint-50 to-green-50 border-green-200',
+    'alecrim': 'bg-gradient-to-r from-blue-50 to-sky-50 border-blue-200',
+  };
+
+  const titleColors: { [key: string]: string } = {
+    'pinha': 'text-green-800',
+    'hortela': 'text-green-800',
+    'alecrim': 'text-blue-800',
+  };
+
+  const textColors: { [key: string]: string } = {
+    'pinha': 'text-green-700',
+    'hortela': 'text-green-700',
+    'alecrim': 'text-blue-700',
+  };
+
+  const colorKey = tea.key;
+
+  return (
+    <div className={`recipe-card p-8 rounded-2xl border-2 shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${cardColors[colorKey]}`}>
+      <div className="text-center mb-6">
+        <div className="text-5xl mb-4">🍵</div>
+        <h3 className={`text-3xl font-serif font-bold mb-2 ${titleColors[colorKey]}`}>{tea.title}</h3>
+        <h4 className={`text-2xl font-serif mb-3 ${textColors[colorKey]}`}>{tea.subtitle}</h4>
+        <p className={`text-lg ${textColors[colorKey]}`}>{tea.description}</p>
+      </div>
+
+      {tea.canDrink !== undefined && (
+        <div className="grid md:grid-cols-2 gap-8 mb-6">
+          <div className="bg-white p-6 rounded-xl shadow-sm">
+            <h4 className="text-xl font-semibold text-green-700 mb-4 flex items-center">
+              <span className="text-2xl mr-2">✅</span> Pode tomar o chá?
+            </h4>
+            <p className="text-gray-700 text-sm mb-4">{tea.canDrink}</p>
+            {tea.whoShouldNot && (
+              <div className="bg-red-50 p-4 rounded-lg border border-red-200">
+                <h5 className="font-semibold text-red-800 mb-2">⚠️ Quem não deve tomar:</h5>
+                <ul className="text-red-700 text-sm space-y-1">
+                  {tea.whoShouldNot.map((item, i) => <li key={i}>• {item}</li>)}
+                </ul>
+              </div>
+            )}
+          </div>
+          <div className="bg-white p-6 rounded-xl shadow-sm">
+            <h4 className="text-xl font-semibold text-green-700 mb-4 flex items-center">
+              <span className="text-2xl mr-2">💡</span> Para que serve?
+            </h4>
+            <div className="space-y-3 text-sm">
+              {tea.benefits?.map((benefit, i) => (
+                <div key={i} className="flex items-start">
+                  <span className="text-green-600 mr-2">{benefit.icon}</span>
+                  <div>
+                    <strong className={titleColors[colorKey]}>{benefit.title}:</strong>
+                    <span className="text-gray-700"> {benefit.text}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {tea.preparation && (
+        <div className="bg-emerald-50 border-l-4 border-emerald-400 p-6 rounded-r-lg mb-6">
+          <h4 className="text-xl font-semibold text-emerald-800 mb-4 flex items-center">
+            <span className="text-2xl mr-2">🍵</span> Como preparar?
+          </h4>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div>
+              <h5 className="font-semibold text-emerald-700 mb-3">Receita tradicional segura:</h5>
+              <ul className="space-y-2 text-sm text-emerald-800">
+                {tea.preparation.steps.map((step, i) => (
+                  <li key={i} className="flex items-center"><span className="mr-2">{step.icon}</span> {step.text}</li>
+                ))}
+              </ul>
+            </div>
+            {tea.preparation.tip && (
+              <div>
+                <div className="bg-yellow-50 p-4 rounded-lg border border-yellow-200">
+                  <h6 className="font-semibold text-yellow-800 mb-2">{tea.preparation.tip.title}:</h6>
+                  <p className="text-yellow-700 text-sm">{tea.preparation.tip.text}</p>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+
+      {tea.criticalWarning && (
+        <div className="bg-red-50 border-l-4 border-red-500 p-6 rounded-r-lg mb-6">
+            <h4 className="text-xl font-semibold text-red-800 mb-4 flex items-center">
+                <span className="text-2xl mr-2">☠️</span> {tea.criticalWarning.title}
+            </h4>
+            <div className="space-y-3 text-sm text-red-700">
+                <p><strong>{tea.criticalWarning.reasonTitle}</strong></p>
+                <ul className="ml-4 space-y-1">
+                    {tea.criticalWarning.reasons.map((reason, i) => <li key={i}>• {reason}</li>)}
+                </ul>
+            </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+
+export default function ChasPage() {
+  return (
+    <>
+      <Header />
+      <Nav activePath="/chas"/>
+      <main className="max-w-6xl mx-auto px-6 py-8">
+        <section id="teas" className="section-content active">
+            <div className="bg-white rounded-2xl shadow-xl p-8 mb-8">
+                <h2 className="text-3xl font-serif font-bold text-green-800 mb-8 text-center">
+                    🍵 Chás Medicinais Sagrados
+                </h2>
+                
+                <div className="space-y-8">
+                    {teas.map(tea => (
+                        <TeaCard key={tea.key} tea={tea} />
+                    ))}
+                </div>
+            </div>
+        </section>
+      </main>
+    </>
+  );
+}

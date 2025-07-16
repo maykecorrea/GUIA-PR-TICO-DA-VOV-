@@ -1,8 +1,13 @@
+
+"use client";
+
+import { useState, useEffect } from 'react';
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { herbs, Herb } from '@/lib/herbs';
-import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart, Bone, HeartPulse, ShieldCheck, Footprints, Droplet, Sprout, Milestone, Dna, TestTube2, Gem, Thermometer, Moon } from 'lucide-react';
+import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart, Bone, HeartPulse, ShieldCheck, Footprints, Droplet, Sprout, Milestone, Dna, TestTube2, Gem, Thermometer, Moon, Search } from 'lucide-react';
 import { ClientOnly } from '@/components/client-only';
+import { Input } from '@/components/ui/input';
 
 function MouthIcon() {
   return (
@@ -233,6 +238,26 @@ function PlantCard({ herb }: { herb: Herb }) {
 }
 
 export default function PlantasPage() {
+  const [searchTerm, setSearchTerm] = useState('');
+  const [filteredHerbs, setFilteredHerbs] = useState(herbs.sort((a, b) => a.id - b.id));
+
+  useEffect(() => {
+    const lowercasedFilter = searchTerm.toLowerCase();
+    const filteredData = herbs.filter((herb) => {
+        const therapeuticUses = Object.values(herb.therapeuticUses).flat().join(' ').toLowerCase();
+        const spiritualUses = Object.values(herb.spiritualUses).flat().join(' ').toLowerCase();
+        
+        return (
+            herb.name.toLowerCase().includes(lowercasedFilter) ||
+            herb.subtitle.toLowerCase().includes(lowercasedFilter) ||
+            herb.scientificName.toLowerCase().includes(lowercasedFilter) ||
+            therapeuticUses.includes(lowercasedFilter) ||
+            spiritualUses.includes(lowercasedFilter)
+        );
+    });
+    setFilteredHerbs(filteredData.sort((a, b) => a.id - b.id));
+  }, [searchTerm]);
+
   return (
     <>
       <ClientOnly>
@@ -242,14 +267,30 @@ export default function PlantasPage() {
       <main className="max-w-6xl mx-auto px-6 py-8">
          <section id="plants" className="section-content active">
             <div className="bg-white rounded-2xl shadow-xl p-8 mb-8">
-                <h2 className="text-3xl font-serif font-bold text-green-800 mb-8 text-center">
+                <h2 className="text-3xl font-serif font-bold text-green-800 mb-4 text-center">
                     🌳 Plantas Medicinais Sagradas
                 </h2>
+                <div className="mb-8 max-w-lg mx-auto">
+                    <div className="relative">
+                        <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
+                        <Input
+                            type="text"
+                            placeholder="Busque por nome, uso ou problema (ex: ansiedade, pele...)"
+                            value={searchTerm}
+                            onChange={(e) => setSearchTerm(e.target.value)}
+                            className="w-full pl-10 pr-4 py-2 border rounded-full shadow-sm"
+                        />
+                    </div>
+                </div>
                 
                 <div className="space-y-8">
-                    {herbs.sort((a, b) => a.id - b.id).map(herb => (
-                        <PlantCard key={herb.id} herb={herb} />
-                    ))}
+                    {filteredHerbs.length > 0 ? (
+                        filteredHerbs.map(herb => (
+                            <PlantCard key={herb.id} herb={herb} />
+                        ))
+                    ) : (
+                        <p className="text-center text-gray-500 py-8">Nenhuma planta encontrada para sua busca.</p>
+                    )}
                 </div>
             </div>
         </section>

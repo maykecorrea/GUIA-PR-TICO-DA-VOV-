@@ -1,7 +1,13 @@
+
+"use client";
+
+import { useState, useEffect } from 'react';
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { teas, Tea } from '@/lib/teas';
 import { ClientOnly } from '@/components/client-only';
+import { Input } from '@/components/ui/input';
+import { Search } from 'lucide-react';
 
 function TeaCard({ tea }: { tea: Tea }) {
   const cardColors: { [key: string]: string } = {
@@ -29,6 +35,11 @@ function TeaCard({ tea }: { tea: Tea }) {
     'mangueira': 'bg-gradient-to-r from-yellow-50 to-orange-100 border-yellow-200',
     'louro': 'bg-gradient-to-r from-yellow-50 to-amber-100 border-yellow-200',
     'oregano': 'bg-gradient-to-r from-amber-50 to-orange-100 border-amber-200',
+    'guine': 'bg-gradient-to-r from-red-200 to-red-300 border-red-400',
+    'artemisia': 'bg-gradient-to-r from-indigo-100 to-purple-200 border-indigo-300',
+    'melissa': 'bg-gradient-to-r from-emerald-50 to-teal-100 border-emerald-200',
+    'anis-estrelado': 'bg-gradient-to-r from-indigo-50 to-violet-100 border-indigo-200',
+    'jabuticabeira': 'bg-gradient-to-r from-purple-100 to-purple-200 border-purple-300',
   };
 
   const titleColors: { [key: string]: string } = {
@@ -56,6 +67,11 @@ function TeaCard({ tea }: { tea: Tea }) {
     'mangueira': 'text-yellow-800',
     'louro': 'text-amber-800',
     'oregano': 'text-amber-800',
+    'guine': 'text-red-900',
+    'artemisia': 'text-indigo-900',
+    'melissa': 'text-emerald-800',
+    'anis-estrelado': 'text-indigo-800',
+    'jabuticabeira': 'text-purple-900',
   };
 
   const textColors: { [key: string]: string } = {
@@ -83,6 +99,11 @@ function TeaCard({ tea }: { tea: Tea }) {
     'mangueira': 'text-yellow-700',
     'louro': 'text-amber-700',
     'oregano': 'text-amber-700',
+    'guine': 'text-red-700',
+    'artemisia': 'text-indigo-700',
+    'melissa': 'text-emerald-700',
+    'anis-estrelado': 'text-indigo-700',
+    'jabuticabeira': 'text-purple-700',
   };
 
   const colorKey = tea.key;
@@ -189,8 +210,24 @@ function TeaCard({ tea }: { tea: Tea }) {
   );
 }
 
-
 export default function ChasPage() {
+  const [searchTerm, setSearchTerm] = useState('');
+  const [filteredTeas, setFilteredTeas] = useState(teas);
+
+  useEffect(() => {
+    const lowercasedFilter = searchTerm.toLowerCase();
+    const filteredData = teas.filter((tea) => {
+      const benefitsText = tea.benefits?.map(b => `${b.title} ${b.text}`).join(' ').toLowerCase() || '';
+      return (
+        tea.title.toLowerCase().includes(lowercasedFilter) ||
+        tea.subtitle.toLowerCase().includes(lowercasedFilter) ||
+        tea.description.toLowerCase().includes(lowercasedFilter) ||
+        benefitsText.includes(lowercasedFilter)
+      );
+    });
+    setFilteredTeas(filteredData);
+  }, [searchTerm]);
+
   return (
     <>
       <ClientOnly>
@@ -200,14 +237,31 @@ export default function ChasPage() {
       <main className="max-w-6xl mx-auto px-6 py-8">
         <section id="teas" className="section-content active">
             <div className="bg-white rounded-2xl shadow-xl p-8 mb-8">
-                <h2 className="text-3xl font-serif font-bold text-green-800 mb-8 text-center">
+                <h2 className="text-3xl font-serif font-bold text-green-800 mb-4 text-center">
                     🍵 Chás Medicinais Sagrados
                 </h2>
+
+                <div className="mb-8 max-w-lg mx-auto">
+                    <div className="relative">
+                        <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
+                        <Input
+                            type="text"
+                            placeholder="Busque por chá, uso ou problema (ex: cólica, gripe...)"
+                            value={searchTerm}
+                            onChange={(e) => setSearchTerm(e.target.value)}
+                            className="w-full pl-10 pr-4 py-2 border rounded-full shadow-sm"
+                        />
+                    </div>
+                </div>
                 
                 <div className="space-y-8">
-                    {teas.map(tea => (
-                        <TeaCard key={tea.key} tea={tea} />
-                    ))}
+                    {filteredTeas.length > 0 ? (
+                        filteredTeas.map(tea => (
+                            <TeaCard key={tea.key} tea={tea} />
+                        ))
+                    ) : (
+                        <p className="text-center text-gray-500 py-8">Nenhum chá encontrado para sua busca.</p>
+                    )}
                 </div>
             </div>
         </section>

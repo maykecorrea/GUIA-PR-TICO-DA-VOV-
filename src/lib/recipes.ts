@@ -35,6 +35,26 @@ export const recipes: Recipe[] = [
         ]
     },
     {
+        key: 'cannabis',
+        title: 'Sabonete Tópico de Cannabis',
+        herb: 'Cannabis',
+        description: 'Para alívio de dores, inflamações e problemas de pele',
+        color: '#4ade80',
+        ingredients: [
+            { name: 'Base glicerinada', amount: '500g' },
+            { name: 'Óleo de Cannabis (extrato)', amount: '2 colheres de sopa' },
+            { name: 'Óleo essencial de Lavanda', amount: '10 gotas' },
+            { name: 'Argila branca (opcional)', amount: '1 colher de sopa' },
+        ],
+        steps: [
+            'Derreta a base em banho-maria, sem ferver.',
+            'Adicione o óleo de cannabis e a argila, misturando bem.',
+            'Retire do fogo e adicione o óleo essencial de lavanda.',
+            'Despeje na forma e aguarde endurecer por pelo menos 4 horas.'
+        ],
+        warning: 'A extração e uso de produtos de Cannabis devem respeitar a legislação local. Este sabonete tem fins tópicos e não psicoativos.'
+    },
+    {
         key: 'babosa',
         title: 'Sabonete de Regeneração Profunda',
         herb: 'Babosa',

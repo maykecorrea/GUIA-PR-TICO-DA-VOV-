@@ -17,6 +17,7 @@ export interface Herb {
     urinarySystem?: string[];
     bonesAndNails?: string[];
     circulatorySystem?: string[];
+    musculoskeletal?: string[];
   };
   spiritualUses: {
     energeticCleansing?: string[];
@@ -27,11 +28,16 @@ export interface Herb {
     clarityAndProtection?: string[];
     associatedTo?: string[];
     innerWatersCleansing?: string[];
+    meditation?: string[];
   };
   ritual?: {
     title: string;
     description: string;
   };
+  extraInfo?: {
+    title: string;
+    description: string;
+  }
   pregnancyWarning?: string;
   specialWarning?: string;
 }
@@ -57,6 +63,37 @@ export const herbs: Herb[] = [
     spiritualUses: {
       energeticCleansing: ['Remove energias densas', 'Cura do útero e feminino', 'Reconexão com a terra', 'Rituais pós-menstruação', 'Reprograma memórias uterinas'],
     },
+  },
+  {
+    id: 8,
+    slug: 'cannabis',
+    name: 'Cannabis',
+    scientificName: 'Cannabis sativa/indica',
+    subtitle: 'A guardiã da expansão consciente, da dor silenciosa e da cura multidimensional',
+    color: '#4ade80',
+    activePrinciples: [
+      { name: 'CBD (Cannabidiol)', description: 'ansiolítico, anti-inflamatório, anticonvulsivo' },
+      { name: 'THC (Tetrahidrocanabinol)', description: 'analgésico, psicoativo, relaxante profundo' },
+      { name: 'CBG, CBN, CBC', description: 'moduladores do sistema endocanabinoide' },
+      { name: 'Terpenos (Mirceno, Limoneno)', description: 'ação terapêutica e aromática combinada' },
+    ],
+    therapeuticUses: {
+      nervousSystem: ['Alívio da ansiedade e estresse', 'Auxiliar em autismo, Parkinson, epilepsia', 'Regulação do sono e agitação mental'],
+      musculoskeletal: ['Reduz dores crônicas, artrite, fibromialgia', 'Relaxante muscular', 'Diminui inflamações articulares'],
+      skin: ['Tratamento tópico de psoríase e eczemas', 'Reduz acne e inflamações cutâneas'],
+    },
+    spiritualUses: {
+       meditation: ['Abertura de consciência', 'Insights profundos e meditação guiada', 'Cura emocional ancestral', 'Expansão da consciência com propósito'],
+    },
+    extraInfo: {
+        title: 'Sistema Endocanabinoide',
+        description: 'Nosso corpo possui um sistema que regula sono, humor, dor, apetite e inflamações. A cannabis atua diretamente nesse sistema, promovendo equilíbrio.',
+    },
+    ritual: {
+      title: 'Uso Espiritual Consciente',
+      description: 'A cannabis é uma planta de poder para meditação e expansão da consciência. Use com propósito claro, em ambiente seguro e com respeito, para acessar insights e curas emocionais. Nunca use em excesso ou com desequilíbrio emocional, pois pode amplificar sombras internas.',
+    },
+    specialWarning: 'O uso de Cannabis, mesmo que medicinal, deve respeitar a legislação vigente no seu país/região. No Brasil, produtos à base de CBD são legalizados mediante prescrição médica. Contraindicado para gestantes e pessoas com histórico de psicose.',
   },
   {
     id: 6,

@@ -32,6 +32,35 @@ export interface Tea {
 
 export const teas: Tea[] = [
     {
+        key: 'cannabis',
+        title: 'Chá da Folha de Cannabis',
+        subtitle: 'Uso Interno Natural e Não-Psicoativo',
+        description: 'Para alívio da ansiedade, inflamações e auxílio no sono',
+        canDrink: 'Sim, o chá da folha da cannabis pode ser usado, pois não possui os efeitos psicoativos concentrados nas flores. É rico em CBDA e outros canabinoides que atuam como anti-inflamatórios e calmantes.',
+        whoShouldNot: [
+            'Gestantes e lactantes',
+            'Pessoas com histórico de psicose ou esquizofrenia (mesmo sem psicoativos, por precaução)',
+            'Uso concomitante com outros medicamentos sem orientação profissional'
+        ],
+        benefits: [
+            { icon: '🧘', title: 'Alívio da Ansiedade', text: 'Promove um estado de calma e bem-estar sem alterar a consciência.' },
+            { icon: '🌿', title: 'Anti-inflamatório Sistêmico', text: 'Ajuda a reduzir inflamações gerais no corpo.' },
+            { icon: '🌙', title: 'Auxílio no Sono', text: 'Pode ajudar a regular o ciclo do sono e a relaxar a mente antes de dormir.' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🍃', text: '1 colher de sopa de folhas secas' },
+                { icon: '💧', text: '300 ml de água quente (não fervente)' },
+                { icon: '⏰', text: 'Deixar em infusão por 10 a 15 minutos, tampado' },
+                { icon: '🍋', text: 'Coar e beber, podendo adicionar limão ou mel a gosto' }
+            ],
+            tip: {
+                title: 'Sem Efeito Psicoativo',
+                text: 'O THC, principal componente psicoativo, não é ativado em um chá simples. A infusão extrai principalmente o CBDA, que é calmante e terapêutico.'
+            }
+        }
+    },
+    {
         key: 'pinha',
         title: 'Chá da Folha de Pinha',
         subtitle: 'Uso Interno com Cuidado e Sabedoria',

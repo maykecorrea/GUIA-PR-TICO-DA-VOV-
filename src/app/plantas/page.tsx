@@ -1,7 +1,7 @@
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { herbs, Herb } from '@/lib/herbs';
-import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart, Bone, HeartPulse, ShieldCheck, Footprints, Droplet, Sprout, Milestone } from 'lucide-react';
+import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart, Bone, HeartPulse, ShieldCheck, Footprints, Droplet, Sprout, Milestone, Dna } from 'lucide-react';
 import { ClientOnly } from '@/components/client-only';
 
 function EyeIcon() {
@@ -29,16 +29,17 @@ function PlantCard({ herb }: { herb: Herb }) {
         'pinha': 'bg-gradient-to-br from-gray-50 to-slate-100 border-gray-200',
         'babosa': 'bg-gradient-to-br from-green-100 to-emerald-200 border-green-300',
         'cavalinha': 'bg-gradient-to-br from-stone-100 to-slate-200 border-stone-300',
+        'cannabis': 'bg-gradient-to-br from-teal-50 to-green-100 border-teal-200',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
         'manjericao': 'text-purple-800', 'hortela': 'text-green-800', 'pinha': 'text-gray-800',
-        'babosa': 'text-green-800', 'cavalinha': 'text-stone-800'
+        'babosa': 'text-green-800', 'cavalinha': 'text-stone-800', 'cannabis': 'text-teal-800'
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
         'manjericao': 'text-purple-600', 'hortela': 'text-green-600', 'pinha': 'text-gray-600',
-        'babosa': 'text-green-600', 'cavalinha': 'text-stone-600'
+        'babosa': 'text-green-600', 'cavalinha': 'text-stone-600', 'cannabis': 'text-teal-600'
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';
@@ -81,6 +82,7 @@ function PlantCard({ herb }: { herb: Herb }) {
                         {herb.therapeuticUses.urinarySystem && <div><strong className={titleColors[colorKey]}><Droplet className="inline w-4 h-4 mr-1"/>Sistema Urinário:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.urinarySystem.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.bonesAndNails && <div><strong className={titleColors[colorKey]}><Bone className="inline w-4 h-4 mr-1"/>Ossos, Unhas e Cabelos:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.bonesAndNails.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.circulatorySystem && <div><strong className={titleColors[colorKey]}><HeartPulse className="inline w-4 h-4 mr-1"/>Sistema Circulatório:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.circulatorySystem.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                         {herb.therapeuticUses.musculoskeletal && <div><strong className={titleColors[colorKey]}><HeartPulse className="inline w-4 h-4 mr-1"/>Músculo-esquelético:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.musculoskeletal.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                     </div>
                 </div>
                 <div className="bg-white p-5 rounded-xl shadow-sm">
@@ -96,9 +98,22 @@ function PlantCard({ herb }: { herb: Herb }) {
                         {herb.spiritualUses.associatedTo && <div><strong className={titleColors[colorKey]}><Footprints className="inline w-4 h-4 mr-1"/>Associada a:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.associatedTo.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.spiritualUses.archetypes && <div><strong className={titleColors[colorKey]}><JuremaIcon />Arquétipos:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.archetypes.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.spiritualUses.innerWatersCleansing && <div><strong className={titleColors[colorKey]}><Wind className="inline w-4 h-4 mr-1"/>Limpeza das Águas Internas:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.innerWatersCleansing.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                        {herb.spiritualUses.meditation && <div><strong className={titleColors[colorKey]}><Dna className="inline w-4 h-4 mr-1"/>Meditação e Consciência:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.meditation.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                     </div>
                 </div>
             </div>
+
+            {herb.extraInfo && (
+                <div className="bg-blue-50 border-l-4 border-blue-400 p-4 rounded-r-lg mb-4">
+                    <div className="flex items-start">
+                        <div className="text-2xl mr-3">🧬</div>
+                        <div>
+                            <h5 className="font-semibold text-blue-800 mb-1">{herb.extraInfo.title}</h5>
+                            <p className="text-blue-700 text-sm">{herb.extraInfo.description}</p>
+                        </div>
+                    </div>
+                </div>
+            )}
 
             {herb.ritual && (
                 <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded-r-lg mb-4">

@@ -35,6 +35,27 @@ export const recipes: Recipe[] = [
         ]
     },
     {
+        key: 'amora',
+        title: 'Sabonete do Equilíbrio Hormonal',
+        herb: 'Folha de Amora',
+        description: 'Para vitalidade feminina e pele protegida',
+        color: '#d946ef',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão concentrada de folha de amora', amount: '4 colheres (coada)' },
+            { name: 'Óleo vegetal de semente de uva', amount: '1 colher de sopa' },
+            { name: 'Óleo essencial de gerânio ou lavanda', amount: '10 gotas (opcional)' }
+        ],
+        indications: {
+            idealFor: [
+                'Pele com acne hormonal, oleosidade e irritações cíclicas',
+                'Pele sensível ou madura',
+                'Mulheres em transição (puberdade, menopausa, pós-parto)'
+            ],
+            bestTime: 'Uso diário, especialmente em momentos de oscilação hormonal.'
+        }
+    },
+    {
         key: 'cannabis',
         title: 'Sabonete Tópico de Cannabis',
         herb: 'Cannabis',

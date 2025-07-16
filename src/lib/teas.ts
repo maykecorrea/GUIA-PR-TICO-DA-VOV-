@@ -32,6 +32,34 @@ export interface Tea {
 
 export const teas: Tea[] = [
     {
+        key: 'amora',
+        title: 'Chá de Folha de Amora',
+        subtitle: 'O Fitohormonal da Mulher',
+        description: 'Para equilíbrio hormonal, TPM, menopausa e saúde óssea',
+        canDrink: 'Sim, é um dos chás mais eficazes e seguros para a saúde feminina, atuando como um regulador hormonal natural. O uso cíclico é o mais recomendado.',
+        whoShouldNot: [
+            'Gestantes sem orientação médica',
+            'Uso contínuo e prolongado sem pausas'
+        ],
+        benefits: [
+            { icon: '⚖️', title: 'Equilíbrio Hormonal', text: 'Alivia sintomas da TPM e da menopausa, como calores, irritação e insônia.' },
+            { icon: '🦴', title: 'Fortalece os Ossos', text: 'Rica em cálcio, ajuda a prevenir a osteoporose.' },
+            { icon: '🧠', title: 'Clareza Mental', text: 'Protege neurônios e ajuda em momentos de esquecimento e ansiedade.' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '1 colher de sopa de folhas secas' },
+                { icon: '💧', text: '250 ml de água fervente' },
+                { icon: '⏰', text: 'Deixar em infusão por 10 minutos, tampado' },
+                { icon: '☕', text: 'Coar e beber 1 a 2 xícaras por dia, em ciclos de 15 dias.' }
+            ],
+            tip: {
+                title: 'Uso Cíclico',
+                text: 'Para melhores resultados, tome o chá por 15 dias e faça uma pausa de 7 dias antes de recomeçar.'
+            }
+        }
+    },
+    {
         key: 'cannabis',
         title: 'Chá da Folha de Cannabis',
         subtitle: 'Uso Interno Natural e Não-Psicoativo',

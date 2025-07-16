@@ -6,11 +6,12 @@ import { ClientOnly } from '@/components/client-only';
 function TeaCard({ tea }: { tea: Tea }) {
   const cardColors: { [key: string]: string } = {
     'pinha': 'bg-gradient-to-r from-green-50 to-emerald-50 border-green-200',
-    'hortela': 'bg-gradient-to-r from-mint-50 to-green-50 border-green-200',
+    'hortela': 'bg-gradient-to-r from-green-50 to-emerald-50 border-green-200',
     'alecrim': 'bg-gradient-to-r from-blue-50 to-sky-50 border-blue-200',
     'babosa': 'bg-gradient-to-r from-green-100 to-emerald-100 border-green-200',
     'cavalinha': 'bg-gradient-to-r from-stone-50 to-slate-100 border-stone-200',
     'cannabis': 'bg-gradient-to-r from-teal-50 to-green-100 border-teal-200',
+    'amora': 'bg-gradient-to-r from-fuchsia-50 to-pink-100 border-fuchsia-200',
   };
 
   const titleColors: { [key: string]: string } = {
@@ -20,6 +21,7 @@ function TeaCard({ tea }: { tea: Tea }) {
     'babosa': 'text-green-800',
     'cavalinha': 'text-stone-800',
     'cannabis': 'text-teal-800',
+    'amora': 'text-fuchsia-800',
   };
 
   const textColors: { [key: string]: string } = {
@@ -29,6 +31,7 @@ function TeaCard({ tea }: { tea: Tea }) {
     'babosa': 'text-green-700',
     'cavalinha': 'text-stone-700',
     'cannabis': 'text-teal-700',
+    'amora': 'text-fuchsia-700',
   };
 
   const colorKey = tea.key;

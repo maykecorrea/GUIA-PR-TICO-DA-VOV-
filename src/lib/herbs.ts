@@ -65,6 +65,34 @@ export const herbs: Herb[] = [
     },
   },
   {
+    id: 9,
+    slug: 'folha-de-amora',
+    name: 'Folha de Amora',
+    scientificName: 'Morus nigra',
+    subtitle: 'A Guardiã do Sangue Feminino, da Juventude Celular e do Hormônio Sereno',
+    color: '#d946ef',
+    activePrinciples: [
+      { name: 'Fitoestrógenos naturais', description: 'regulam os níveis de estrogênio' },
+      { name: 'Flavonoides e polifenóis', description: 'antioxidantes potentes' },
+      { name: 'Ácido gálico e rutina', description: 'anti-inflamatórios e protetores vasculares' },
+      { name: 'Cálcio, potássio e magnésio', description: 'minerais essenciais' },
+    ],
+    therapeuticUses: {
+      gynecological: ['Alivia sintomas da TPM e menopausa (calores, irritação)', 'Regula menstruação desregulada', 'Suaviza cólicas menstruais'],
+      bonesAndNails: ['Fortalece ossos e previne osteoporose'],
+      circulatorySystem: ['Melhora circulação e reduz inchaço'],
+      nervousSystem: ['Protege neurônios, ajuda na memória e ansiedade leve'],
+    },
+    spiritualUses: {
+      emotionalHealing: ['Fortalece a linhagem feminina', 'Acalma o "fogo" do corpo sem apagar a paixão', 'Ajuda a fazer as pazes com a natureza cíclica'],
+    },
+    ritual: {
+      title: 'Banho Ritual de Acolhimento',
+      description: 'Cozinhe um punhado de folhas em 1 litro de água. Coe e derrame do pescoço para baixo, ideal para momentos de oscilação emocional e transições de vida.',
+    },
+    pregnancyWarning: 'Não indicado para gestantes sem orientação médica. O uso deve ser cíclico, com pausas.',
+  },
+  {
     id: 8,
     slug: 'cannabis',
     name: 'Cannabis',

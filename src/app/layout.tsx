@@ -3,8 +3,8 @@ import { Toaster } from "@/components/ui/toaster"
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Guia Prático da Vovó - Mulher Medicina',
-  description: 'Informações detalhadas sobre as propriedades medicinais de cada folha, seus princípios ativos e usos tradicionais.',
+  title: 'O Princípio das Folhas que Curam',
+  description: 'Guia Prático da Vovó - Mulher Medicina',
 };
 
 export default function RootLayout({
@@ -13,7 +13,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="pt-BR">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />

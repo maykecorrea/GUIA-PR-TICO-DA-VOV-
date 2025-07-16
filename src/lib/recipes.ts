@@ -617,5 +617,26 @@ export const recipes: Recipe[] = [
             ],
             bestTime: 'Uso noturno para promover um sono tranquilo e reparador.'
         }
+    },
+    {
+        key: 'mangueira',
+        title: 'Sabonete do Equilíbrio Tropical',
+        herb: 'Folha de Mangueira',
+        description: 'Para pele inflamada, equilíbrio e leveza da alma',
+        color: '#f59e0b',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte das folhas', amount: '4 colheres (coada)' },
+            { name: 'Argila amarela (opcional)', amount: '1 colher de sopa' },
+            { name: 'Óleo essencial de laranja doce ou patchouli', amount: '5-8 gotas' }
+        ],
+        indications: {
+            idealFor: [
+                'Peles inflamadas, oleosas ou com coceiras.',
+                'Banhos de purificação e leveza mental.',
+                'Higiene suave com toque adstringente natural.',
+            ],
+            bestTime: 'Uso diário para equilíbrio e revitalização.'
+        }
     }
 ];

@@ -794,5 +794,35 @@ export const teas: Tea[] = [
                 'Sempre use com moderação, especialmente em crianças e gestantes.',
             ]
         }
+    },
+    {
+        key: 'mangueira',
+        title: 'Chá de Folha de Mangueira',
+        subtitle: 'O Doce Equilíbrio Tropical',
+        description: 'Para controle da glicose, digestão e purificação.',
+        canDrink: 'Sim, muito utilizado na medicina tradicional de forma segura.',
+        whoShouldNot: [
+            'Pessoas com hipotensão ou em uso de medicamentos para glicemia (usar com acompanhamento).'
+        ],
+        benefits: [
+            { icon: '🩸', title: 'Controle de Glicose', text: 'Ajuda na regulação do açúcar no sangue.' },
+            { icon: '🌿', title: 'Alívio Digestivo', text: 'Melhora a digestão e protege a mucosa gástrica.' },
+            { icon: '💨', title: 'Saúde Respiratória', text: 'Combate tosse seca e problemas respiratórios leves.' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🍃', text: '5 a 10 folhas frescas ou 1 colher de sopa picadas' },
+                { icon: '💧', text: '250 ml de água fervente' },
+                { icon: '⏰', text: 'Infundir por 10 minutos' },
+                { icon: '☕', text: 'Tomar até 2 vezes ao dia.' },
+            ]
+        },
+        careWarning: {
+            title: 'Atenção ao Uso',
+            points: [
+                'Evitar uso prolongado sem acompanhamento.',
+                'Pode potencializar efeitos de medicamentos para glicemia.'
+            ]
+        }
     }
 ];

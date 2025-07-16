@@ -26,6 +26,7 @@ export interface Herb {
     visionAndDreams?: string[];
     antimicrobial?: string[];
     relaxing?: string[];
+    cardiovascular?: string[];
   };
   spiritualUses: {
     energeticCleansing?: string[];
@@ -893,5 +894,38 @@ export const herbs: Herb[] = [
         purificationAndProtection: ['Purificação de ambientes e pessoas', 'Atração de sorte, prosperidade e proteção contra energias negativas', 'Eleva a vibração e clareia o pensamento'],
     },
     specialWarning: 'Evitar uso prolongado ou em grandes quantidades para gestantes e crianças pequenas.',
+  },
+  {
+    id: 31,
+    slug: 'folha-de-mangueira',
+    name: 'Folha de Mangueira',
+    icon: '🥭',
+    scientificName: 'Mangifera indica',
+    subtitle: 'A Guardiã do Doce Equilíbrio, da Purificação e da Vitalidade Tropical',
+    color: '#f59e0b',
+    activePrinciples: [
+      { name: 'Mangiferina', description: 'antioxidante e anti-inflamatório potente' },
+      { name: 'Taninos e flavonoides', description: 'adstringentes, antissépticos e cicatrizantes' },
+      { name: 'Ácidos fenólicos', description: 'antioxidantes naturais' },
+      { name: 'Compostos reguladores', description: 'ajudam na regulação do açúcar no sangue' },
+    ],
+    therapeuticUses: {
+      digestiveSystem: ['Reduz acidez estomacal e queimação', 'Melhora a digestão e protege a mucosa gástrica', 'Auxilia na regulação do açúcar no sangue'],
+      cardiovascular: ['Fortalece veias e artérias', 'Reduz inflamações internas'],
+      general: ['Auxilia na imunidade geral do organismo'],
+      skin: ['Cicatrizante natural para pequenas feridas', 'Reduz inflamações cutâneas e coceiras leves'],
+      hair: ['Usada em lavagens capilares para brilho e controle da oleosidade'],
+      respiratory: ['Combate tosse seca, rouquidão e problemas respiratórios leves'],
+    },
+    spiritualUses: {
+      emotionalHealing: ['Harmonizar energias após brigas ou confusão', 'Atrair equilíbrio emocional e estabilidade'],
+      energeticCleansing: ['Banhos de purificação e para acalmar a alma', 'Limpeza de ambientes com energia carregada'],
+      associatedTo: ['sabedoria', 'longevidade', 'doçura da alma', 'paz mental'],
+    },
+    ritual: {
+      title: 'Banho Ritual de Equilíbrio',
+      description: 'Ferva 1L de água com 7 folhas frescas de mangueira. Adicione 1 colher de mel ou camomila (opcional). Coe e jogue do pescoço para baixo ao entardecer, com a intenção: "Que minha alma se adoce. Que meu corpo se purifique. Que a folha da mangueira me equilibre com leveza.”',
+    },
+    specialWarning: 'Evitar em grandes quantidades ou uso prolongado sem acompanhamento, especialmente em pessoas com hipotensão ou em uso de medicamentos para glicemia.',
   }
 ];

@@ -59,6 +59,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'canela': 'bg-gradient-to-br from-amber-100 to-orange-200 border-amber-300',
         'copaiba': 'bg-gradient-to-br from-amber-100 to-yellow-200 border-amber-300',
         'anis-estrelado': 'bg-gradient-to-br from-indigo-50 to-violet-100 border-indigo-200',
+        'mangueira': 'bg-gradient-to-br from-yellow-50 to-orange-100 border-yellow-200',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
@@ -77,6 +78,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'canela': 'text-amber-900',
         'copaiba': 'text-amber-900',
         'anis-estrelado': 'text-indigo-800',
+        'mangueira': 'text-yellow-800',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
@@ -95,6 +97,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'canela': 'text-amber-700',
         'copaiba': 'text-amber-700',
         'anis-estrelado': 'text-indigo-600',
+        'mangueira': 'text-yellow-600',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';
@@ -147,6 +150,7 @@ function PlantCard({ herb }: { herb: Herb }) {
                         {herb.therapeuticUses.antimicrobial && <div><strong className={titleColors[colorKey]}><Shield className="inline w-4 h-4 mr-1"/>Antimicrobiano:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.antimicrobial.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.relaxing && <div><strong className={titleColors[colorKey]}><HandHeart className="inline w-4 h-4 mr-1"/>Relaxante:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.relaxing.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.general && <div><strong className={titleColors[colorKey]}><Shield className="inline w-4 h-4 mr-1"/>Geral:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.general.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                        {herb.therapeuticUses.cardiovascular && <div><strong className={titleColors[colorKey]}><HeartPulse className="inline w-4 h-4 mr-1"/>Cardiovascular:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.cardiovascular.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
 
                     </div>
                 </div>

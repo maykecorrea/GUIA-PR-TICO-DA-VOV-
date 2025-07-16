@@ -17,9 +17,20 @@ export function HerbDisclaimer({ herb }: { herb: Herb }) {
         setLoading(true);
         const input = {
           herbName: herb.name,
-          herbProperties: herb.therapeuticUses.gynecological.concat(herb.therapeuticUses.skin).join(', '),
+          herbProperties: [
+            ...(herb.therapeuticUses.gynecological || []),
+            ...(herb.therapeuticUses.skin || []),
+            ...(herb.therapeuticUses.nervousSystem || []),
+            ...(herb.therapeuticUses.emotionalSystem || []),
+            ...(herb.therapeuticUses.digestiveSystem || []),
+          ].join(', '),
           activePrinciples: herb.activePrinciples.map(p => p.name).join(', '),
-          traditionalUses: herb.spiritualUses.energeticCleansing.join(', '),
+          traditionalUses: [
+            ...(herb.spiritualUses.energeticCleansing || []),
+            ...(herb.spiritualUses.psychicProtection || []),
+            ...(herb.spiritualUses.emotionalHealing || []),
+            ...(herb.spiritualUses.solarPlant || []),
+          ].join(', '),
         };
         const result = await getSafetyDisclaimer(input);
         setDisclaimer(result.safetyDisclaimer);

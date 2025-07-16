@@ -4,26 +4,32 @@ export interface Herb {
   name: string;
   scientificName: string;
   subtitle: string;
+  bgColor: string;
   image: {
     url: string;
     aiHint: string;
   };
   activePrinciples: { name: string; description: string }[];
   therapeuticUses: {
-    gynecological: string[];
-    skin: string[];
+    gynecological?: string[];
+    skin?: string[];
     hair?: string[];
     nervousSystem?: string[];
+    emotionalSystem?: string[];
+    digestiveSystem?: string[];
   };
   spiritualUses: {
     energeticCleansing?: string[];
     archetypes?: string[];
     solarPlant?: string[];
+    psychicProtection?: string[];
+    emotionalHealing?: string[];
   };
   ritual?: {
     title: string;
     description: string;
   };
+  pregnancyWarning?: string;
 }
 
 export const herbs: Herb[] = [
@@ -33,6 +39,7 @@ export const herbs: Herb[] = [
     name: 'Folha de Goiaba',
     scientificName: 'Psidium guajava',
     subtitle: 'A guardiã do útero e da pele feminina',
+    bgColor: 'bg-[#FDF6E3]',
     image: {
       url: 'https://placehold.co/600x450.png',
       aiHint: 'guava leaf',
@@ -72,6 +79,7 @@ export const herbs: Herb[] = [
     name: 'Folha de Mamão',
     scientificName: 'Carica papaya',
     subtitle: 'O remédio da força vital, da desintoxicação e da reconstrução',
+    bgColor: 'bg-orange-50',
     image: {
       url: 'https://placehold.co/600x450.png',
       aiHint: 'papaya leaf',
@@ -119,6 +127,7 @@ export const herbs: Herb[] = [
     name: 'Alecrim',
     scientificName: 'Rosmarinus officinalis',
     subtitle: 'O Guardião da Clareza, Alegria e Vitalidade',
+    bgColor: 'bg-blue-50',
     image: {
       url: 'https://placehold.co/600x450.png',
       aiHint: 'rosemary herb',
@@ -169,4 +178,58 @@ export const herbs: Herb[] = [
       description: 'Para momentos de fraqueza espiritual: Prepare chá forte de alecrim, tome banho normal, derrame o chá do pescoço para baixo com intenção de ativação. Diga: "Que Miguel me guie, que Ogum abra meus caminhos, que a luz volte ao meu peito."',
     },
   },
+  {
+    id: 4,
+    slug: 'manjericao-roxo',
+    name: 'Manjericão Roxo',
+    scientificName: 'Ocimum basilicum var. purpurascens',
+    subtitle: 'A Planta da Nobreza Espiritual e da Proteção Profunda',
+    bgColor: 'bg-purple-50',
+    image: {
+      url: 'https://placehold.co/600x450.png',
+      aiHint: 'purple basil',
+    },
+    activePrinciples: [
+      { name: 'Óleos essenciais', description: 'eugenol, linalol, cineol (calmante e bactericida)' },
+      { name: 'Antocianinas', description: 'pigmentos roxos com forte ação antioxidante' },
+      { name: 'Flavonoides', description: 'anti-inflamatórios e adaptógenos' },
+      { name: 'Compostos calmantes', description: 'equilibram sistema nervoso' },
+    ],
+    therapeuticUses: {
+      emotionalSystem: [
+        'Calmante suave natural',
+        'Alivia estresse e tristeza',
+        'TPM, luto, melancolia',
+        'Crises de pânico',
+      ],
+      skin: [
+        'Calmante para pele inflamada',
+        'Antisséptico natural',
+        'Ameniza coceiras alérgicas',
+      ],
+      digestiveSystem: [
+        'Alivia gases e cólicas',
+        'Acalma estômago nervoso',
+        'Estimula fígado suavemente',
+      ]
+    },
+    spiritualUses: {
+      psychicProtection: [
+        'Limpeza de miasmas emocionais',
+        'Fechamento de aura',
+        'Fortalece campo energético',
+        'Proteção contra feitiços',
+      ],
+      emotionalHealing: [
+        'Pós-rompimentos amorosos',
+        'Reestrutura identidade espiritual',
+        'Cura traumas do coração',
+      ]
+    },
+    ritual: {
+      title: 'Banho Ritual de Proteção',
+      description: 'Ferva um punhado de folhas em 1 litro de água, coe e espere esfriar. Após banho higiênico, derrame do coração para baixo mentalizando cura emocional e selamento da aura. Ideal com pontos de Ogum ou Iansã.',
+    },
+    pregnancyWarning: 'Evitar em excesso durante a gravidez (internamente), pois estimula circulação pélvica.',
+  }
 ];

@@ -32,6 +32,34 @@ export interface Tea {
 
 export const teas: Tea[] = [
     {
+        key: 'camomila',
+        title: 'Chá de Camomila',
+        subtitle: 'A Guardiã da Paz Celular',
+        description: 'Para calma, sono, digestão e saúde da pele',
+        canDrink: 'Sim, é um dos chás mais seguros e benéficos, podendo ser usado por crianças, idosos e gestantes (com moderação).',
+        whoShouldNot: [
+            'Pessoas com alergia a plantas da família Asteraceae',
+            'O uso excessivo pode causar sonolência.',
+        ],
+        benefits: [
+            { icon: '🧘', title: 'Calmante e Sedativo', text: 'Trata insônia, ansiedade e estresse de forma gentil.' },
+            { icon: '💨', title: 'Digestivo e Antiespasmódico', text: 'Alivia cólicas, gases e gastrite nervosa.' },
+            { icon: '🌸', title: 'Saúde da Pele', text: 'Em compressas, acalma irritações nos olhos e dermatites.' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌼', text: '1 colher de sopa de flores secas' },
+                { icon: '💧', text: '250 ml de água fervente' },
+                { icon: '⏰', text: 'Deixar em infusão por 5-10 minutos, tampado' },
+                { icon: '☕', text: 'Coar e beber morno, até 3 xícaras por dia.' }
+            ],
+             tip: {
+                title: 'Para Crianças',
+                text: 'Pode ser adoçado com mel (para maiores de 2 anos) para um sono tranquilo.'
+            }
+        }
+    },
+    {
         key: 'amora',
         title: 'Chá de Folha de Amora',
         subtitle: 'O Fitohormonal da Mulher',
@@ -44,7 +72,7 @@ export const teas: Tea[] = [
         benefits: [
             { icon: '⚖️', title: 'Equilíbrio Hormonal', text: 'Alivia sintomas da TPM e da menopausa, como calores, irritação e insônia.' },
             { icon: '🦴', title: 'Fortalece os Ossos', text: 'Rica em cálcio, ajuda a prevenir a osteoporose.' },
-            { icon: '🧠', title: 'Clareza Mental', text: 'Protege neurônios e ajuda em momentos de esquecimento e ansiedade.' },
+            { icon: '🧠', title: 'Clareza Mental', text: 'Protege neurônios e ajuda em momentos de esquecimento e ansiedade leve.' },
         ],
         preparation: {
             steps: [

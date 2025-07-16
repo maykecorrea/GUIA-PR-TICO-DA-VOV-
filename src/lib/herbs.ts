@@ -65,6 +65,34 @@ export const herbs: Herb[] = [
     },
   },
   {
+    id: 10,
+    slug: 'camomila',
+    name: 'Camomila',
+    scientificName: 'Matricaria recutita',
+    subtitle: 'A Guardiã da Paz Celular, do Sono da Alma e da Cura do Corpo Emocional',
+    color: '#facc15',
+    activePrinciples: [
+      { name: 'Apigenina', description: 'calmante natural, leve sedativo' },
+      { name: 'Bisabolol', description: 'anti-inflamatório, antialérgico e cicatrizante' },
+      { name: 'Camazuleno', description: 'anti-histamínico e antioxidante' },
+      { name: 'Óleos voláteis', description: 'ação relaxante e carminativa (para gases e cólicas)' },
+    ],
+    therapeuticUses: {
+      nervousSystem: ['Calmante leve sem dependência', 'Trata insônia, ansiedade, estresse', 'Equilibra o sistema nervoso'],
+      digestiveSystem: ['Ajuda em gastrite, má digestão e refluxo nervoso', 'Alivia cólicas intestinais e gases'],
+      skin: ['Trata conjuntivite (compressas)', 'Acalma dermatites e peles sensíveis', 'Queimaduras leves'],
+    },
+    spiritualUses: {
+      emotionalHealing: ['Rompe nós energéticos do passado', 'Acalma ambientes com brigas', 'Adoça aura de pessoas endurecidas'],
+      associatedTo: ['Oxum', 'Anjos da guarda', 'Crianças espirituais'],
+    },
+    ritual: {
+        title: 'Banho Ritual de Paz',
+        description: 'Ferva um punhado de flores em 1 litro de água. Coe, espere amornar e jogue do pescoço para baixo antes de dormir para acalmar mágoas e limpar energias pesadas.'
+    },
+    pregnancyWarning: 'Considerada segura em doses moderadas, mas o excesso deve ser evitado. Sempre consulte um profissional.',
+  },
+  {
     id: 9,
     slug: 'folha-de-amora',
     name: 'Folha de Amora',

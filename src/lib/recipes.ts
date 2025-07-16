@@ -35,6 +35,28 @@ export const recipes: Recipe[] = [
         ]
     },
     {
+        key: 'camomila',
+        title: 'Sabonete da Paz Profunda',
+        herb: 'Camomila',
+        description: 'Para peles sensíveis, crianças e banhos noturnos',
+        color: '#facc15',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão de flores de camomila', amount: '4 colheres (coada)' },
+            { name: 'Mel (opcional)', amount: '1 colher de chá' },
+            { name: 'Óleo essencial de camomila ou lavanda', amount: '10 gotas' }
+        ],
+        indications: {
+            idealFor: [
+                'Crianças agitadas e com dificuldade para dormir',
+                'Peles inflamadas ou com dermatite emocional',
+                'Banhos noturnos para relaxamento profundo',
+                'Mulheres com ansiedade ou insônia',
+            ],
+            bestTime: 'Uso noturno para induzir um sono tranquilo.'
+        }
+    },
+    {
         key: 'amora',
         title: 'Sabonete do Equilíbrio Hormonal',
         herb: 'Folha de Amora',

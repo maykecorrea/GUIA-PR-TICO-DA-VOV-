@@ -31,18 +31,19 @@ function PlantCard({ herb }: { herb: Herb }) {
         'cavalinha': 'bg-gradient-to-br from-stone-100 to-slate-200 border-stone-300',
         'cannabis': 'bg-gradient-to-br from-teal-50 to-green-100 border-teal-200',
         'amora': 'bg-gradient-to-br from-fuchsia-50 to-pink-100 border-fuchsia-200',
+        'camomila': 'bg-gradient-to-br from-yellow-50 to-amber-100 border-yellow-200',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
         'manjericao': 'text-purple-800', 'hortela': 'text-green-800', 'pinha': 'text-gray-800',
         'babosa': 'text-green-800', 'cavalinha': 'text-stone-800', 'cannabis': 'text-teal-800',
-        'amora': 'text-fuchsia-800',
+        'amora': 'text-fuchsia-800', 'camomila': 'text-yellow-800',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
         'manjericao': 'text-purple-600', 'hortela': 'text-green-600', 'pinha': 'text-gray-600',
         'babosa': 'text-green-600', 'cavalinha': 'text-stone-600', 'cannabis': 'text-teal-600',
-        'amora': 'text-fuchsia-600',
+        'amora': 'text-fuchsia-600', 'camomila': 'text-yellow-600',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';

@@ -306,7 +306,35 @@ export const teas: Tea[] = [
                 'Não combinar com estimulantes em excesso'
             ]
         }
+    },
+    {
+        key: 'cravo',
+        title: 'Chá de Cravo-da-Índia',
+        subtitle: 'O Fogo Digestivo e Protetor',
+        description: 'Para digestão, cólicas, gripes e vitalidade',
+        benefits: [
+            { icon: '🔥', title: 'Estimulante Digestivo', text: 'Alivia gases, náuseas e má digestão.' },
+            { icon: '🦠', title: 'Antiviral e Expectorante', text: 'Auxilia em gripes, tosses e infecções de garganta.' },
+            { icon: '💖', title: 'Afrodisíaco Natural', text: 'Estimula a libido e a circulação sanguínea.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '✨', text: '3 a 5 cravos-da-índia' },
+                { icon: '💧', text: '1 xícara de água fervente' },
+                { icon: '⏰', text: 'Deixar em infusão por 10 minutos e coar' },
+                { icon: '☕', text: 'Beber 1 a 2 vezes ao dia.' }
+            ],
+            tip: {
+                title: 'Sinergia',
+                text: 'Combine com canela, gengibre ou hortelã para potencializar os efeitos.'
+            }
+        },
+        careWarning: {
+            title: 'Cuidados Importantes',
+            points: [
+                'Evite o uso prolongado em grandes quantidades.',
+                'Gestantes devem evitar o consumo sem orientação médica.'
+            ]
+        }
     }
 ];
-
-    

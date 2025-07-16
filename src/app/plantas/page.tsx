@@ -1,8 +1,17 @@
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { herbs, Herb } from '@/lib/herbs';
-import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart, Bone, HeartPulse, ShieldCheck, Footprints, Droplet, Sprout, Milestone, Dna, TestTube2 } from 'lucide-react';
+import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart, Bone, HeartPulse, ShieldCheck, Footprints, Droplet, Sprout, Milestone, Dna, TestTube2, Gem } from 'lucide-react';
 import { ClientOnly } from '@/components/client-only';
+
+function MouthIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="inline w-4 h-4 mr-1">
+      <path d="M7 12c0-2.2 1.8-4 4-4h2c2.2 0 4 1.8 4 4v2c0 1.1-.9 2-2 2h-4a2 2 0 0 1-2-2v-2z" />
+      <path d="M17 16s-2-3-5-3-5 3-5 3" />
+    </svg>
+  );
+}
 
 function EyeIcon() {
   return (
@@ -33,26 +42,27 @@ function PlantCard({ herb }: { herb: Herb }) {
         'amora': 'bg-gradient-to-br from-fuchsia-50 to-pink-100 border-fuchsia-200',
         'camomila': 'bg-gradient-to-br from-yellow-50 to-amber-100 border-yellow-200',
         'aranto': 'bg-gradient-to-br from-slate-100 to-gray-200 border-slate-300',
+        'cravo': 'bg-gradient-to-br from-red-50 to-rose-100 border-red-200',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
         'manjericao': 'text-purple-800', 'hortela': 'text-green-800', 'pinha': 'text-gray-800',
         'babosa': 'text-green-800', 'cavalinha': 'text-stone-800', 'cannabis': 'text-teal-800',
-        'amora': 'text-fuchsia-800', 'camomila': 'text-yellow-800', 'aranto': 'text-slate-800',
+        'amora': 'text-fuchsia-800', 'camomila': 'text-yellow-800', 'aranto': 'text-slate-800', 'cravo': 'text-red-800',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
         'manjericao': 'text-purple-600', 'hortela': 'text-green-600', 'pinha': 'text-gray-600',
         'babosa': 'text-green-600', 'cavalinha': 'text-stone-600', 'cannabis': 'text-teal-600',
-        'amora': 'text-fuchsia-600', 'camomila': 'text-yellow-600', 'aranto': 'text-slate-600',
+        'amora': 'text-fuchsia-600', 'camomila': 'text-yellow-600', 'aranto': 'text-slate-600', 'cravo': 'text-red-600',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';
 
     return (
-        <div id={herb.slug} className={`plant-card p-8 rounded-2xl border-2 shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${cardColors[colorKey]}`}>
+        <div id={herb.slug} className={`plant-card p-8 rounded-2xl border-2 shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${cardColors[colorKey]}`} style={{backgroundImage: "url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23059669' fill-opacity='0.03'%3E%3Cpath d='M30 30c0-11.046-8.954-20-20-20s-20 8.954-20 20 8.954 20 20 20 20-8.954 20-20zm0 0c0 11.046 8.954 20 20 20s20-8.954 20-20-8.954-20-20-20-20 8.954-20 20z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E\")"}}>
             <div className="text-center mb-6">
-                <div className="text-6xl mb-4">🌿</div>
+                <div className="text-6xl mb-4">{herb.icon}</div>
                 <h3 className={`text-3xl font-serif font-bold mb-2 ${titleColors[colorKey]}`}>{herb.name}</h3>
                 <p className={`text-lg italic ${subtitleColors[colorKey]}`}>({herb.scientificName})</p>
                 <p className="text-gray-700 mt-3">{herb.subtitle}</p>
@@ -89,6 +99,7 @@ function PlantCard({ herb }: { herb: Herb }) {
                         {herb.therapeuticUses.circulatorySystem && <div><strong className={titleColors[colorKey]}><HeartPulse className="inline w-4 h-4 mr-1"/>Sistema Circulatório:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.circulatorySystem.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.musculoskeletal && <div><strong className={titleColors[colorKey]}><HeartPulse className="inline w-4 h-4 mr-1"/>Músculo-esquelético:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.musculoskeletal.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.cellularAction && <div><strong className={titleColors[colorKey]}><TestTube2 className="inline w-4 h-4 mr-1"/>Ação Celular:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.cellularAction.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                        {herb.therapeuticUses.oralHealth && <div><strong className={titleColors[colorKey]}><MouthIcon />Saúde Bucal:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.oralHealth.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.general && <div><strong className={titleColors[colorKey]}><Shield className="inline w-4 h-4 mr-1"/>Geral:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.general.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
 
                     </div>
@@ -108,6 +119,7 @@ function PlantCard({ herb }: { herb: Herb }) {
                         {herb.spiritualUses.innerWatersCleansing && <div><strong className={titleColors[colorKey]}><Wind className="inline w-4 h-4 mr-1"/>Limpeza das Águas Internas:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.innerWatersCleansing.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.spiritualUses.meditation && <div><strong className={titleColors[colorKey]}><Dna className="inline w-4 h-4 mr-1"/>Meditação e Consciência:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.meditation.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.spiritualUses.cellularPurification && <div><strong className={titleColors[colorKey]}><Wind className="inline w-4 h-4 mr-1"/>Purificação Celular:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.cellularPurification.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                        {herb.spiritualUses.personalPower && <div><strong className={titleColors[colorKey]}><Gem className="inline w-4 h-4 mr-1"/>Poder Pessoal:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.personalPower.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                     </div>
                 </div>
             </div>
@@ -188,5 +200,3 @@ export default function PlantasPage() {
     </>
   );
 }
-
-    

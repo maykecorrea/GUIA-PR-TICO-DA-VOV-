@@ -249,7 +249,26 @@ export const recipes: Recipe[] = [
             'Retire do fogo e acrescente o óleo essencial.',
             'Despeje nas formas e aguarde a cura.'
         ]
+    },
+    {
+        key: 'cravo',
+        title: 'Sabonete de Fogo e Proteção',
+        herb: 'Cravo-da-Índia',
+        description: 'Para circulação, proteção espiritual e combate a fungos',
+        color: '#dc2626',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão concentrada de cravo', amount: '4 colheres (coada)' },
+            { name: 'Pó de cravo (opcional)', amount: '1 colher de chá (esfoliação leve)' },
+            { name: 'Óleo essencial de cravo ou canela', amount: '3-5 gotas' }
+        ],
+        steps: [
+            'Prepare uma infusão forte com os cravos e coe bem.',
+            'Derreta a base glicerinada em banho-maria.',
+            'Adicione a infusão e o pó de cravo (se usar), misturando bem.',
+            'Retire do fogo e adicione o óleo essencial.',
+            'Despeje nas formas e aguarde a cura.'
+        ],
+        warning: 'Pode ser irritante para peles muito sensíveis. Faça sempre um teste de toque antes do uso generalizado.'
     }
 ];
-
-    

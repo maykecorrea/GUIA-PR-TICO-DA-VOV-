@@ -2,6 +2,7 @@ export interface Herb {
   id: number;
   slug: string;
   name: string;
+  icon: string;
   scientificName: string;
   subtitle: string;
   color: string;
@@ -19,6 +20,7 @@ export interface Herb {
     circulatorySystem?: string[];
     musculoskeletal?: string[];
     cellularAction?: string[];
+    oralHealth?: string[];
     general?: string[];
   };
   spiritualUses: {
@@ -32,6 +34,7 @@ export interface Herb {
     innerWatersCleansing?: string[];
     meditation?: string[];
     cellularPurification?: string[];
+    personalPower?: string[];
   };
   ritual?: {
     title: string;
@@ -50,6 +53,7 @@ export const herbs: Herb[] = [
     id: 1,
     slug: 'folha-de-goiaba',
     name: 'Folha de Goiaba',
+    icon: '🌿',
     scientificName: 'Psidium guajava',
     subtitle: 'A guardiã do útero e da pele feminina',
     color: '#e53e5f',
@@ -71,6 +75,7 @@ export const herbs: Herb[] = [
     id: 11,
     slug: 'aranto',
     name: 'Aranto',
+    icon: '🌿',
     scientificName: 'Kalanchoe daigremontiana / K. pinnata',
     subtitle: 'A Planta da Libertação Celular e da Expulsão do Invasor Interno',
     color: '#718096',
@@ -100,6 +105,7 @@ export const herbs: Herb[] = [
     id: 10,
     slug: 'camomila',
     name: 'Camomila',
+    icon: '🌼',
     scientificName: 'Matricaria recutita',
     subtitle: 'A Guardiã da Paz Celular, do Sono da Alma e da Cura do Corpo Emocional',
     color: '#facc15',
@@ -128,6 +134,7 @@ export const herbs: Herb[] = [
     id: 9,
     slug: 'folha-de-amora',
     name: 'Folha de Amora',
+    icon: '🌿',
     scientificName: 'Morus nigra',
     subtitle: 'A Guardiã do Sangue Feminino, da Juventude Celular e do Hormônio Sereno',
     color: '#d946ef',
@@ -156,6 +163,7 @@ export const herbs: Herb[] = [
     id: 8,
     slug: 'cannabis',
     name: 'Cannabis',
+    icon: '🌿',
     scientificName: 'Cannabis sativa/indica',
     subtitle: 'A guardiã da expansão consciente, da dor silenciosa e da cura multidimensional',
     color: '#4ade80',
@@ -187,6 +195,7 @@ export const herbs: Herb[] = [
     id: 6,
     slug: 'babosa',
     name: 'Babosa',
+    icon: '🌿',
     scientificName: 'Aloe barbadensis miller',
     subtitle: 'A guardiã da regeneração celular, da cura íntima e da força ancestral do deserto',
     color: '#22c55e',
@@ -216,6 +225,7 @@ export const herbs: Herb[] = [
     id: 7,
     slug: 'cavalinha',
     name: 'Cavalinha',
+    icon: '🌿',
     scientificName: 'Equisetum arvense',
     subtitle: 'A guardiã da purificação, estrutura óssea e beleza celular',
     color: '#a8a29e', // a neutral, earthy tone
@@ -243,6 +253,7 @@ export const herbs: Herb[] = [
     id: 2,
     slug: 'folha-de-mamao',
     name: 'Folha de Mamão',
+    icon: '🌿',
     scientificName: 'Carica papaya',
     subtitle: 'O remédio da força vital, da desintoxicação e da reconstrução',
     color: '#f97316',
@@ -267,6 +278,7 @@ export const herbs: Herb[] = [
     id: 3,
     slug: 'alecrim',
     name: 'Alecrim',
+    icon: '🌿',
     scientificName: 'Rosmarinus officinalis',
     subtitle: 'O Guardião da Clareza, Alegria e Vitalidade',
     color: '#3b82f6',
@@ -295,6 +307,7 @@ export const herbs: Herb[] = [
     id: 4,
     slug: 'manjericao-roxo',
     name: 'Manjericão Roxo',
+    icon: '🌿',
     scientificName: 'Ocimum basilicum var. purpurascens',
     subtitle: 'A Planta da Nobreza Espiritual e da Proteção Profunda',
     color: '#8b5cf6',
@@ -323,6 +336,7 @@ export const herbs: Herb[] = [
     id: 5,
     slug: 'hortela',
     name: 'Hortelã',
+    icon: '🌿',
     scientificName: 'Mentha spp.',
     subtitle: 'A Guardiã do Alento e da Liberdade Interna',
     color: '#10b981',
@@ -341,7 +355,34 @@ export const herbs: Herb[] = [
       clarityAndProtection: ['Limpadora da mente e dos "pensamentos-espíritos"', 'Quebra ruminações, obsessões, palavras presas', 'Libertação energética'],
       associatedTo: ['Oxóssi (senhor do ar, da floresta e da inteligência)', 'Arcanjo Rafael (cura, respiração e sabedoria)', 'Elementais do ar (fadas, duendes, silfos)'],
     },
+  },
+  {
+    id: 12,
+    slug: 'cravo-da-india',
+    name: 'Cravo-da-Índia',
+    icon: '🔥',
+    scientificName: 'Syzygium aromaticum',
+    subtitle: 'O Guardião do Fogo Interno, da Proteção e da Cura Digestiva e Feminina',
+    color: '#dc2626',
+    activePrinciples: [
+      { name: 'Eugenol', description: 'potente analgésico, antifúngico e antiviral' },
+      { name: 'Taninos', description: 'adstringentes, cicatrizantes' },
+      { name: 'Flavonoides e triterpenos', description: 'antioxidantes' },
+      { name: 'Óleo essencial de cravo', description: 'ação aquecedora, estimulante, protetora' },
+    ],
+    therapeuticUses: {
+      digestiveSystem: ['Estimula os sucos digestivos', 'Alivia gases, náuseas e má digestão', 'Ajuda em casos de parasitas intestinais'],
+      gynecological: ['Ameniza cólicas menstruais', 'Reativa a libido e a circulação pélvica', 'Estimula o útero energeticamente (com moderação)'],
+      oralHealth: ['Anti-inflamatório e antisséptico para gengivas e aftas', 'Combate mau hálito e infecções leves na garganta'],
+    },
+    spiritualUses: {
+      personalPower: ['Ativação do fogo do plexo solar (autoconfiança)', 'Aumenta o magnetismo pessoal', 'Banimento e blindagem'],
+      energeticCleansing: ['Banhos de proteção e corte de demandas', 'Expulsa inveja, frio espiritual e apatia'],
+    },
+    ritual: {
+      title: 'Banho Ritual de Poder Pessoal',
+      description: 'Ferva 7 cravos em 1L de água (pode adicionar canela). Tome do pescoço para baixo com intenção de expulsar inveja e apatia, e firmar seu poder pessoal.',
+    },
+    pregnancyWarning: 'Evitar o uso em gestantes. Usar com cautela em peles sensíveis.',
   }
 ];
-
-    

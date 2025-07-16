@@ -561,5 +561,39 @@ export const herbs: Herb[] = [
       description: 'Ferva folhas de guaco em água e inale o vapor com olhos fechados e respiração consciente. Use como um "respiro xamânico" em rituais ou antes de dormir.'
     },
     specialWarning: 'Não usar por mais de 10 dias seguidos. Proibido para hemofílicos, pessoas com problemas hepáticos ou que usam anticoagulantes. Não usar em gestantes.',
+  },
+  {
+    id: 19,
+    slug: 'folha-de-limao-siciliano',
+    name: 'Folha de Limão-Siciliano',
+    icon: '🍋',
+    scientificName: 'Citrus limon',
+    subtitle: 'A Erva da Luz, Clareza e Purificação do Corpo e da Mente',
+    color: '#fde047',
+    activePrinciples: [
+      { name: 'Óleo essencial', description: 'limoneno, citral, geraniol' },
+      { name: 'Flavonoides', description: 'antioxidantes' },
+      { name: 'Compostos com ação', description: 'antisséptica, digestiva, calmante e energizante' }
+    ],
+    therapeuticUses: {
+      respiratory: ['Alivia congestão leve e gripe'],
+      digestiveSystem: ['Estimula o apetite', 'Equilibra acidez estomacal', 'Pode ajudar no controle de náuseas'],
+      skin: ['Antisséptico suave', 'Refrescante', 'Ideal para pele oleosa'],
+      hair: ['Couro cabeludo com caspa ou suor excessivo']
+    },
+    spiritualUses: {
+      energeticCleansing: ['Purificador espiritual de alta vibração', 'Limpeza de casas e objetos'],
+      emotionalHealing: ['Traz leveza, discernimento e frescor à alma', 'Quebra de tristeza sem explicação'],
+      associatedTo: ['Oxalá e Oxum (claridade, pureza e beleza)', 'Arcanjo Jofiel (elevação da mente)', 'Elementais do ar e do sol']
+    },
+    ritual: {
+      title: 'Banho Ritual de Luz',
+      description: 'Ferva as folhas em água. Coe e use após banho higiênico, derramando do pescoço para baixo com a intenção: "Eu limpo com luz, eu purifico com verdade. Que o sol volte a brilhar em minha alma."'
+    },
+    extraInfo: {
+      title: 'Dica de Xamã',
+      description: 'Faça um “chá de aura” com folhas de limão-siciliano, camomila e um cristal citrino dentro da jarra. Deixe ao sol por 2h e use como água de banho, limpeza de altar ou borrifador de ambiente.'
+    },
+    specialWarning: 'Uso interno deve ser moderado e sempre com infusão leve (nunca ingerir óleo essencial puro!)'
   }
 ];

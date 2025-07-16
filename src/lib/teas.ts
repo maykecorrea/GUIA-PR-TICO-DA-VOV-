@@ -480,5 +480,37 @@ export const teas: Tea[] = [
                 text: 'Use por 7 a 10 dias e faça uma pausa. Não é para uso contínuo.'
             }
         }
+    },
+    {
+        key: 'siciliano',
+        title: 'Chá de Folha de Limão-Siciliano',
+        subtitle: 'A Luz Solar que Purifica',
+        description: 'Para clareza mental, alívio respiratório e digestivo leve.',
+        canDrink: 'Sim, em infusões leves e com moderação. É um chá refrescante e energizante.',
+        whoShouldNot: [
+            'Pessoas com alergia a cítricos.',
+            'O uso excessivo pode ser irritante para estômagos sensíveis.'
+        ],
+        benefits: [
+            { icon: '💡', title: 'Clareza e Foco', text: 'Ajuda a limpar a mente e a trazer uma sensação de alerta.' },
+            { icon: '💨', title: 'Alívio Respiratório', text: 'Suavemente expectorante, bom para congestão leve.' },
+            { icon: '🍋', title: 'Digestivo Suave', text: 'Equilibra a acidez estomacal e ajuda com náuseas.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '3 a 5 folhas frescas' },
+                { icon: '💧', text: '250 ml de água fervente' },
+                { icon: '⏰', text: 'Deixar em infusão por 5-7 minutos, tampado' },
+                { icon: '☕', text: 'Coar e beber morno ou frio.' }
+            ],
+            tip: {
+                title: 'Sinergia Matinal',
+                text: 'Combine com gengibre fresco ralado para um "shot" de energia e imunidade pela manhã.'
+            }
+        },
+        careWarning: {
+            title: 'Cuidados Importantes',
+            points: ['Nunca ingira o óleo essencial puro.', 'Use com moderação para evitar qualquer irritação gástrica.']
+        }
     }
 ];

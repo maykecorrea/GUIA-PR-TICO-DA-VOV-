@@ -398,5 +398,26 @@ export const recipes: Recipe[] = [
             ],
             bestTime: 'Banhos noturnos para relaxar a respiração e liberar tensões.'
         }
+    },
+    {
+        key: 'siciliano',
+        title: 'Sabonete de Luz e Alegria',
+        herb: 'Folha de Limão-Siciliano',
+        description: 'Para clareza, proteção leve e ativação matinal.',
+        color: '#fde047',
+        ingredients: [
+            { name: 'Base glicerinada neutra', amount: '500g' },
+            { name: 'Infusão forte da folha', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de Limão-Siciliano', amount: '3-6 gotas' },
+            { name: 'Álcool de cereais', amount: '1 colher de sopa' }
+        ],
+        steps: [
+            'Prepare uma infusão forte com as folhas de limão e coe bem.',
+            'Derreta a base em banho-maria, sem deixar ferver.',
+            'Adicione a infusão e o álcool, misturando delicadamente.',
+            'Retire do fogo, aguarde amornar e adicione o óleo essencial.',
+            'Despeje nas formas e pode adicionar pétalas de calêndula para decorar.',
+            'Aguarde a cura por 24 horas antes de usar.'
+        ]
     }
 ];

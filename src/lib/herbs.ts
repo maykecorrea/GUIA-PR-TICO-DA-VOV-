@@ -440,5 +440,37 @@ export const herbs: Herb[] = [
       description: 'Ferva 1L de água. Junte 2 colheres de folhas de melissa, 1 rosa branca e 1 pitada de açúcar cristal. Abafe, coe e tome o banho do pescoço para baixo à noite.',
     },
     specialWarning: 'Evitar uso excessivo com antidepressivos ou hipotensores.',
+  },
+  {
+    id: 15,
+    slug: 'arruda',
+    name: 'Arruda',
+    icon: '🌿',
+    scientificName: 'Ruta graveolens',
+    subtitle: 'A Espada Verde da Alma e da Proteção Mística',
+    color: '#166534', // a deep, protective green
+    activePrinciples: [
+      { name: 'Rutina e quercetina', description: 'flavonoides com ação anti-inflamatória' },
+      { name: 'Óleo essencial', description: 'contém metilnonilcetona e ésteres aromáticos' },
+      { name: 'Alcaloides potentes', description: 'ação inseticida, antisséptica e emenagoga' },
+    ],
+    therapeuticUses: {
+      skin: ['Em chá bem diluído para coceiras, micoses e feridas (uso externo)', 'Auxilia em alergias e infecções cutâneas leves'],
+      gynecological: ['Banho de assento para purificar energias do ventre e sexualidade'],
+      nervousSystem: ['Banhos ou defumações para afastar cargas emocionais densas'],
+    },
+    spiritualUses: {
+      psychicProtection: ['Afasta obsessores e cargas emocionais', 'Alivia dores de cabeça de fundo espiritual', 'Corta demandas e protege contra inveja e mau-olhado'],
+      associatedTo: ['Ogum (corte de demandas)', 'Oxalá (purificação)', 'Arcanjo Miguel (proteção espiritual)'],
+    },
+    extraInfo: {
+        title: 'Dica Especial de Xamã',
+        description: 'Plante uma arruda na porta de casa ou na sacada. Ela absorve demandas, avisa quando tem energia negativa (amarela ou seca) e é um talismã vivo.'
+    },
+    ritual: {
+      title: 'Banho de Descarrego e Proteção',
+      description: 'Ferva um punhado de arruda em 1L de água e coe. Após o banho higiênico, derrame do pescoço para baixo mentalizando: "Que tudo que não me pertence vá embora. Que a luz volte a brilhar em mim." Use no máximo 1x por semana.'
+    },
+    specialWarning: 'Planta de uso exclusivamente EXTERNO. A ingestão é tóxica, venenosa e abortiva em doses mínimas. Nunca use o óleo essencial puro na pele. Evitar completamente durante a gravidez.',
   }
 ];

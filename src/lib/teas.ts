@@ -32,6 +32,22 @@ export interface Tea {
 
 export const teas: Tea[] = [
     {
+        key: 'arruda',
+        title: 'Chá de Arruda',
+        subtitle: 'Uso Interno PROIBIDO',
+        description: 'A arruda é uma planta de uso exclusivamente externo. Sua ingestão é TÓXICA e pode ser venenosa e abortiva.',
+        criticalWarning: {
+            title: 'NUNCA FAÇA CHÁ DE ARRUDA PARA BEBER',
+            reasonTitle: 'Por que é perigoso?',
+            reasons: [
+                'É altamente tóxica para o fígado e os rins.',
+                'É uma planta abortiva potente, perigosa para gestantes.',
+                'Pode causar graves hemorragias internas e danos ao sistema nervoso.',
+                'O uso interno é considerado envenenamento.'
+            ]
+        }
+    },
+    {
         key: 'aranto',
         title: 'Chá de Aranto',
         subtitle: 'Uso Interno com Extrema Moderação',

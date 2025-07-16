@@ -312,5 +312,26 @@ export const recipes: Recipe[] = [
             ],
             bestTime: 'Banhos noturnos para paz e tranquilidade.'
         }
+    },
+    {
+        key: 'arruda',
+        title: 'Sabonete de Descarrego',
+        herb: 'Arruda',
+        description: 'Para limpeza energética profunda e proteção',
+        color: '#166534',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de arruda', amount: '4 colheres (bem coada)' },
+            { name: 'Álcool de cereais', amount: '1 colher de sopa' },
+            { name: 'Óleo essencial de alecrim ou lavanda', amount: '3-5 gotas' }
+        ],
+        indications: {
+            idealFor: [
+                'Limpeza profunda de energias após atendimentos espirituais ou contato com ambientes densos.',
+                'Banho de proteção para quebrar inveja e mau-olhado.',
+            ],
+            bestTime: 'Uso pontual (1x por semana ou quando necessário), preferencialmente à noite.'
+        },
+        warning: 'Uso exclusivamente EXTERNO. Não se exponha ao sol após o uso. Pode causar reações em peles sensíveis.'
     }
 ];

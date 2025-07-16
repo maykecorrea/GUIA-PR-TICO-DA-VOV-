@@ -43,18 +43,19 @@ function PlantCard({ herb }: { herb: Herb }) {
         'camomila': 'bg-gradient-to-br from-yellow-50 to-amber-100 border-yellow-200',
         'aranto': 'bg-gradient-to-br from-slate-100 to-gray-200 border-slate-300',
         'cravo': 'bg-gradient-to-br from-red-50 to-rose-100 border-red-200',
+        'arruda': 'bg-gradient-to-br from-green-100 to-green-200 border-green-300',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
         'manjericao': 'text-purple-800', 'hortela': 'text-green-800', 'pinha': 'text-gray-800',
         'babosa': 'text-green-800', 'cavalinha': 'text-stone-800', 'cannabis': 'text-teal-800',
-        'amora': 'text-fuchsia-800', 'camomila': 'text-yellow-800', 'aranto': 'text-slate-800', 'cravo': 'text-red-800',
+        'amora': 'text-fuchsia-800', 'camomila': 'text-yellow-800', 'aranto': 'text-slate-800', 'cravo': 'text-red-800', 'arruda': 'text-green-900',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
         'manjericao': 'text-purple-600', 'hortela': 'text-green-600', 'pinha': 'text-gray-600',
         'babosa': 'text-green-600', 'cavalinha': 'text-stone-600', 'cannabis': 'text-teal-600',
-        'amora': 'text-fuchsia-600', 'camomila': 'text-yellow-600', 'aranto': 'text-slate-600', 'cravo': 'text-red-600',
+        'amora': 'text-fuchsia-600', 'camomila': 'text-yellow-600', 'aranto': 'text-slate-600', 'cravo': 'text-red-600', 'arruda': 'text-green-700',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';
@@ -127,7 +128,7 @@ function PlantCard({ herb }: { herb: Herb }) {
             {herb.extraInfo && (
                 <div className="bg-blue-50 border-l-4 border-blue-400 p-4 rounded-r-lg mb-4">
                     <div className="flex items-start">
-                        <div className="text-2xl mr-3">🧬</div>
+                        <div className="text-2xl mr-3">💡</div>
                         <div>
                             <h5 className="font-semibold text-blue-800 mb-1">{herb.extraInfo.title}</h5>
                             <p className="text-blue-700 text-sm">{herb.extraInfo.description}</p>

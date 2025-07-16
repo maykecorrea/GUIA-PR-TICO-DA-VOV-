@@ -109,6 +109,40 @@ export const teas: Tea[] = [
         }
     },
     {
+        key: 'cavalinha',
+        title: 'Chá de Cavalinha',
+        subtitle: 'O Purificador dos Rins e da Pele',
+        description: 'Para retenção de líquidos, beleza e fortalecimento',
+        canDrink: 'Sim, é um dos chás mais seguros e eficazes para uso moderado. Ideal em ciclos curtos.',
+        whoShouldNot: [
+            'Gestantes e lactantes',
+            'Pessoas com insuficiência renal crônica',
+            'Uso contínuo sem pausa (pode sobrecarregar os rins)'
+        ],
+        benefits: [
+            { icon: '💦', title: 'Diurético Potente', text: 'Combate retenção de líquidos, inchaços e celulite' },
+            { icon: '💎', title: 'Beleza Celular', text: 'Fortalece unhas, cabelos e melhora a pele devido ao silício' },
+            { icon: '🦴', title: 'Fortalece Ossos', text: 'Auxilia na prevenção de osteoporose' },
+            { icon: '🧼', title: 'Depurativo do Sangue', text: 'Ajuda a eliminar toxinas e em cicatrizações' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '1 colher de sobremesa da haste seca' },
+                { icon: '💧', text: '250 ml de água' },
+                { icon: '🔥', text: 'Ferver por 5 minutos (decocção)' },
+                { icon: '⏰', text: 'Desligar, tampar e descansar por mais 5 minutos' },
+                { icon: '☕', text: 'Coar e beber 1 xícara ao dia por até 10 dias, depois pausar.' }
+            ],
+        },
+        careWarning: {
+            title: 'Cuidado com o Uso Contínuo',
+            points: [
+                'É um chá medicinal, não para uso diário indiscriminado.',
+                'Sempre faça pausas entre os ciclos de uso para não forçar os rins.'
+            ]
+        }
+    },
+    {
         key: 'hortela',
         title: 'Chá de Hortelã',
         subtitle: 'A Guardiã do Alento, do Movimento e da Liberdade Interna',

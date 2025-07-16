@@ -57,6 +57,27 @@ export const recipes: Recipe[] = [
         warning: 'Certifique-se de usar apenas o gel puro da babosa, removendo completamente a casca e a seiva amarelada (aloína).'
     },
     {
+        key: 'cavalinha',
+        title: 'Sabonete da Firmeza e Colágeno',
+        herb: 'Cavalinha',
+        description: 'Para limpeza de pele profunda e estímulo de colágeno',
+        color: '#a8a29e',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de cavalinha', amount: '4 colheres (coada)' },
+            { name: 'Argila verde ou branca', amount: '1 colher de sopa' },
+            { name: 'Óleo essencial de cipreste ou alecrim', amount: '5 gotas' }
+        ],
+        indications: {
+            idealFor: [
+                'Peles oleosas, com acne ou poros dilatados',
+                'Sabonete detox corporal (pós-exercício/massagens)',
+                'Fortalecer couro cabeludo (em shampoo sólido)'
+            ],
+            bestTime: 'Uso diário, especialmente em peles que precisam de um efeito "lifting" natural.'
+        }
+    },
+    {
         key: 'mamao',
         title: 'Sabonete Detox Energético',
         herb: 'Folha de Mamão',

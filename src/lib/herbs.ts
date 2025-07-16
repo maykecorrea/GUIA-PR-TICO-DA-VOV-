@@ -14,6 +14,9 @@ export interface Herb {
     emotionalSystem?: string[];
     digestiveSystem?: string[];
     respiratory?: string[];
+    urinarySystem?: string[];
+    bonesAndNails?: string[];
+    circulatorySystem?: string[];
   };
   spiritualUses: {
     energeticCleansing?: string[];
@@ -23,6 +26,7 @@ export interface Herb {
     emotionalHealing?: string[];
     clarityAndProtection?: string[];
     associatedTo?: string[];
+    innerWatersCleansing?: string[];
   };
   ritual?: {
     title: string;
@@ -82,6 +86,33 @@ export const herbs: Herb[] = [
       description: 'Bata o gel de 1 folha com 500 ml de água morna e um punhado de camomila. Coe e aplique no corpo (inclusive em regiões íntimas), deixe agir por 10 minutos e enxague. Ideal após relações tóxicas, abusos ou adoecimentos do útero e da libido.',
     },
     specialWarning: 'Atenção ao uso interno! Consumir apenas o gel cristalino, SEM a casca ou a seiva amarela (aloína), que é tóxica. O uso prolongado pode ser prejudicial. Contraindicado para gestantes, lactantes e crianças pequenas sem orientação profissional.',
+  },
+  {
+    id: 7,
+    slug: 'cavalinha',
+    name: 'Cavalinha',
+    scientificName: 'Equisetum arvense',
+    subtitle: 'A guardiã da purificação, estrutura óssea e beleza celular',
+    color: '#a8a29e', // a neutral, earthy tone
+    activePrinciples: [
+      { name: 'Silício orgânico', description: 'essencial para colágeno, pele, unhas e ossos' },
+      { name: 'Flavonoides', description: 'antioxidantes e anti-inflamatórios' },
+      { name: 'Saponinas e taninos', description: 'adstringentes e cicatrizantes' },
+      { name: 'Potássio e cálcio', description: 'reequilibram eletrólitos e fortalecem os rins' },
+    ],
+    therapeuticUses: {
+      urinarySystem: ['Potente diurética natural', 'Elimina toxinas e acúmulos', 'Auxilia em infecções urinárias leves, inchaços e celulites'],
+      bonesAndNails: ['Fortalece cabelos quebradiços e unhas fracas', 'Previne osteoporose e descalcificação'],
+      circulatorySystem: ['Melhora elasticidade dos vasos', 'Auxilia no controle de sangramentos', 'Útil em processos de cicatrização'],
+    },
+    spiritualUses: {
+      innerWatersCleansing: ['Limpa o sangue ancestral e as águas internas', 'Fortalece o eixo vertical (espinha espiritual)', 'Recupera firmeza após traumas ou perdas'],
+    },
+    ritual: {
+      title: 'Banho Ritual de Firmeza',
+      description: 'Ferva a cavalinha em 1L de água, coe e derrame do pescoço para baixo para limpar o que ficou retido, recuperar a firmeza e se levantar com clareza.',
+    },
+    specialWarning: 'Contraindicado para gestantes, lactantes e pessoas com insuficiência renal crônica. O uso interno deve ser em ciclos curtos (máximo 10 dias) com pausas, para não sobrecarregar os rins.',
   },
   {
     id: 2,

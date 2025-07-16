@@ -622,8 +622,8 @@ export const herbs: Herb[] = [
       description: 'Ferva as folhas em água. Coe e use após banho higiênico, derramando do pescoço para baixo com a intenção: "Eu limpo com luz, eu purifico com verdade. Que o sol volte a brilhar em minha alma."'
     },
     extraInfo: {
-      title: 'Dica de Xamã',
-      description: 'Faça um “chá de aura” com folhas de limão-siciliano, camomila e um cristal citrino dentro da jarra. Deixe ao sol por 2h e use como água de banho, limpeza de altar ou borrifador de ambiente.'
+        title: 'Dica de Xamã',
+        description: 'Faça um “chá de aura” com folhas de limão-siciliano, camomila e um cristal citrino dentro da jarra. Deixe ao sol por 2h e use como água de banho, limpeza de altar ou borrifador de ambiente.'
     },
     specialWarning: 'Uso interno deve ser moderado e sempre com infusão leve (nunca ingerir óleo essencial puro!)'
   },
@@ -765,7 +765,7 @@ export const herbs: Herb[] = [
     ],
     therapeuticUses: {
       gynecological: ['Regula o ciclo menstrual', 'Estimula menstruação ausente ou atrasada (uso moderado)', 'Alivia sintomas da TPM, como inchaço, irritação e dores abdominais'],
-      circulatorySystem: ['Reduz a pressão arterial naturalmente', 'Protege os vasos sanguíneos e regula o colesterol', 'Melhora a oxigenação do sangue'],
+      circulatorySystem: ['Reduz a pressão arterial naturalmente', 'Protege os vasos sanguíneos e regula o colesterol', 'Ajuda na eliminação de toxinas e na perda de peso'],
       general: ['Forte ação diurética e depurativa', 'Auxilia na eliminação de toxinas e na perda de peso', 'Reduz inchaços e melhora circulação']
     },
     spiritualUses: {
@@ -778,5 +778,64 @@ export const herbs: Herb[] = [
       title: 'Banho Ritual de Libertação e Sensualidade',
       description: 'Faça uma infusão de hibisco, rosa vermelha e canela. Jogue do pescoço para baixo em rituais lunares (especialmente na Lua Cheia) para renascimento, sensualidade e libertação.'
     }
+  },
+  {
+    id: 27,
+    slug: 'canela',
+    name: 'Canela',
+    icon: '🔥',
+    scientificName: 'Cinnamomum zeylanicum / Cinnamomum cassia',
+    subtitle: 'A Guardiã do Fogo Criador, da Prosperidade e da Paixão Ancestral',
+    color: '#78350f',
+    activePrinciples: [
+        { name: 'Cinamaldeído', description: 'anti-inflamatório, vasodilatador, antimicrobiano' },
+        { name: 'Eugenol', description: 'antifúngico, anestésico leve' },
+        { name: 'Óleos essenciais', description: 'altamente energizantes e circulatórios' },
+        { name: 'Taninos', description: 'adstringentes e antissépticos' }
+    ],
+    therapeuticUses: {
+        circulatorySystem: ['Estimula a circulação sanguínea', 'Aquece mãos e pés frios (uso interno e externo)', 'Auxilia em casos de fadiga, apatia e anemia leve'],
+        gynecological: ['Ajuda a regular o ciclo menstrual (em chás leves)', 'Alivia cólicas (em uso combinado com cravo e gengibre)', 'Estimula o fogo uterino e o magnetismo pessoal'],
+        general: ['Combate fungos e bactérias', 'Pode ser usada em bochechos, sabonetes e sprays', 'Antisséptica para pele e ambientes']
+    },
+    spiritualUses: {
+        personalPower: ['Atrai amor, dinheiro, coragem e afasta energias frias'],
+        energeticCleansing: ['Banhos de atração e empoderamento pessoal', 'Rituais de abertura de caminhos e abundância', 'Proteção energética de ambientes e corpo astral'],
+    },
+    ritual: {
+        title: 'Banho Ritual de Atração e Empoderamento',
+        description: 'Ferva 1L de água com 1 pau de canela, 3 cravos e 1 pitada de açúcar mascavo. Abafe, coe e jogue do pescoço para baixo com intenção de abrir caminhos, mentalizando: “Que meu fogo brilhe sem medo. Que minha presença atraia bênçãos. Que o que mereço venha com doçura e força.”'
+    },
+    specialWarning: 'Contraindicado para gestantes (pode induzir contrações) e pessoas com pressão alta descompensada. Testar antes em pele sensível, pois pode causar ardência.'
+  },
+  {
+    id: 28,
+    slug: 'cravo-da-india',
+    name: 'Cravo-da-Índia',
+    icon: '🔥',
+    scientificName: 'Syzygium aromaticum',
+    subtitle: 'O Guardião do Fogo Interno, da Proteção e da Cura Digestiva e Feminina',
+    color: '#dc2626',
+    activePrinciples: [
+        { name: 'Eugenol', description: 'potente analgésico, antifúngico e antiviral' },
+        { name: 'Taninos', description: 'adstringentes, cicatrizantes' },
+        { name: 'Flavonoides e triterpenos', description: 'antioxidantes' },
+        { name: 'Óleo essencial de cravo', description: 'ação aquecedora, estimulante, protetora' }
+    ],
+    therapeuticUses: {
+        digestiveSystem: ['Estimula os sucos digestivos', 'Alivia gases, náuseas e má digestão', 'Ajuda em casos de parasitas intestinais'],
+        gynecological: ['Ameniza cólicas menstruais', 'Reativa a libido e a circulação pélvica', 'Estimula o útero energeticamente (com moderação)'],
+        oralHealth: ['Anti-inflamatório e antisséptico para gengivas e aftas', 'Combate mau hálito e infecções leves na garganta'],
+        general: ['Combate fungos e bactérias, sendo útil para micoses (uso externo)']
+    },
+    spiritualUses: {
+        personalPower: ['Ativação do fogo do plexo solar (autoconfiança)', 'Aumenta o magnetismo pessoal', 'Banimento e blindagem'],
+        energeticCleansing: ['Banhos de proteção e corte de demandas', 'Expulsa inveja, frio espiritual e apatia'],
+    },
+    ritual: {
+        title: 'Banho Ritual de Poder Pessoal',
+        description: 'Ferva 7 cravos em 1L de água (pode adicionar canela). Tome do pescoço para baixo com intenção de expulsar inveja e apatia, e firmar seu poder pessoal.'
+    },
+    specialWarning: 'Evitar o uso em gestantes. Usar com cautela em peles sensíveis.'
   }
 ];

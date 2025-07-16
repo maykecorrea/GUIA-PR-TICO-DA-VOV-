@@ -387,10 +387,12 @@ export const teas: Tea[] = [
         }
     },
     {
-        key: 'cravo',
+        key: 'cravo-da-india',
         title: 'Chá de Cravo-da-Índia',
         subtitle: 'O Fogo Digestivo e Protetor',
         description: 'Para digestão, cólicas, gripes e vitalidade',
+        canDrink: 'Sim, com moderação.',
+        whoShouldNot: ['Gestantes devem evitar o consumo sem orientação médica.'],
         benefits: [
             { icon: '🔥', title: 'Estimulante Digestivo', text: 'Alivia gases, náuseas e má digestão.' },
             { icon: '🦠', title: 'Antiviral e Expectorante', text: 'Auxilia em gripes, tosses e infecções de garganta.' },
@@ -407,13 +409,6 @@ export const teas: Tea[] = [
                 title: 'Sinergia',
                 text: 'Combine com canela, gengibre ou hortelã para potencializar os efeitos.'
             }
-        },
-        careWarning: {
-            title: 'Cuidados Importantes',
-            points: [
-                'Evite o uso prolongado em grandes quantidades.',
-                'Gestantes devem evitar o consumo sem orientação médica.'
-            ]
         }
     },
     {
@@ -422,6 +417,7 @@ export const teas: Tea[] = [
         subtitle: 'O Alívio do Vento Interno',
         description: 'Calmante, digestivo e carinhoso com o ventre',
         canDrink: 'Sim, é muito seguro e tradicional, inclusive para crianças e gestantes (com moderação).',
+        whoShouldNot: ['Evitar excesso em quem tem histórico de doenças hormônio-dependentes.'],
         benefits: [
             { icon: '💨', title: 'Antiflatulento e Digestivo', text: 'Alivia gases, inchaços e má digestão.' },
             { icon: '🌸', title: 'Alívio de Cólicas', text: 'Ameniza cólicas menstruais e intestinais, inclusive em bebês.' },
@@ -438,10 +434,6 @@ export const teas: Tea[] = [
                 title: 'Sinergia Calmante',
                 text: 'Combine com camomila ou melissa para potencializar o efeito relaxante antes de dormir.'
             }
-        },
-        careWarning: {
-            title: 'Cuidados Importantes',
-            points: ['Evitar excesso em gestantes ou quem tem histórico de doenças hormônio-dependentes.']
         }
     },
     {
@@ -707,6 +699,37 @@ export const teas: Tea[] = [
             points: [
                 'É uma planta potente, não deve ser consumida indiscriminadamente.',
                 'Interfere na fertilidade feminina, evite se estiver tentando engravidar.',
+            ]
+        }
+    },
+    {
+        key: 'canela',
+        title: 'Chá de Canela',
+        subtitle: 'O Fogo Criador',
+        description: 'Para estimular circulação, metabolismo e aliviar cólicas.',
+        canDrink: 'Sim, com moderação. É um chá tradicional e poderoso.',
+        whoShouldNot: [
+            'Gestantes (pode induzir contrações)',
+            'Pessoas com pressão alta descompensada'
+        ],
+        benefits: [
+            { icon: '🩸', title: 'Circulação e Metabolismo', text: 'Estimula o fluxo sanguíneo e pode ajudar a baixar o açúcar no sangue.' },
+            { icon: '🌸', title: 'Alívio de Cólicas', text: 'Combate cólicas, gases e dores menstruais.' },
+            { icon: '☀️', title: 'Tônico Quente', text: 'Ideal para dias frios, fadiga ou recuperação pós-parto.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🪵', text: '1 pau de canela' },
+                { icon: '💧', text: '200 a 300 ml de água' },
+                { icon: '🔥', text: 'Ferver por 5 a 10 minutos' },
+                { icon: '☕', text: 'Beber quente, até 2 xícaras por dia.' }
+            ]
+        },
+        careWarning: {
+            title: 'Cuidados Importantes',
+            points: [
+                'Não é recomendado para gestantes.',
+                'Hipertensos devem consumir com moderação.'
             ]
         }
     }

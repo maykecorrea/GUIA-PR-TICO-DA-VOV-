@@ -272,7 +272,7 @@ export const recipes: Recipe[] = [
         }
     },
     {
-        key: 'cravo',
+        key: 'cravo-da-india',
         title: 'Sabonete de Fogo e Proteção',
         herb: 'Cravo-da-Índia',
         description: 'Para circulação, proteção espiritual e combate a fungos',
@@ -552,5 +552,27 @@ export const recipes: Recipe[] = [
             bestTime: 'Uso em rituais de autoamor ou quando desejar uma limpeza detox.'
         },
         warning: 'Testar em peles claras: o hibisco pode tingir a pele temporariamente.'
+    },
+    {
+        key: 'canela',
+        title: 'Sabonete de Fogo Ritualístico',
+        herb: 'Canela',
+        description: 'Atrativo, afrodisíaco e protetor',
+        color: '#78350f',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de pau de canela', amount: '4 colheres (coada)' },
+            { name: 'Pó de canela', amount: '1 colher de chá (leve esfoliante)' },
+            { name: 'Óleo essencial de canela', amount: '2-3 gotas' }
+        ],
+        indications: {
+            idealFor: [
+                'Rituais de sedução, prosperidade e empoderamento',
+                'Peles frias, desvitalizadas ou com má circulação',
+                'Aromaterapia afrodisíaca e vibrante'
+            ],
+            bestTime: 'Uso ritualístico para atração e abertura de caminhos.'
+        },
+        warning: 'Testar antes em pele sensível. Pode causar ardência.'
     }
 ];

@@ -22,6 +22,9 @@ function TeaCard({ tea }: { tea: Tea }) {
     'maria': 'bg-gradient-to-r from-green-100 to-lime-100 border-green-200',
     'rosas': 'bg-gradient-to-r from-rose-50 to-pink-100 border-rose-200',
     'hibisco': 'bg-gradient-to-r from-rose-100 to-red-200 border-rose-300',
+    'canela': 'bg-gradient-to-r from-amber-50 to-orange-100 border-amber-200',
+    'cravo-da-india': 'bg-gradient-to-r from-red-50 to-rose-100 border-red-200',
+    'erva-doce': 'bg-gradient-to-r from-lime-50 to-green-100 border-lime-200',
   };
 
   const titleColors: { [key: string]: string } = {
@@ -42,6 +45,9 @@ function TeaCard({ tea }: { tea: Tea }) {
     'maria': 'text-green-900',
     'rosas': 'text-rose-800',
     'hibisco': 'text-rose-800',
+    'canela': 'text-amber-800',
+    'cravo-da-india': 'text-red-800',
+    'erva-doce': 'text-lime-800',
   };
 
   const textColors: { [key: string]: string } = {
@@ -62,6 +68,9 @@ function TeaCard({ tea }: { tea: Tea }) {
     'maria': 'text-green-700',
     'rosas': 'text-rose-700',
     'hibisco': 'text-rose-700',
+    'canela': 'text-amber-700',
+    'cravo-da-india': 'text-red-700',
+    'erva-doce': 'text-lime-700',
   };
 
   const colorKey = tea.key;

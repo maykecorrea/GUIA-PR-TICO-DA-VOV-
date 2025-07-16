@@ -26,6 +26,9 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'rosas': 'bg-gradient-to-r from-rose-50 to-pink-50 border-rose-200',
     'artemisia': 'bg-gradient-to-r from-indigo-50 to-purple-100 border-indigo-200',
     'hibisco': 'bg-gradient-to-r from-rose-50 to-red-100 border-rose-200',
+    'canela': 'bg-gradient-to-r from-amber-50 to-orange-100 border-amber-200',
+    'cravo-da-india': 'bg-gradient-to-r from-red-50 to-rose-50 border-red-200',
+    'erva-doce': 'bg-gradient-to-r from-lime-50 to-green-100 border-lime-200',
   };
 
   const titleColors: { [key: string]: string } = {
@@ -42,6 +45,9 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'rosas': 'text-rose-800',
     'artemisia': 'text-indigo-800',
     'hibisco': 'text-rose-800',
+    'canela': 'text-amber-800',
+    'cravo-da-india': 'text-red-800',
+    'erva-doce': 'text-lime-800',
   };
    const textColors: { [key: string]: string } = {
     'goiaba': 'text-pink-700', 'mamao': 'text-orange-700', 'alecrim': 'text-blue-700',
@@ -57,6 +63,9 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'rosas': 'text-rose-700',
     'artemisia': 'text-indigo-700',
     'hibisco': 'text-rose-700',
+    'canela': 'text-amber-700',
+    'cravo-da-india': 'text-red-700',
+    'erva-doce': 'text-lime-700',
   };
    const stepColors: { [key: string]: string } = {
     'goiaba': 'bg-pink-500', 'mamao': 'bg-orange-500', 'alecrim': 'bg-blue-500',
@@ -72,6 +81,9 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'rosas': 'bg-rose-500',
     'artemisia': 'bg-indigo-500',
     'hibisco': 'bg-rose-500',
+    'canela': 'bg-amber-500',
+    'cravo-da-india': 'bg-red-500',
+    'erva-doce': 'bg-lime-500',
   };
   
   const colorKey = recipe.key;

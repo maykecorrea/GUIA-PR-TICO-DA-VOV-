@@ -18,6 +18,8 @@ export interface Herb {
     bonesAndNails?: string[];
     circulatorySystem?: string[];
     musculoskeletal?: string[];
+    cellularAction?: string[];
+    general?: string[];
   };
   spiritualUses: {
     energeticCleansing?: string[];
@@ -29,6 +31,7 @@ export interface Herb {
     associatedTo?: string[];
     innerWatersCleansing?: string[];
     meditation?: string[];
+    cellularPurification?: string[];
   };
   ritual?: {
     title: string;
@@ -63,6 +66,35 @@ export const herbs: Herb[] = [
     spiritualUses: {
       energeticCleansing: ['Remove energias densas', 'Cura do útero e feminino', 'Reconexão com a terra', 'Rituais pós-menstruação', 'Reprograma memórias uterinas'],
     },
+  },
+  {
+    id: 11,
+    slug: 'aranto',
+    name: 'Aranto',
+    scientificName: 'Kalanchoe daigremontiana / K. pinnata',
+    subtitle: 'A Planta da Libertação Celular e da Expulsão do Invasor Interno',
+    color: '#718096',
+    activePrinciples: [
+        { name: 'Bufadienolídeos', description: 'potentes compostos anticancerígenos e antiproliferativos' },
+        { name: 'Flavonoides', description: 'antioxidantes e regeneradores' },
+        { name: 'Triterpenos', description: 'anti-inflamatórios' },
+        { name: 'Mucilagens', description: 'cicatrizantes e protetores gástricos' },
+        { name: 'Taninos', description: 'antissépticos e adstringentes' },
+    ],
+    therapeuticUses: {
+        cellularAction: ['Inibe multiplicação de células tumorais (em estudos)', 'Auxilia em processos degenerativos crônicos', 'Co-adjuvante em casos de cistos, miomas e endometriose'],
+        respiratory: ['Ajuda no tratamento de bronquites, tosses e alergias'],
+        digestiveSystem: ['Atua no intestino inflamado, estômago e esôfago', 'Reduz azia, refluxo e desconforto gástrico'],
+        general: ['Alivia dores nas articulações e dores menstruais', 'Promove equilíbrio no sistema imune'],
+    },
+    spiritualUses: {
+        cellularPurification: ['Retirar trabalhos de doença espiritual', 'Romper ligações energéticas doentias (vampirismo)', 'Limpeza celular espiritual em casos de cistos e tumores'],
+    },
+    ritual: {
+        title: 'Banho Ritual de Expulsão',
+        description: 'Triture 3 folhas frescas com 1L de água, coe e jogue do pescoço para baixo após o banho. Pode ser feito por 7 dias seguidos, sempre em silêncio e à noite.'
+    },
+    specialWarning: 'Os bufadienolídeos, embora curativos, exigem moderação. O Aranto é uma planta medicinal com potencial tóxico em doses altas. Contraindicado para gestantes, lactantes, crianças e pessoas com doenças cardíacas.',
   },
   {
     id: 10,
@@ -311,3 +343,5 @@ export const herbs: Herb[] = [
     },
   }
 ];
+
+    

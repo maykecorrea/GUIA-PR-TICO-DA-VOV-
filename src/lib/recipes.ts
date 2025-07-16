@@ -35,6 +35,27 @@ export const recipes: Recipe[] = [
         ]
     },
     {
+        key: 'aranto',
+        title: 'Sabonete de Limpeza Profunda',
+        herb: 'Aranto',
+        description: 'Para renovação celular e defesa da pele',
+        color: '#718096',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Gel das folhas de aranto', amount: '2 colheres (triturado e coado)' },
+            { name: 'Óleo de copaíba ou melaleuca', amount: '1 colher de sopa' },
+            { name: 'Essência herbal ou lavanda (opcional)', amount: '10 gotas' }
+        ],
+        indications: {
+            idealFor: [
+                'Peles com psoríase, feridas ou alergias',
+                'Irritações cutâneas e picadas de inseto',
+                'Uso ritualístico para quebrar cargas espirituais pesadas',
+            ],
+            bestTime: 'Uso pontual para limpeza e regeneração.'
+        }
+    },
+    {
         key: 'camomila',
         title: 'Sabonete da Paz Profunda',
         herb: 'Camomila',
@@ -230,3 +251,5 @@ export const recipes: Recipe[] = [
         ]
     }
 ];
+
+    

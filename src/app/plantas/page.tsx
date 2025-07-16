@@ -1,7 +1,7 @@
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { herbs, Herb } from '@/lib/herbs';
-import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart, Bone, HeartPulse, ShieldCheck, Footprints, Droplet, Sprout, Milestone, Dna } from 'lucide-react';
+import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart, Bone, HeartPulse, ShieldCheck, Footprints, Droplet, Sprout, Milestone, Dna, TestTube2 } from 'lucide-react';
 import { ClientOnly } from '@/components/client-only';
 
 function EyeIcon() {
@@ -32,18 +32,19 @@ function PlantCard({ herb }: { herb: Herb }) {
         'cannabis': 'bg-gradient-to-br from-teal-50 to-green-100 border-teal-200',
         'amora': 'bg-gradient-to-br from-fuchsia-50 to-pink-100 border-fuchsia-200',
         'camomila': 'bg-gradient-to-br from-yellow-50 to-amber-100 border-yellow-200',
+        'aranto': 'bg-gradient-to-br from-slate-100 to-gray-200 border-slate-300',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
         'manjericao': 'text-purple-800', 'hortela': 'text-green-800', 'pinha': 'text-gray-800',
         'babosa': 'text-green-800', 'cavalinha': 'text-stone-800', 'cannabis': 'text-teal-800',
-        'amora': 'text-fuchsia-800', 'camomila': 'text-yellow-800',
+        'amora': 'text-fuchsia-800', 'camomila': 'text-yellow-800', 'aranto': 'text-slate-800',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
         'manjericao': 'text-purple-600', 'hortela': 'text-green-600', 'pinha': 'text-gray-600',
         'babosa': 'text-green-600', 'cavalinha': 'text-stone-600', 'cannabis': 'text-teal-600',
-        'amora': 'text-fuchsia-600', 'camomila': 'text-yellow-600',
+        'amora': 'text-fuchsia-600', 'camomila': 'text-yellow-600', 'aranto': 'text-slate-600',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';
@@ -86,7 +87,10 @@ function PlantCard({ herb }: { herb: Herb }) {
                         {herb.therapeuticUses.urinarySystem && <div><strong className={titleColors[colorKey]}><Droplet className="inline w-4 h-4 mr-1"/>Sistema Urinário:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.urinarySystem.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.bonesAndNails && <div><strong className={titleColors[colorKey]}><Bone className="inline w-4 h-4 mr-1"/>Ossos, Unhas e Cabelos:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.bonesAndNails.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.circulatorySystem && <div><strong className={titleColors[colorKey]}><HeartPulse className="inline w-4 h-4 mr-1"/>Sistema Circulatório:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.circulatorySystem.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
-                         {herb.therapeuticUses.musculoskeletal && <div><strong className={titleColors[colorKey]}><HeartPulse className="inline w-4 h-4 mr-1"/>Músculo-esquelético:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.musculoskeletal.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                        {herb.therapeuticUses.musculoskeletal && <div><strong className={titleColors[colorKey]}><HeartPulse className="inline w-4 h-4 mr-1"/>Músculo-esquelético:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.musculoskeletal.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                        {herb.therapeuticUses.cellularAction && <div><strong className={titleColors[colorKey]}><TestTube2 className="inline w-4 h-4 mr-1"/>Ação Celular:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.cellularAction.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                        {herb.therapeuticUses.general && <div><strong className={titleColors[colorKey]}><Shield className="inline w-4 h-4 mr-1"/>Geral:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.general.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+
                     </div>
                 </div>
                 <div className="bg-white p-5 rounded-xl shadow-sm">
@@ -103,6 +107,7 @@ function PlantCard({ herb }: { herb: Herb }) {
                         {herb.spiritualUses.archetypes && <div><strong className={titleColors[colorKey]}><JuremaIcon />Arquétipos:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.archetypes.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.spiritualUses.innerWatersCleansing && <div><strong className={titleColors[colorKey]}><Wind className="inline w-4 h-4 mr-1"/>Limpeza das Águas Internas:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.innerWatersCleansing.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.spiritualUses.meditation && <div><strong className={titleColors[colorKey]}><Dna className="inline w-4 h-4 mr-1"/>Meditação e Consciência:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.meditation.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                        {herb.spiritualUses.cellularPurification && <div><strong className={titleColors[colorKey]}><Wind className="inline w-4 h-4 mr-1"/>Purificação Celular:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.cellularPurification.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                     </div>
                 </div>
             </div>
@@ -173,7 +178,7 @@ export default function PlantasPage() {
                 </h2>
                 
                 <div className="space-y-8">
-                    {herbs.map(herb => (
+                    {herbs.sort((a, b) => a.id - b.id).map(herb => (
                         <PlantCard key={herb.id} herb={herb} />
                     ))}
                 </div>
@@ -183,3 +188,5 @@ export default function PlantasPage() {
     </>
   );
 }
+
+    

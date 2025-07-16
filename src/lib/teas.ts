@@ -32,6 +32,35 @@ export interface Tea {
 
 export const teas: Tea[] = [
     {
+        key: 'aranto',
+        title: 'Chá de Aranto',
+        subtitle: 'Uso Interno com Extrema Moderação',
+        description: 'Potente anti-inflamatório e auxiliar na limpeza celular',
+        canDrink: 'Sim, com moderação extrema e sob orientação. A dose máxima recomendada é de 1 folha por dia, por no máximo 15 dias.',
+        whoShouldNot: [
+            'Gestantes, lactantes e crianças pequenas',
+            'Pessoas com doenças cardíacas',
+            'Não exceder a dose de 1 folha por dia'
+        ],
+        benefits: [
+            { icon: '🧬', title: 'Ação Anticâncer (Popular)', text: 'Usado como coadjuvante em casos de câncer, cistos e miomas.' },
+            { icon: '💨', title: 'Limpeza de Mucosas', text: 'Ajuda em bronquites, tosses, alergias e refluxo.' },
+            { icon: '🌡️', title: 'Anti-inflamatório Geral', text: 'Alivia dores nas articulações e dores menstruais.' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '1 folha média fresca, lavada e picada' },
+                { icon: '💧', text: '250 ml de água quente (não fervente)' },
+                { icon: '⏰', text: 'Deixar em infusão por 10 minutos, tampado' },
+                { icon: '☕', text: 'Coar e beber 1 xícara ao dia' }
+            ],
+            tip: {
+                title: 'Ciclo de Uso',
+                text: 'Tomar por no máximo 15 dias e pausar por pelo menos 7 dias antes de um novo ciclo.'
+            }
+        }
+    },
+    {
         key: 'camomila',
         title: 'Chá de Camomila',
         subtitle: 'A Guardiã da Paz Celular',
@@ -279,3 +308,5 @@ export const teas: Tea[] = [
         }
     }
 ];
+
+    

@@ -32,6 +32,21 @@ export interface Tea {
 
 export const teas: Tea[] = [
     {
+        key: 'guine',
+        title: 'Chá de Guiné',
+        subtitle: 'Uso Interno PROIBIDO sem Orientação Profissional',
+        description: 'A Guiné é uma planta de poder para uso externo em banhos e defumações. A ingestão é tóxica e perigosa sem o conhecimento adequado.',
+        criticalWarning: {
+            title: 'NÃO FAÇA CHÁ DE GUINÉ PARA BEBER',
+            reasonTitle: 'Por que é perigoso?',
+            reasons: [
+                'Contém compostos que podem ser tóxicos para o sistema nervoso e fígado em doses incorretas.',
+                'É uma planta abortiva potente.',
+                'Sua força energética exige preparação e conhecimento; a ingestão pode abrir portais espirituais indesejados.'
+            ]
+        }
+    },
+    {
         key: 'arruda',
         title: 'Chá de Arruda',
         subtitle: 'Uso Interno PROIBIDO',
@@ -438,5 +453,3 @@ export const teas: Tea[] = [
         }
     }
 ];
-
-    

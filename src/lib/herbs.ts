@@ -501,7 +501,37 @@ export const herbs: Herb[] = [
         description: 'Tome um chá leve, acenda uma vela verde e tome um banho com o chá de boldo. Deite-se em silêncio, respire sentindo o fígado e diga: "Eu me limpo, eu me curo, eu me lembro da minha luz."'
     },
     pregnancyWarning: 'Deve ser usado com moderação, o excesso sobrecarrega o fígado. Evitar em gestantes.',
+  },
+  {
+    id: 17,
+    slug: 'guine',
+    name: 'Guiné',
+    icon: '🌿',
+    scientificName: 'Petiveria alliacea',
+    subtitle: 'A Guardiã da Alma e Rasgadora de Maldições',
+    color: '#14532d', 
+    activePrinciples: [
+      { name: 'Compostos sulfurados', description: 'ação bactericida e antifúngica semelhante ao alho' },
+      { name: 'Alcaloides', description: 'ação repelente e anti-inflamatória' },
+      { name: 'Compostos voláteis', description: 'associados à purificação astral' },
+      { name: 'Carga eletromagnética', description: 'possui uma aura vegetal naturalmente forte' }
+    ],
+    therapeuticUses: {
+      skin: ['Anti-inflamatória, cicatrizante e antisséptica', 'Micoses de pele e coceiras de fundo emocional', 'Dores musculares com origem energética'],
+      gynecological: ['Banho de assento para retirar cargas do ventre', 'Alivia sintomas ligados à opressão espiritual, cansaço e medo']
+    },
+    spiritualUses: {
+      psychicProtection: ['Corte de demanda e desobsessão', 'Limpeza de ancestralidade negativa', 'Fechamento de corpo e libertação energética profunda'],
+      associatedTo: ['Ogum (guerreiro e cortador)', 'Exu (guardiões de fronteira)', 'Arcanjo Miguel (corte do mal)', 'Pretos Velhos (cura do mato)']
+    },
+    extraInfo: {
+        title: 'Dica de Xamã',
+        description: 'Para proteger a casa, coloque uma folha de guiné num copo com sal grosso e água atrás da porta. Troque toda segunda-feira.'
+    },
+    ritual: {
+      title: 'Banho de Guiné (Corte e Limpeza)',
+      description: 'Ferva um punhado de guiné em 1 litro de água. Coe e, após seu banho normal, derrame do pescoço para baixo com firme intenção de corte e libertação.'
+    },
+    specialWarning: 'Planta de uso exclusivamente EXTERNO. A ingestão é TÓXICA e só deve ser feita com acompanhamento profissional experiente. Evite o uso por muitos dias seguidos. Não indicada para gestantes ou pessoas em depressão profunda sem acompanhamento.',
   }
 ];
-
-    

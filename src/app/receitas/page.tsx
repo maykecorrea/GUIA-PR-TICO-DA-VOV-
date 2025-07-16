@@ -17,6 +17,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'camomila': 'bg-gradient-to-r from-yellow-50 to-amber-100 border-yellow-200',
     'arruda': 'bg-gradient-to-r from-green-100 to-green-200 border-green-300',
     'boldo': 'bg-gradient-to-r from-green-100 to-lime-200 border-green-300',
+    'guine': 'bg-gradient-to-r from-gray-800 to-gray-900 border-gray-700',
   };
 
   const titleColors: { [key: string]: string } = {
@@ -24,21 +25,32 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'manjericao': 'text-purple-800', 'hortela': 'text-green-800', 'babosa': 'text-green-800',
     'cavalinha': 'text-stone-800', 'cannabis': 'text-teal-800', 'amora': 'text-fuchsia-800',
     'camomila': 'text-yellow-800', 'arruda': 'text-green-900', 'boldo': 'text-green-900',
+    'guine': 'text-green-100',
   };
    const textColors: { [key: string]: string } = {
     'goiaba': 'text-pink-700', 'mamao': 'text-orange-700', 'alecrim': 'text-blue-700',
     'manjericao': 'text-purple-700', 'hortela': 'text-green-700', 'babosa': 'text-green-700',
     'cavalinha': 'text-stone-700', 'cannabis': 'text-teal-700', 'amora': 'text-fuchsia-700',
     'camomila': 'text-yellow-700', 'arruda': 'text-green-700', 'boldo': 'text-green-700',
+    'guine': 'text-green-200',
   };
    const stepColors: { [key: string]: string } = {
     'goiaba': 'bg-pink-500', 'mamao': 'bg-orange-500', 'alecrim': 'bg-blue-500',
     'manjericao': 'bg-purple-500', 'hortela': 'bg-green-500', 'babosa': 'bg-green-500',
     'cavalinha': 'bg-stone-500', 'cannabis': 'bg-teal-500', 'amora': 'bg-fuchsia-500',
     'camomila': 'bg-yellow-500', 'arruda': 'bg-green-800', 'boldo': 'bg-green-800',
+    'guine': 'bg-green-600',
   };
   
   const colorKey = recipe.key;
+
+  const cardTextColor = colorKey === 'guine' ? 'text-gray-300' : `text-lg ${textColors[colorKey]}`;
+  const ingredientsBgColor = colorKey === 'guine' ? 'bg-gray-800/80' : 'bg-white';
+  const stepsBgColor = colorKey === 'guine' ? 'bg-gray-800/80' : 'bg-white';
+  const ingredientsTitleColor = colorKey === 'guine' ? 'text-green-200' : textColors[colorKey];
+  const ingredientItemTextColor = colorKey === 'guine' ? 'text-gray-200' : titleColors[colorKey];
+  const stepTextColor = colorKey === 'guine' ? 'text-gray-300' : 'text-gray-700';
+
 
   return (
     <div className={`recipe-card p-8 rounded-2xl border-2 shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${cardColors[colorKey]}`}>
@@ -46,50 +58,50 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
         <div className="text-5xl mb-4">🧼</div>
         <h3 className={`text-3xl font-serif font-bold mb-2 ${titleColors[colorKey]}`}>{recipe.title}</h3>
         <h4 className={`text-2xl font-serif mb-3 ${textColors[colorKey]}`}>{recipe.herb}</h4>
-        <p className={`text-lg ${textColors[colorKey]}`}>{recipe.description}</p>
+        <p className={cardTextColor}>{recipe.description}</p>
       </div>
 
       <div className="grid md:grid-cols-2 gap-8">
-        <div className="bg-white p-6 rounded-xl shadow-sm">
-          <h4 className={`text-xl font-semibold mb-4 ${textColors[colorKey]}`}>Ingredientes</h4>
+        <div className={`${ingredientsBgColor} p-6 rounded-xl shadow-sm`}>
+          <h4 className={`text-xl font-semibold mb-4 ${ingredientsTitleColor}`}>Ingredientes</h4>
           <ul className="space-y-3">
             {recipe.ingredients.map((item, index) => (
-              <li key={index} className="ingredient-item p-3 rounded-lg border hover:bg-green-50/50" style={{borderColor: recipe.color+'33'}}>
-                <strong className={titleColors[colorKey]}>{item.name}:</strong> {item.amount}
+              <li key={index} className="ingredient-item p-3 rounded-lg border hover:bg-green-50/10" style={{borderColor: recipe.color+'33'}}>
+                <strong className={ingredientItemTextColor}>{item.name}:</strong> <span className={colorKey === 'guine' ? 'text-gray-300' : ''}>{item.amount}</span>
               </li>
             ))}
           </ul>
         </div>
 
-        <div className="bg-white p-6 rounded-xl shadow-sm">
+        <div className={`${stepsBgColor} p-6 rounded-xl shadow-sm`}>
           {recipe.steps ? (
              <>
-              <h4 className={`text-xl font-semibold mb-4 ${textColors[colorKey]}`}>Modo de Preparo</h4>
+              <h4 className={`text-xl font-semibold mb-4 ${ingredientsTitleColor}`}>Modo de Preparo</h4>
               <div className="space-y-4">
                   {recipe.steps.map((step, index) => (
                   <div key={index} className="flex items-start">
                       <div className={`text-white text-sm font-bold w-8 h-8 rounded-full flex items-center justify-center mr-3 mt-1 shrink-0 ${stepColors[colorKey]}`}>
                           {index + 1}
                       </div>
-                      <p className="text-gray-700 text-sm">{step}</p>
+                      <p className={`${stepTextColor} text-sm`}>{step}</p>
                   </div>
                   ))}
               </div>
             </>
           ) : (
             <>
-              <h4 className={`text-xl font-semibold mb-4 ${textColors[colorKey]}`}>Indicações Especiais</h4>
+              <h4 className={`text-xl font-semibold mb-4 ${ingredientsTitleColor}`}>Indicações Especiais</h4>
                <div className="space-y-3 text-sm text-gray-700">
                   {recipe.indications?.idealFor && (
-                     <div className="bg-blue-50 p-3 rounded-lg">
+                     <div className="bg-blue-50/80 p-3 rounded-lg">
                         <strong className="text-blue-800">Ideal para pessoas com:</strong>
-                        <ul className="mt-2 ml-3 space-y-1">
+                        <ul className="mt-2 ml-3 space-y-1 text-blue-700">
                           {recipe.indications.idealFor.map((item, i) => <li key={i}>• {item}</li>)}
                         </ul>
                     </div>
                   )}
                   {recipe.indications?.bestTime && (
-                    <div className="bg-yellow-50 p-3 rounded-lg">
+                    <div className="bg-yellow-50/80 p-3 rounded-lg mt-3">
                         <strong className="text-yellow-800">Melhor horário:</strong>
                         <p className="text-yellow-700 mt-1">{recipe.indications.bestTime}</p>
                     </div>
@@ -100,8 +112,8 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
         </div>
       </div>
        {recipe.warning && (
-        <div className="mt-6 bg-red-50 border-l-4 border-red-400 p-4 rounded-r-lg">
-            <p className="text-red-700 text-sm">
+        <div className={`mt-6 ${colorKey === 'guine' ? 'bg-red-900/50 border-red-400' : 'bg-red-50 border-red-400'} border-l-4 p-4 rounded-r-lg`}>
+            <p className={`${colorKey === 'guine' ? 'text-red-200' : 'text-red-700'} text-sm`}>
                 <strong>⚠️ {recipe.warning}</strong>
             </p>
         </div>
@@ -135,5 +147,3 @@ export default function ReceitasPage() {
     </>
   );
 }
-
-    

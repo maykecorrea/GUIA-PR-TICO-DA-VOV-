@@ -47,6 +47,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'doce': 'bg-gradient-to-br from-lime-50 to-green-100 border-lime-200',
         'melissa': 'bg-gradient-to-br from-emerald-50 to-teal-100 border-emerald-200',
         'boldo': 'bg-gradient-to-br from-green-100 to-lime-200 border-green-300',
+        'guine': 'bg-gradient-to-br from-gray-800 to-gray-900 border-gray-700',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
@@ -54,7 +55,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'babosa': 'text-green-800', 'cavalinha': 'text-stone-800', 'cannabis': 'text-teal-800',
         'amora': 'text-fuchsia-800', 'camomila': 'text-yellow-800', 'aranto': 'text-slate-800',
         'cravo': 'text-red-800', 'arruda': 'text-green-900', 'doce': 'text-lime-800',
-        'melissa': 'text-emerald-800', 'boldo': 'text-green-900',
+        'melissa': 'text-emerald-800', 'boldo': 'text-green-900', 'guine': 'text-green-100',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
@@ -62,10 +63,12 @@ function PlantCard({ herb }: { herb: Herb }) {
         'babosa': 'text-green-600', 'cavalinha': 'text-stone-600', 'cannabis': 'text-teal-600',
         'amora': 'text-fuchsia-600', 'camomila': 'text-yellow-600', 'aranto': 'text-slate-600',
         'cravo': 'text-red-600', 'arruda': 'text-green-700', 'doce': 'text-lime-600',
-        'melissa': 'text-emerald-600', 'boldo': 'text-green-700',
+        'melissa': 'text-emerald-600', 'boldo': 'text-green-700', 'guine': 'text-green-300',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';
+
+    const cardTextColor = colorKey === 'guine' ? 'text-gray-300' : 'text-gray-700';
 
     return (
         <div id={herb.slug} className={`plant-card p-8 rounded-2xl border-2 shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${cardColors[colorKey]}`} style={{backgroundImage: "url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23059669' fill-opacity='0.03'%3E%3Cpath d='M30 30c0-11.046-8.954-20-20-20s-20 8.954-20 20 8.954 20 20 20 20-8.954 20-20zm0 0c0 11.046 8.954 20 20 20s20-8.954 20-20-8.954-20-20-20-20 8.954-20 20z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E\")"}}>
@@ -73,11 +76,11 @@ function PlantCard({ herb }: { herb: Herb }) {
                 <div className="text-6xl mb-4">{herb.icon}</div>
                 <h3 className={`text-3xl font-serif font-bold mb-2 ${titleColors[colorKey]}`}>{herb.name}</h3>
                 <p className={`text-lg italic ${subtitleColors[colorKey]}`}>({herb.scientificName})</p>
-                <p className="text-gray-700 mt-3">{herb.subtitle}</p>
+                <p className={`${cardTextColor} mt-3`}>{herb.subtitle}</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-6 mb-6">
-                <div className="bg-white p-5 rounded-xl shadow-sm">
+                <div className="bg-white/90 p-5 rounded-xl shadow-sm">
                     <h4 className={`text-lg font-semibold mb-3 flex items-center ${titleColors[colorKey]}`}>
                        <Sprout className="w-6 h-6 mr-2" /> Princípios Ativos
                     </h4>
@@ -90,7 +93,7 @@ function PlantCard({ herb }: { herb: Herb }) {
                         ))}
                     </ul>
                 </div>
-                <div className="bg-white p-5 rounded-xl shadow-sm">
+                <div className="bg-white/90 p-5 rounded-xl shadow-sm">
                     <h4 className={`text-lg font-semibold mb-3 flex items-center ${titleColors[colorKey]}`}>
                         <Droplets className="w-6 h-6 mr-2" /> Usos Terapêuticos
                     </h4>
@@ -112,7 +115,7 @@ function PlantCard({ herb }: { herb: Herb }) {
 
                     </div>
                 </div>
-                <div className="bg-white p-5 rounded-xl shadow-sm">
+                <div className="bg-white/90 p-5 rounded-xl shadow-sm">
                      <h4 className={`text-lg font-semibold mb-3 flex items-center ${titleColors[colorKey]}`}>
                         <EyeIcon /> Uso Espiritual
                     </h4>
@@ -208,5 +211,3 @@ export default function PlantasPage() {
     </>
   );
 }
-
-    

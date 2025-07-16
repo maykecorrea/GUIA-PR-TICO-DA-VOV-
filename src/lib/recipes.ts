@@ -354,7 +354,28 @@ export const recipes: Recipe[] = [
             ],
             bestTime: 'Uso pontual para descarrego e limpeza profunda.'
         }
+    },
+    {
+        key: 'guine',
+        title: 'Sabonete de Corte e Proteção',
+        herb: 'Guiné',
+        description: 'Para limpeza espiritual pesada e fechamento de corpo',
+        color: '#14532d',
+        ingredients: [
+            { name: 'Base glicerinada', amount: '500g' },
+            { name: 'Infusão forte de guiné', amount: '4 colheres (bem coada)' },
+            { name: 'Óleo essencial de cravo', amount: '3 gotas' },
+            { name: 'Óleo essencial de alecrim', amount: '3 gotas' },
+            { name: 'Pó de carvão ativado (opcional)', amount: '1 colher de chá' }
+        ],
+        indications: {
+            idealFor: [
+                'Pessoas que trabalham em ambientes densos (terapeutas, advogados)',
+                'Após rituais, brigas ou assédios energéticos',
+                'Quando se sentir vulnerável ou "carregado"'
+            ],
+            bestTime: 'Uso pontual para limpeza pesada, preferencialmente à noite.'
+        },
+        warning: 'Uso exclusivamente EXTERNO. A guiné é uma planta de poder e deve ser usada com respeito e intenção clara.'
     }
 ];
-
-    

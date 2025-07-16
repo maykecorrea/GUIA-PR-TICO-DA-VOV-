@@ -467,5 +467,26 @@ export const recipes: Recipe[] = [
             ],
             bestTime: 'Uso matinal para vigor ou quando sentir necessidade de renovação.'
         }
+    },
+    {
+        key: 'maria',
+        title: 'Sabonete de Limpeza Profunda (Mastruz)',
+        herb: 'Erva-de-Santa-Maria',
+        description: 'Para limpeza espiritual densa e proteção física.',
+        color: '#16a34a',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de folhas frescas', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de tea tree ou copaíba', amount: '5 gotas' },
+            { name: 'Carvão ativado ou argila verde (opcional)', amount: '1 colher de chá' },
+        ],
+        indications: {
+            idealFor: [
+                'Casos de micoses, feridas leves e alergias cutâneas.',
+                'Higiene espiritual pós-ritual ou atendimentos pesados.',
+                'Peles oleosas com tendência a inflamação.',
+            ],
+            bestTime: 'Uso pontual para limpezas energéticas e físicas profundas.'
+        }
     }
 ];

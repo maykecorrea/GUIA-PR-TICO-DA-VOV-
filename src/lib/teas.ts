@@ -568,5 +568,37 @@ export const teas: Tea[] = [
                 { icon: '☕', text: 'Tomar até 2 xícaras por dia.' }
             ]
         }
+    },
+    {
+        key: 'maria',
+        title: 'Chá de Erva-de-Santa-Maria (Mastruz)',
+        subtitle: 'O Grande Purificador (Uso com Cautela)',
+        description: 'Para limpeza de vermes, parasitas e auxílio em quadros infecciosos.',
+        canDrink: 'Sim, com muito cuidado e por curto período. A planta é forte e contém compostos que podem ser tóxicos em excesso.',
+        whoShouldNot: [
+            'Gestantes, lactantes e crianças pequenas.',
+            'O uso prolongado pode causar intoxicação, náuseas e vômitos.'
+        ],
+        benefits: [
+            { icon: '🦠', title: 'Vermífugo Natural', text: 'Eficaz contra lombrigas, oxiúros e outros parasitas intestinais.' },
+            { icon: '💨', title: 'Expectorante', text: 'Ótimo para bronquites, tosses e resfriados, ajudando a limpar as vias aéreas.' },
+            { icon: '🛡️', title: 'Anti-inflamatório', text: 'Auxilia na recuperação de gripes e infecções leves.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '5 folhas frescas (ou 1 colher de chá picada)' },
+                { icon: '💧', text: '200 ml de água quente' },
+                { icon: '⏰', text: 'Deixar em infusão por 5-7 minutos' },
+                { icon: '☕', text: 'Tomar 1 xícara por dia por no máximo 5 dias.' }
+            ]
+        },
+        careWarning: {
+            title: 'Contraindicações Sérias',
+            points: [
+                'Gestantes, lactantes e crianças pequenas NÃO devem usar.',
+                'Evitar uso prolongado — pode causar intoxicação hepática.',
+                'Sempre usar em ciclos curtos e com respeito à dosagem.'
+            ]
+        }
     }
 ];

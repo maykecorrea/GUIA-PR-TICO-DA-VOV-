@@ -267,7 +267,7 @@ export const herbs: Herb[] = [
     therapeuticUses: {
       skin: ['Dermatites e feridas', 'Micoses e coceiras crônicas', 'Psoríase e eczema', 'Renovação celular'],
       gynecological: ['Infecções fúngicas', 'Higienização profunda', 'Desinflamação energética'],
-      hair: ['Antifúngico para couro cabeludo', 'Fortalecedor da raiz'],
+      hair: ['Antifúngico para couro cabeludo', 'Fortalece a raiz'],
     },
     spiritualUses: {
       energeticCleansing: ['Remove larvas astrais', 'Limpa obsessores', '"Descama" traumas antigos', 'Pós-rituais espirituais'],
@@ -662,5 +662,34 @@ export const herbs: Herb[] = [
       description: 'Ferva 1L de água com folhas de pitanga e alecrim. Coe, deixe esfriar e jogue do pescoço para baixo ao entardecer, com a intenção de renovar suas energias e se proteger.'
     },
     pregnancyWarning: 'Evitar em grandes quantidades durante a gestação.',
+  },
+  {
+    id: 22,
+    slug: 'erva-de-santa-maria',
+    name: 'Erva-de-Santa-Maria (Mastruz)',
+    icon: '🌿',
+    scientificName: 'Chenopodium ambrosioides',
+    subtitle: 'A Grande Purificadora do Corpo e da Alma',
+    color: '#16a34a',
+    activePrinciples: [
+      { name: 'Ascaridol', description: 'antiparasitário e antimicrobiano potente' },
+      { name: 'Óleos essenciais voláteis', description: 'anti-inflamatórios e antifúngicos' },
+      { name: 'Saponinas e taninos', description: 'expectorantes e adstringentes' },
+      { name: 'Flavonoides', description: 'antioxidantes e imunomoduladores' }
+    ],
+    therapeuticUses: {
+      digestiveSystem: ['Eficaz contra lombrigas e outros vermes intestinais', 'Estimula a digestão e alivia dores abdominais leves'],
+      respiratory: ['Expectorante natural para bronquites, tosses e resfriados'],
+      general: ['Estimula a defesa natural do corpo', 'Auxilia na recuperação de infecções leves e inflamações']
+    },
+    spiritualUses: {
+      energeticCleansing: ['Expulsa miasmas, inveja, feitiços e obsessores'],
+      psychicProtection: ['Fortalece médiuns, rezadeiras e xamãs após sessões intensas'],
+    },
+    ritual: {
+      title: 'Banho Ritual de Descarrego',
+      description: 'Ferva um punhado de folhas frescas em 1L de água, abafe por 10 minutos. Jogue do pescoço para baixo em dias de Lua Minguante com a intenção de dissolver o que não te pertence e retornar ao seu centro.'
+    },
+    specialWarning: 'Planta forte que contém compostos que podem ser tóxicos em excesso. Contraindicada para gestantes, lactantes e crianças pequenas. O uso interno deve ser por curto período (máximo 5 dias) para evitar intoxicação.',
   }
 ];

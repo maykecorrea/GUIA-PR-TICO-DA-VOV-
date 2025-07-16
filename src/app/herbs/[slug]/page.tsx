@@ -2,14 +2,14 @@ import { herbs } from '@/lib/herbs';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { ArrowLeft, Beaker, Droplets, Leaf, TreePine, TriangleAlert } from 'lucide-react';
+import { ArrowLeft, Beaker, Droplets, Leaf, TreePine } from 'lucide-react';
 import { HerbDisclaimer } from '@/components/herb-disclaimer';
 import React from 'react';
 import { ClientOnly } from '@/components/client-only';
 
 function EyeIcon() {
   return (
-     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6 text-[#C72C6B]"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6 text-[#A67B5B]"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
   );
 }
 
@@ -44,12 +44,12 @@ export default async function HerbPage({ params }: { params: { slug: string } })
           </Link>
         </div>
 
-        <div className="bg-[#FEF5FA] rounded-2xl p-8 lg:p-12 shadow-sm border border-pink-100">
+        <div className="bg-[#FDF6E3] rounded-2xl p-8 lg:p-12 shadow-sm border border-[#EADDCA]">
             <article>
               <div className="text-center mb-12">
                   <Leaf className="h-12 w-12 mx-auto text-primary mb-2" />
-                  <h1 className="font-headline text-4xl lg:text-5xl text-[#C72C6B] mb-1">{herb.name}</h1>
-                  <p className="text-lg text-[#C72C6B]/80 italic mb-3">({herb.scientificName})</p>
+                  <h1 className="font-headline text-4xl lg:text-5xl text-[#A67B5B] mb-1">{herb.name}</h1>
+                  <p className="text-lg text-[#A67B5B]/80 italic mb-3">({herb.scientificName})</p>
                   <p className="text-muted-foreground text-lg">{herb.subtitle}</p>
               </div>
               
@@ -61,18 +61,18 @@ export default async function HerbPage({ params }: { params: { slug: string } })
 
               <div className="grid md:grid-cols-3 gap-8">
                 
-                <Card className="bg-white/80 shadow-lg border-pink-50">
+                <Card className="bg-white/80 shadow-lg border-[#EADDCA]">
                     <CardHeader>
-                        <CardTitle className="flex items-center gap-3 font-headline text-2xl text-[#C72C6B]">
+                        <CardTitle className="flex items-center gap-3 font-headline text-2xl text-[#A67B5B]">
                             <Beaker className="h-6 w-6" />
                             Princípios Ativos
                         </CardTitle>
                     </CardHeader>
-                    <CardContent className="space-y-4 text-[#C72C6B]/90">
+                    <CardContent className="space-y-4 text-[#A67B5B]/90">
                         <ul className="space-y-3">
                             {herb.activePrinciples.map((item, index) => (
                                 <li key={index} className="flex items-start gap-3">
-                                    <span className="text-[#C72C6B] mt-1.5">&#x25CF;</span>
+                                    <span className="text-[#A67B5B] mt-1.5">&#x25CF;</span>
                                     <span><span className="font-semibold">{item.name}:</span> {item.description}</span>
                                 </li>
                             ))}
@@ -80,43 +80,63 @@ export default async function HerbPage({ params }: { params: { slug: string } })
                     </CardContent>
                 </Card>
 
-                <Card className="bg-white/80 shadow-lg border-pink-50">
+                <Card className="bg-white/80 shadow-lg border-[#EADDCA]">
                     <CardHeader>
-                        <CardTitle className="flex items-center gap-3 font-headline text-2xl text-[#C72C6B]">
+                        <CardTitle className="flex items-center gap-3 font-headline text-2xl text-[#A67B5B]">
                             <Droplets className="h-6 w-6" />
                             Usos Terapêuticos
                         </CardTitle>
                     </CardHeader>
-                    <CardContent className="space-y-4 text-[#C72C6B]/90">
-                        <div>
-                            <h3 className="font-semibold text-[#C72C6B] mb-2">Uso Ginecológico:</h3>
+                    <CardContent className="space-y-4 text-[#A67B5B]/90">
+                        {herb.therapeuticUses.skin.length > 0 && (
+                          <div>
+                              <h3 className="font-semibold text-[#A67B5B] mb-2">Para a Pele:</h3>
+                              <ul className="list-disc list-inside space-y-1">
+                                  {herb.therapeuticUses.skin.map((item, index) => <li key={index}>{item}</li>)}
+                              </ul>
+                          </div>
+                        )}
+                         {herb.therapeuticUses.gynecological.length > 0 && (
+                          <div className="mt-4">
+                            <h3 className="font-semibold text-[#A67B5B] mb-2">Uso Ginecológico:</h3>
                             <ul className="list-disc list-inside space-y-1">
                                 {herb.therapeuticUses.gynecological.map((item, index) => <li key={index}>{item}</li>)}
                             </ul>
                         </div>
-                         <div>
-                            <h3 className="font-semibold text-[#C72C6B] mb-2 mt-4">Para a Pele:</h3>
+                         )}
+                         {herb.therapeuticUses.hair && herb.therapeuticUses.hair.length > 0 && (
+                          <div className="mt-4">
+                            <h3 className="font-semibold text-[#A67B5B] mb-2">Cabelos:</h3>
                             <ul className="list-disc list-inside space-y-1">
-                                {herb.therapeuticUses.skin.map((item, index) => <li key={index}>{item}</li>)}
+                                {herb.therapeuticUses.hair.map((item, index) => <li key={index}>{item}</li>)}
                             </ul>
                         </div>
+                         )}
                     </CardContent>
                 </Card>
 
-                <Card className="bg-white/80 shadow-lg border-pink-50">
+                <Card className="bg-white/80 shadow-lg border-[#EADDCA]">
                     <CardHeader>
-                        <CardTitle className="flex items-center gap-3 font-headline text-2xl text-[#C72C6B]">
+                        <CardTitle className="flex items-center gap-3 font-headline text-2xl text-[#A67B5B]">
                             <EyeIcon />
                             Uso Espiritual
                         </CardTitle>
                     </CardHeader>
-                    <CardContent className="space-y-4 text-[#C72C6B]/90">
+                    <CardContent className="space-y-4 text-[#A67B5B]/90">
                        <div>
-                            <h3 className="font-semibold text-[#C72C6B] mb-2">Limpeza Energética:</h3>
+                            <h3 className="font-semibold text-[#A67B5B] mb-2">Purificação Profunda:</h3>
                             <ul className="list-disc list-inside space-y-1">
                                 {herb.spiritualUses.energeticCleansing.map((item, index) => <li key={index}>{item}</li>)}
                             </ul>
                         </div>
+                        {herb.spiritualUses.archetypes && herb.spiritualUses.archetypes.length > 0 && (
+                           <div className="mt-4">
+                                <h3 className="font-semibold text-[#A67B5B] mb-2">Arquétipos:</h3>
+                                <ul className="list-disc list-inside space-y-1">
+                                    {herb.spiritualUses.archetypes.map((item, index) => <li key={index}>{item}</li>)}
+                                </ul>
+                            </div>
+                        )}
                     </CardContent>
                 </Card>
 

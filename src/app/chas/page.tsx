@@ -1,13 +1,15 @@
 
 "use client";
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { teas, Tea } from '@/lib/teas';
 import { ClientOnly } from '@/components/client-only';
 import { Input } from '@/components/ui/input';
-import { Search } from 'lucide-react';
+import { Search, LoaderCircle } from 'lucide-react';
+import { searchHerbsOrTeas } from '@/ai/flows/search-flow';
+import { useDebounce } from '@/hooks/use-debounce';
 
 function TeaCard({ tea }: { tea: Tea }) {
   const cardColors: { [key: string]: string } = {
@@ -210,23 +212,47 @@ function TeaCard({ tea }: { tea: Tea }) {
   );
 }
 
+const teaDataForAI = teas.map(tea => ({
+  key: tea.key,
+  name: tea.title,
+  description: tea.description,
+  uses: tea.benefits?.map(b => `${b.title}: ${b.text}`).join('; ') || '',
+}));
+
 export default function ChasPage() {
   const [searchTerm, setSearchTerm] = useState('');
   const [filteredTeas, setFilteredTeas] = useState(teas);
+  const [isSearching, setIsSearching] = useState(false);
+  const debouncedSearchTerm = useDebounce(searchTerm, 500);
+
+  const handleSearch = useCallback(async (query: string) => {
+    setIsSearching(true);
+    try {
+      const result = await searchHerbsOrTeas({ query, data: teaDataForAI });
+      const relevantTeas = teas.filter(tea => result.relevantKeys.includes(tea.key));
+      setFilteredTeas(relevantTeas);
+    } catch (error) {
+      console.error("Error during AI search:", error);
+      // Fallback to simple search on error
+      const lowercasedFilter = query.toLowerCase();
+      const filteredData = teas.filter((tea) => {
+        const benefitsText = tea.benefits?.map(b => `${b.title} ${b.text}`).join(' ').toLowerCase() || '';
+        return (
+          tea.title.toLowerCase().includes(lowercasedFilter) ||
+          tea.subtitle.toLowerCase().includes(lowercasedFilter) ||
+          tea.description.toLowerCase().includes(lowercasedFilter) ||
+          benefitsText.includes(lowercasedFilter)
+        );
+      });
+      setFilteredTeas(filteredData);
+    } finally {
+      setIsSearching(false);
+    }
+  }, []);
 
   useEffect(() => {
-    const lowercasedFilter = searchTerm.toLowerCase();
-    const filteredData = teas.filter((tea) => {
-      const benefitsText = tea.benefits?.map(b => `${b.title} ${b.text}`).join(' ').toLowerCase() || '';
-      return (
-        tea.title.toLowerCase().includes(lowercasedFilter) ||
-        tea.subtitle.toLowerCase().includes(lowercasedFilter) ||
-        tea.description.toLowerCase().includes(lowercasedFilter) ||
-        benefitsText.includes(lowercasedFilter)
-      );
-    });
-    setFilteredTeas(filteredData);
-  }, [searchTerm]);
+    handleSearch(debouncedSearchTerm);
+  }, [debouncedSearchTerm, handleSearch]);
 
   return (
     <>
@@ -243,7 +269,11 @@ export default function ChasPage() {
 
                 <div className="mb-8 max-w-lg mx-auto">
                     <div className="relative">
-                        <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
+                        {isSearching ? (
+                            <LoaderCircle className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400 animate-spin" />
+                        ) : (
+                            <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
+                        )}
                         <Input
                             type="text"
                             placeholder="Busque por chá, uso ou problema (ex: cólica, gripe...)"
@@ -260,7 +290,7 @@ export default function ChasPage() {
                             <TeaCard key={tea.key} tea={tea} />
                         ))
                     ) : (
-                        <p className="text-center text-gray-500 py-8">Nenhum chá encontrado para sua busca.</p>
+                       !isSearching && <p className="text-center text-gray-500 py-8">Nenhum chá encontrado para sua busca.</p>
                     )}
                 </div>
             </div>

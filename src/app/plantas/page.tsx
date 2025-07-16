@@ -1,13 +1,15 @@
 
 "use client";
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { herbs, Herb } from '@/lib/herbs';
-import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart, Bone, HeartPulse, ShieldCheck, Footprints, Droplet, Sprout, Milestone, Dna, TestTube2, Gem, Thermometer, Moon, Search } from 'lucide-react';
+import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart, Bone, HeartPulse, ShieldCheck, Footprints, Droplet, Sprout, Milestone, Dna, TestTube2, Gem, Thermometer, Moon, Search, LoaderCircle } from 'lucide-react';
 import { ClientOnly } from '@/components/client-only';
 import { Input } from '@/components/ui/input';
+import { searchHerbsOrTeas } from '@/ai/flows/search-flow';
+import { useDebounce } from '@/hooks/use-debounce';
 
 function MouthIcon() {
   return (
@@ -237,26 +239,50 @@ function PlantCard({ herb }: { herb: Herb }) {
     );
 }
 
+const herbDataForAI = herbs.map(herb => ({
+    key: herb.slug,
+    name: herb.name,
+    description: herb.subtitle,
+    uses: Object.values(herb.therapeuticUses).flat().join('; ') + ' ' + Object.values(herb.spiritualUses).flat().join('; ')
+}));
+
+
 export default function PlantasPage() {
   const [searchTerm, setSearchTerm] = useState('');
   const [filteredHerbs, setFilteredHerbs] = useState(herbs.sort((a, b) => a.id - b.id));
+  const [isSearching, setIsSearching] = useState(false);
+  const debouncedSearchTerm = useDebounce(searchTerm, 500);
+
+  const handleSearch = useCallback(async (query: string) => {
+    setIsSearching(true);
+    try {
+        const result = await searchHerbsOrTeas({ query, data: herbDataForAI });
+        const relevantHerbs = herbs.filter(herb => result.relevantKeys.includes(herb.slug));
+        setFilteredHerbs(relevantHerbs.sort((a, b) => a.id - b.id));
+    } catch (error) {
+        console.error("Error during AI search:", error);
+        // Fallback to simple text search
+        const lowercasedFilter = query.toLowerCase();
+        const filteredData = herbs.filter((herb) => {
+            const therapeuticUses = Object.values(herb.therapeuticUses).flat().join(' ').toLowerCase();
+            const spiritualUses = Object.values(herb.spiritualUses).flat().join(' ').toLowerCase();
+            return (
+                herb.name.toLowerCase().includes(lowercasedFilter) ||
+                herb.subtitle.toLowerCase().includes(lowercasedFilter) ||
+                herb.scientificName.toLowerCase().includes(lowercasedFilter) ||
+                therapeuticUses.includes(lowercasedFilter) ||
+                spiritualUses.includes(lowercasedFilter)
+            );
+        });
+        setFilteredHerbs(filteredData.sort((a, b) => a.id - b.id));
+    } finally {
+        setIsSearching(false);
+    }
+  }, []);
 
   useEffect(() => {
-    const lowercasedFilter = searchTerm.toLowerCase();
-    const filteredData = herbs.filter((herb) => {
-        const therapeuticUses = Object.values(herb.therapeuticUses).flat().join(' ').toLowerCase();
-        const spiritualUses = Object.values(herb.spiritualUses).flat().join(' ').toLowerCase();
-        
-        return (
-            herb.name.toLowerCase().includes(lowercasedFilter) ||
-            herb.subtitle.toLowerCase().includes(lowercasedFilter) ||
-            herb.scientificName.toLowerCase().includes(lowercasedFilter) ||
-            therapeuticUses.includes(lowercasedFilter) ||
-            spiritualUses.includes(lowercasedFilter)
-        );
-    });
-    setFilteredHerbs(filteredData.sort((a, b) => a.id - b.id));
-  }, [searchTerm]);
+    handleSearch(debouncedSearchTerm);
+  }, [debouncedSearchTerm, handleSearch]);
 
   return (
     <>
@@ -272,7 +298,11 @@ export default function PlantasPage() {
                 </h2>
                 <div className="mb-8 max-w-lg mx-auto">
                     <div className="relative">
-                        <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
+                        {isSearching ? (
+                            <LoaderCircle className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400 animate-spin" />
+                        ) : (
+                            <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
+                        )}
                         <Input
                             type="text"
                             placeholder="Busque por nome, uso ou problema (ex: ansiedade, pele...)"
@@ -289,7 +319,7 @@ export default function PlantasPage() {
                             <PlantCard key={herb.id} herb={herb} />
                         ))
                     ) : (
-                        <p className="text-center text-gray-500 py-8">Nenhuma planta encontrada para sua busca.</p>
+                        !isSearching && <p className="text-center text-gray-500 py-8">Nenhuma planta encontrada para sua busca.</p>
                     )}
                 </div>
             </div>

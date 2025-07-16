@@ -407,5 +407,36 @@ export const teas: Tea[] = [
                 text: 'Combine com camomila e um toque de erva-doce para um efeito relaxante potencializado.'
             }
         }
+    },
+    {
+        key: 'boldo',
+        title: 'Chá de Boldo-da-terra',
+        subtitle: 'A Folha do Fígado e da Verdade',
+        description: 'Para limpeza digestiva, alívio de náuseas e descarrego energético.',
+        canDrink: 'Sim, em doses leves e com moderação. O boldo é um remédio potente e não deve ser usado de forma contínua.',
+        whoShouldNot: [
+            'Gestantes e lactantes',
+            'Pessoas com doenças hepáticas graves (sem orientação)',
+            'O uso excessivo e prolongado sobrecarrega o fígado.'
+        ],
+        benefits: [
+            { icon: '🌿', title: 'Amigo do Fígado', text: 'Estimula a vesícula e o fígado, aliviando má digestão e "ressaca".' },
+            { icon: '🤢', title: 'Alivia Náuseas', text: 'Ajuda a diminuir enjoos e desconfortos estomacais.' },
+            { icon: '🔥', title: 'Limpeza Energética', text: 'Usado para descarrego e para limpar "peso" emocional.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🍃', text: '1 a 2 folhas frescas ou secas' },
+                { icon: '💧', text: '200 ml de água fervente' },
+                { icon: '⏰', text: 'Infusão por 5-10 minutos, tampado' },
+                { icon: '☕', text: 'Coar e beber 1 xícara, quando necessário.' }
+            ],
+            tip: {
+                title: 'Uso Pontual',
+                text: 'Não é um chá para o dia a dia. Use quando sentir necessidade de uma limpeza mais forte.'
+            }
+        }
     }
 ];
+
+    

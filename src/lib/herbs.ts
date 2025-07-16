@@ -472,5 +472,36 @@ export const herbs: Herb[] = [
       description: 'Ferva um punhado de arruda em 1L de água e coe. Após o banho higiênico, derrame do pescoço para baixo mentalizando: "Que tudo que não me pertence vá embora. Que a luz volte a brilhar em mim." Use no máximo 1x por semana.'
     },
     specialWarning: 'Planta de uso exclusivamente EXTERNO. A ingestão é tóxica, venenosa e abortiva em doses mínimas. Nunca use o óleo essencial puro na pele. Evitar completamente durante a gravidez.',
+  },
+  {
+    id: 16,
+    slug: 'boldo-da-terra',
+    name: 'Boldo-da-terra',
+    icon: '🍃',
+    scientificName: 'Plectranthus barbatus',
+    subtitle: 'A Folha do Fígado, da Verdade e do Descarrego',
+    color: '#15803d',
+    activePrinciples: [
+      { name: 'Óleo essencial', description: 'rico em carvacrol, timol e eugenol (bactericida)' },
+      { name: 'Flavonoides e alcaloides', description: 'antioxidantes' },
+      { name: 'Compostos amargos', description: 'ativam fígado e vesícula' },
+    ],
+    therapeuticUses: {
+      digestiveSystem: ['Estimula fígado, vesícula e estômago', 'Alivia náuseas, gases e refluxo', 'Usado para "ressaca espiritual" (e literal)'],
+      skin: ['Desintoxicante e levemente adstringente', 'Ajuda em acne, coceiras e inflamações de pele'],
+      gynecological: ['Banho de assento para limpeza sutil do útero', 'Auxilia na TPM ligada à sobrecarga do fígado'],
+    },
+    spiritualUses: {
+      energeticCleansing: ['Limpeza de energias pesadas e "peso" no corpo', 'Expurgo do que intoxica mente e espírito'],
+      emotionalHealing: ['Para momentos de "não aguento mais"', 'Reconexão com a própria integridade'],
+      associatedTo: ['Obaluaiê/Omolu (cura profunda)', 'Arcanjo Rafael (cura pelo amargo)', 'Nanã (purificação do passado)'],
+    },
+    ritual: {
+        title: 'Ritual Xamânico com Boldo',
+        description: 'Tome um chá leve, acenda uma vela verde e tome um banho com o chá de boldo. Deite-se em silêncio, respire sentindo o fígado e diga: "Eu me limpo, eu me curo, eu me lembro da minha luz."'
+    },
+    pregnancyWarning: 'Deve ser usado com moderação, o excesso sobrecarrega o fígado. Evitar em gestantes.',
   }
 ];
+
+    

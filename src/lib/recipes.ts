@@ -333,5 +333,28 @@ export const recipes: Recipe[] = [
             bestTime: 'Uso pontual (1x por semana ou quando necessário), preferencialmente à noite.'
         },
         warning: 'Uso exclusivamente EXTERNO. Não se exponha ao sol após o uso. Pode causar reações em peles sensíveis.'
+    },
+    {
+        key: 'boldo',
+        title: 'Sabonete Detox com Boldo',
+        herb: 'Boldo-da-terra',
+        description: 'Para desintoxicação física e energética',
+        color: '#15803d',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de boldo', amount: '4 colheres (coada)' },
+            { name: 'Álcool de cereais', amount: '1 colher de sopa' },
+            { name: 'Óleo essencial de hortelã ou alecrim', amount: '3-6 gotas' }
+        ],
+        indications: {
+            idealFor: [
+                'Peles intoxicadas e inflamadas (acne)',
+                'Limpeza de aura para terapeutas e cuidadores',
+                'Após excessos (festas, rituais densos, surtos emocionais)',
+            ],
+            bestTime: 'Uso pontual para descarrego e limpeza profunda.'
+        }
     }
 ];
+
+    

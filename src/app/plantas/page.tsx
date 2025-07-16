@@ -44,18 +44,25 @@ function PlantCard({ herb }: { herb: Herb }) {
         'aranto': 'bg-gradient-to-br from-slate-100 to-gray-200 border-slate-300',
         'cravo': 'bg-gradient-to-br from-red-50 to-rose-100 border-red-200',
         'arruda': 'bg-gradient-to-br from-green-100 to-green-200 border-green-300',
+        'doce': 'bg-gradient-to-br from-lime-50 to-green-100 border-lime-200',
+        'melissa': 'bg-gradient-to-br from-emerald-50 to-teal-100 border-emerald-200',
+        'boldo': 'bg-gradient-to-br from-green-100 to-lime-200 border-green-300',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
         'manjericao': 'text-purple-800', 'hortela': 'text-green-800', 'pinha': 'text-gray-800',
         'babosa': 'text-green-800', 'cavalinha': 'text-stone-800', 'cannabis': 'text-teal-800',
-        'amora': 'text-fuchsia-800', 'camomila': 'text-yellow-800', 'aranto': 'text-slate-800', 'cravo': 'text-red-800', 'arruda': 'text-green-900',
+        'amora': 'text-fuchsia-800', 'camomila': 'text-yellow-800', 'aranto': 'text-slate-800',
+        'cravo': 'text-red-800', 'arruda': 'text-green-900', 'doce': 'text-lime-800',
+        'melissa': 'text-emerald-800', 'boldo': 'text-green-900',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
         'manjericao': 'text-purple-600', 'hortela': 'text-green-600', 'pinha': 'text-gray-600',
         'babosa': 'text-green-600', 'cavalinha': 'text-stone-600', 'cannabis': 'text-teal-600',
-        'amora': 'text-fuchsia-600', 'camomila': 'text-yellow-600', 'aranto': 'text-slate-600', 'cravo': 'text-red-600', 'arruda': 'text-green-700',
+        'amora': 'text-fuchsia-600', 'camomila': 'text-yellow-600', 'aranto': 'text-slate-600',
+        'cravo': 'text-red-600', 'arruda': 'text-green-700', 'doce': 'text-lime-600',
+        'melissa': 'text-emerald-600', 'boldo': 'text-green-700',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';
@@ -201,3 +208,5 @@ export default function PlantasPage() {
     </>
   );
 }
+
+    

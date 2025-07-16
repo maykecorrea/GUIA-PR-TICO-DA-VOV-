@@ -15,6 +15,7 @@ function TeaCard({ tea }: { tea: Tea }) {
     'camomila': 'bg-gradient-to-r from-yellow-50 to-amber-100 border-yellow-200',
     'aranto': 'bg-gradient-to-r from-slate-100 to-gray-200 border-slate-300',
     'arruda': 'bg-gradient-to-r from-red-100 to-red-200 border-red-300',
+    'boldo': 'bg-gradient-to-r from-green-100 to-lime-200 border-green-300',
   };
 
   const titleColors: { [key: string]: string } = {
@@ -28,6 +29,7 @@ function TeaCard({ tea }: { tea: Tea }) {
     'camomila': 'text-yellow-800',
     'aranto': 'text-slate-800',
     'arruda': 'text-red-900',
+    'boldo': 'text-green-900',
   };
 
   const textColors: { [key: string]: string } = {
@@ -41,6 +43,7 @@ function TeaCard({ tea }: { tea: Tea }) {
     'camomila': 'text-yellow-700',
     'aranto': 'text-slate-700',
     'arruda': 'text-red-800',
+    'boldo': 'text-green-700',
   };
 
   const colorKey = tea.key;
@@ -173,3 +176,5 @@ export default function ChasPage() {
     </>
   );
 }
+
+    

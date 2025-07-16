@@ -764,5 +764,35 @@ export const teas: Tea[] = [
                 'O uso tópico (na pele) é mais seguro para a maioria das pessoas.',
             ]
         }
+    },
+    {
+        key: 'anis-estrelado',
+        title: 'Chá de Anis-estrelado',
+        subtitle: 'A Estrela da Calma e da Digestão',
+        description: 'Para digestão, relaxamento e combate a gripes.',
+        canDrink: 'Sim, é um chá seguro e aromático para a maioria das pessoas.',
+        whoShouldNot: [
+            'Evitar uso prolongado ou em grandes quantidades para gestantes e crianças pequenas.',
+        ],
+        benefits: [
+            { icon: '💨', title: 'Alívio Digestivo', text: 'Melhora a digestão e alivia cólicas e gases.' },
+            { icon: '🦠', title: 'Combate a Gripe', text: 'Auxilia no combate a gripes e resfriados, atuando como expectorante.' },
+            { icon: '😴', title: 'Promove Relaxamento', text: 'Combate a insônia e alivia o estresse.' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌟', text: '1 a 2 estrelas de anis' },
+                { icon: '💧', text: '250 ml de água quente' },
+                { icon: '⏰', text: 'Deixar em infusão por 5 a 10 minutos' },
+                { icon: '☕', text: 'Beber até 3 vezes ao dia.' },
+            ]
+        },
+        careWarning: {
+            title: 'Moderação é a Chave',
+            points: [
+                'O uso excessivo pode ser neurotóxico.',
+                'Sempre use com moderação, especialmente em crianças e gestantes.',
+            ]
+        }
     }
 ];

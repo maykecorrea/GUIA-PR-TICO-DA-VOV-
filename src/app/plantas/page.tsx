@@ -58,6 +58,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'hibisco': 'bg-gradient-to-br from-rose-100 to-red-200 border-rose-300',
         'canela': 'bg-gradient-to-br from-amber-100 to-orange-200 border-amber-300',
         'copaiba': 'bg-gradient-to-br from-amber-100 to-yellow-200 border-amber-300',
+        'anis-estrelado': 'bg-gradient-to-br from-indigo-50 to-violet-100 border-indigo-200',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
@@ -75,6 +76,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'hibisco': 'text-rose-800',
         'canela': 'text-amber-900',
         'copaiba': 'text-amber-900',
+        'anis-estrelado': 'text-indigo-800',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
@@ -92,6 +94,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'hibisco': 'text-rose-600',
         'canela': 'text-amber-700',
         'copaiba': 'text-amber-700',
+        'anis-estrelado': 'text-indigo-600',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';
@@ -141,6 +144,8 @@ function PlantCard({ herb }: { herb: Herb }) {
                         {herb.therapeuticUses.cellularAction && <div><strong className={titleColors[colorKey]}><TestTube2 className="inline w-4 h-4 mr-1"/>Ação Celular:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.cellularAction.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.oralHealth && <div><strong className={titleColors[colorKey]}><MouthIcon />Saúde Bucal:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.oralHealth.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.thermoregulator && <div><strong className={titleColors[colorKey]}><Thermometer className="inline w-4 h-4 mr-1"/>Termorregulador:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.thermoregulator.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                        {herb.therapeuticUses.antimicrobial && <div><strong className={titleColors[colorKey]}><Shield className="inline w-4 h-4 mr-1"/>Antimicrobiano:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.antimicrobial.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                        {herb.therapeuticUses.relaxing && <div><strong className={titleColors[colorKey]}><HandHeart className="inline w-4 h-4 mr-1"/>Relaxante:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.relaxing.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.general && <div><strong className={titleColors[colorKey]}><Shield className="inline w-4 h-4 mr-1"/>Geral:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.general.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
 
                     </div>
@@ -161,6 +166,7 @@ function PlantCard({ herb }: { herb: Herb }) {
                         {herb.spiritualUses.meditation && <div><strong className={titleColors[colorKey]}><Dna className="inline w-4 h-4 mr-1"/>Meditação e Consciência:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.meditation.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.spiritualUses.cellularPurification && <div><strong className={titleColors[colorKey]}><Wind className="inline w-4 h-4 mr-1"/>Purificação Celular:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.cellularPurification.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.spiritualUses.personalPower && <div><strong className={titleColors[colorKey]}><Gem className="inline w-4 h-4 mr-1"/>Poder Pessoal:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.personalPower.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                        {herb.spiritualUses.purificationAndProtection && <div><strong className={titleColors[colorKey]}><Shield className="inline w-4 h-4 mr-1"/>Purificação e Proteção:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.spiritualUses.purificationAndProtection.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                     </div>
                 </div>
             </div>

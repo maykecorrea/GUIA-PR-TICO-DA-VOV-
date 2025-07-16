@@ -596,5 +596,26 @@ export const recipes: Recipe[] = [
             bestTime: 'Uso diário ou em momentos que a pele necessita de regeneração.'
         },
         warning: 'Alergias são raras, mas possíveis. Faça um teste de toque antes do uso generalizado.'
+    },
+    {
+        key: 'anis-estrelado',
+        title: 'Sabonete Aromático de Anis-estrelado',
+        herb: 'Anis-estrelado',
+        description: 'Para limpeza suave e relaxamento, com um toque de magia.',
+        color: '#4f46e5',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de anis-estrelado', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de lavanda ou camomila', amount: '5-8 gotas' },
+            { name: '1 anis-estrelado inteiro (opcional)', amount: 'para decorar cada sabonete' }
+        ],
+        indications: {
+            idealFor: [
+                'Pele normal a seca.',
+                'Banhos relaxantes para aliviar o estresse do dia.',
+                'Rituais de proteção e para atrair sorte.'
+            ],
+            bestTime: 'Uso noturno para promover um sono tranquilo e reparador.'
+        }
     }
 ];

@@ -24,6 +24,8 @@ export interface Herb {
     general?: string[];
     thermoregulator?: string[];
     visionAndDreams?: string[];
+    antimicrobial?: string[];
+    relaxing?: string[];
   };
   spiritualUses: {
     energeticCleansing?: string[];
@@ -37,6 +39,7 @@ export interface Herb {
     meditation?: string[];
     cellularPurification?: string[];
     personalPower?: string[];
+    purificationAndProtection?: string[];
   };
   ritual?: {
     title: string;
@@ -866,5 +869,29 @@ export const herbs: Herb[] = [
       description: 'Misture 1L de água morna com algumas gotas do óleo-resina de copaíba. Aplique do pescoço para baixo em momentos de limpeza energética intensa, visualizando uma luz dourada protetora vindo da terra.'
     },
     specialWarning: 'O uso interno do óleo de copaíba deve ser feito com cuidado e sob orientação profissional. Sempre faça um teste de toque na pele antes do uso para verificar possíveis alergias.',
+  },
+  {
+    id: 30,
+    slug: 'anis-estrelado',
+    name: 'Anis-estrelado',
+    icon: '🌟',
+    scientificName: 'Illicium verum',
+    subtitle: 'A Estrela da Proteção, da Digestão e da Magia',
+    color: '#4f46e5',
+    activePrinciples: [
+        { name: 'Anetol', description: 'responsável pelo aroma doce e propriedades antiespasmódicas' },
+        { name: 'Óleos essenciais', description: 'ação antimicrobiana, antioxidante e digestiva' },
+        { name: 'Taninos', description: 'leve efeito adstringente' },
+    ],
+    therapeuticUses: {
+        digestiveSystem: ['Alivia gases, cólicas e má digestão', 'Estimula o apetite e o fluxo da bile', 'Combate náuseas e enjôos'],
+        antimicrobial: ['Combate infecções leves no trato respiratório e digestivo'],
+        respiratory: ['Ação expectorante, ajuda a aliviar tosses e bronquites'],
+        relaxing: ['Auxilia no relaxamento muscular e no alívio do estresse', 'Promove o sono tranquilo'],
+    },
+    spiritualUses: {
+        purificationAndProtection: ['Purificação de ambientes e pessoas', 'Atração de sorte, prosperidade e proteção contra energias negativas', 'Eleva a vibração e clareia o pensamento'],
+    },
+    specialWarning: 'Evitar uso prolongado ou em grandes quantidades para gestantes e crianças pequenas.',
   }
 ];

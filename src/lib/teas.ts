@@ -336,5 +336,33 @@ export const teas: Tea[] = [
                 'Gestantes devem evitar o consumo sem orientação médica.'
             ]
         }
+    },
+    {
+        key: 'erva-doce',
+        title: 'Chá de Erva-Doce',
+        subtitle: 'O Alívio do Vento Interno',
+        description: 'Calmante, digestivo e carinhoso com o ventre',
+        canDrink: 'Sim, é muito seguro e tradicional, inclusive para crianças e gestantes (com moderação).',
+        benefits: [
+            { icon: '💨', title: 'Antiflatulento e Digestivo', text: 'Alivia gases, inchaços e má digestão.' },
+            { icon: '🌸', title: 'Alívio de Cólicas', text: 'Ameniza cólicas menstruais e intestinais, inclusive em bebês.' },
+            { icon: '😴', title: 'Relaxante Suave', text: 'Induz ao relaxamento e a um sono tranquilo.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '1 colher de chá de sementes levemente amassadas' },
+                { icon: '💧', text: '200 ml de água fervente' },
+                { icon: '⏰', text: 'Infundir por 10 minutos, tampado' },
+                { icon: '☕', text: 'Coar e beber até 3x ao dia.' }
+            ],
+            tip: {
+                title: 'Sinergia Calmante',
+                text: 'Combine com camomila ou melissa para potencializar o efeito relaxante antes de dormir.'
+            }
+        },
+        careWarning: {
+            title: 'Cuidados Importantes',
+            points: ['Evitar excesso em gestantes ou quem tem histórico de doenças hormônio-dependentes.']
+        }
     }
 ];

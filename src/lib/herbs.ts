@@ -384,5 +384,33 @@ export const herbs: Herb[] = [
       description: 'Ferva 7 cravos em 1L de água (pode adicionar canela). Tome do pescoço para baixo com intenção de expulsar inveja e apatia, e firmar seu poder pessoal.',
     },
     pregnancyWarning: 'Evitar o uso em gestantes. Usar com cautela em peles sensíveis.',
+  },
+  {
+    id: 13,
+    slug: 'erva-doce',
+    name: 'Erva-Doce',
+    icon: '🌼',
+    scientificName: 'Foeniculum vulgare',
+    subtitle: 'A Guardiã da Doçura, do Útero e do Alívio do Vento Interno',
+    color: '#a3e635',
+    activePrinciples: [
+        { name: 'Anetol', description: 'antiespasmódico, digestivo, carminativo' },
+        { name: 'Fenchona', description: 'estimulante e expectorante' },
+        { name: 'Flavonoides', description: 'antioxidantes, reguladores hormonais' },
+        { name: 'Óleo essencial de funcho', description: 'regulador do ciclo menstrual e da digestão' },
+    ],
+    therapeuticUses: {
+        digestiveSystem: ['Alivia gases, inchaços, azia e má digestão', 'Excelente para bebês com cólicas (chá leve)', 'Suaviza o trato gastrointestinal irritado'],
+        gynecological: ['Regula menstruação e ameniza cólicas', 'Estimula a produção de leite em lactantes', 'Acalma o útero emocional (TPM, menopausa)'],
+        nervousSystem: ['Calmante leve, ajuda no sono e na ansiedade', 'Indicada para crianças agitadas ou com insônia leve'],
+    },
+    spiritualUses: {
+        emotionalHealing: ['Abre caminhos amorosos e energias suaves', 'Desinflama campos sutis "azedos" ou "raivosos"'],
+    },
+    ritual: {
+        title: 'Banho Ritual de Doçura',
+        description: 'Ferva 1L de água com 1 colher de sopa de sementes. Coe e jogue do pescoço para baixo com intenção de reconectar-se ao prazer da vida e ao afeto. Ideal para reaproximar casais.',
+    },
+    pregnancyWarning: 'Evitar excesso em gestantes ou quem tem histórico de doenças hormônio-dependentes.',
   }
 ];

@@ -270,5 +270,26 @@ export const recipes: Recipe[] = [
             'Despeje nas formas e aguarde a cura.'
         ],
         warning: 'Pode ser irritante para peles muito sensíveis. Faça sempre um teste de toque antes do uso generalizado.'
+    },
+    {
+        key: 'erva-doce',
+        title: 'Sabonete da Doçura Uterina',
+        herb: 'Erva-Doce',
+        description: 'Para descanso, leveza emocional e pele delicada',
+        color: '#a3e635',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de erva-doce', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de funcho', amount: '2-4 gotas' },
+            { name: 'Mel (opcional)', amount: '1 colher de chá' }
+        ],
+        indications: {
+            idealFor: [
+                'Peles delicadas, sensíveis e ressecadas',
+                'Higiene íntima em momentos de TPM ou tensão',
+                'Aromaterapia suave para bebês e mães'
+            ],
+            bestTime: 'Banhos noturnos para relaxamento.'
+        }
     }
 ];

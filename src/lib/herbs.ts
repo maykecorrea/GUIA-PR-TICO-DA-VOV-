@@ -691,5 +691,33 @@ export const herbs: Herb[] = [
       description: 'Ferva um punhado de folhas frescas em 1L de água, abafe por 10 minutos. Jogue do pescoço para baixo em dias de Lua Minguante com a intenção de dissolver o que não te pertence e retornar ao seu centro.'
     },
     specialWarning: 'Planta forte que contém compostos que podem ser tóxicos em excesso. Contraindicada para gestantes, lactantes e crianças pequenas. O uso interno deve ser por curto período (máximo 5 dias) para evitar intoxicação.',
+  },
+  {
+    id: 23,
+    slug: 'rosas',
+    name: 'Rosas',
+    icon: '🌹',
+    scientificName: 'Rosa spp.',
+    subtitle: 'As Guardiãs do Amor, da Beleza e da Frequência do Coração',
+    color: '#f472b6',
+    activePrinciples: [
+      { name: 'Óleo essencial de rosa', description: 'antidepressivo, harmonizador hormonal, afrodisíaco' },
+      { name: 'Taninos', description: 'adstringentes e cicatrizantes para a pele' },
+      { name: 'Flavonoides', description: 'antioxidantes, regeneradores celulares' },
+      { name: 'Mucilagens', description: 'calmantes, hidratantes e anti-inflamatórias suaves' }
+    ],
+    therapeuticUses: {
+      emotionalSystem: ['Acalma o coração ferido e ansioso', 'Eleva a autoestima e a confiança feminina', 'Suaviza traumas emocionais e bloqueios afetivos'],
+      skin: ['Hidrata, suaviza e regenera a pele', 'Indicada para peles sensíveis, maduras ou inflamadas', 'Clareia manchas leves e fecha poros'],
+      gynecological: ['Harmoniza o útero emocional e físico', 'Usada em banhos pós-menstruais, pós-parto ou de reconexão', 'Atua como afrodisíaco sutil e purificador vaginal']
+    },
+    spiritualUses: {
+      emotionalHealing: ['Banhos de amor-próprio, reconciliação e libertação emocional', 'Criação de amuletos e águas floridas', 'Rituais lunares, bodas, bênçãos e iniciações femininas']
+    },
+    ritual: {
+      title: 'Banho Ritual de Amor e Beleza',
+      description: 'Infusão de 3 rosas (branca, vermelha e rosa) em 1L de água quente. Pode adicionar mel, anis-estrelado ou água de flor de laranjeira. Jogar do pescoço para baixo, de preferência em noite de Lua Cheia, mentalizando a frase: “Que o amor me envolva. Que minha alma floresça. Que minha beleza seja o espelho do meu coração.”'
+    },
+    specialWarning: 'Evitar uso de rosas não orgânicas para ingestão (chás) devido a agrotóxicos. Sempre use pétalas de procedência segura e comestível.',
   }
 ];

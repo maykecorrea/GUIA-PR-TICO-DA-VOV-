@@ -488,5 +488,26 @@ export const recipes: Recipe[] = [
             ],
             bestTime: 'Uso pontual para limpezas energéticas e físicas profundas.'
         }
+    },
+    {
+        key: 'rosas',
+        title: 'Sabonete de Beleza e Amor-Próprio',
+        herb: 'Rosas',
+        description: 'Para pele delicada, autoestima e rituais de autocuidado.',
+        color: '#f472b6',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de pétalas', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de rosa ou gerânio', amount: '5-8 gotas' },
+            { name: 'Pétalas secas moídas (opcional)', amount: '1 colher de chá' },
+        ],
+        indications: {
+            idealFor: [
+                'Peles sensíveis, maduras, com rosácea ou ressecadas.',
+                'Rituais de amor-próprio, sedução e autocuidado.',
+                'Higiene íntima suave (especialmente com rosa branca).',
+            ],
+            bestTime: 'Uso diário, especialmente em banhos rituais e de autocuidado.'
+        }
     }
 ];

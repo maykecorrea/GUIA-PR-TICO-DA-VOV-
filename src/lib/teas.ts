@@ -600,5 +600,39 @@ export const teas: Tea[] = [
                 'Sempre usar em ciclos curtos e com respeito à dosagem.'
             ]
         }
+    },
+    {
+        key: 'rosas',
+        title: 'Chá de Rosas',
+        subtitle: 'A Frequência do Coração',
+        description: 'Chá suave para equilíbrio emocional, hormonal e digestivo.',
+        canDrink: 'Sim, desde que as pétalas sejam orgânicas e comestíveis (não tratadas com agrotóxicos).',
+        whoShouldNot: [
+            'Pessoas com alergia a rosas.',
+        ],
+        benefits: [
+            { icon: '💖', title: 'Calmante Emocional', text: 'Eleva a autoestima e suaviza traumas e bloqueios afetivos.' },
+            { icon: '🌸', title: 'Equilíbrio Hormonal', text: 'Especialmente útil na TPM e menopausa.' },
+            { icon: '🌿', title: 'Digestivo Suave', text: 'Alivia gases e ansiedade que afetam o estômago.' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌹', text: '1 colher de chá de pétalas secas' },
+                { icon: '💧', text: '200 ml de água quente (não fervente)' },
+                { icon: '⏰', text: 'Deixar em infusão por 5-7 minutos, tampado.' },
+                { icon: '☕', text: 'Coar e beber. Pode combinar com lavanda ou camomila.' }
+            ],
+             tip: {
+                title: 'Uso Ritualístico',
+                text: 'Ótimo para beber antes de rituais, banhos de lua ou para se reconectar com o feminino sagrado.'
+            }
+        },
+        careWarning: {
+            title: 'Atenção à Procedência',
+            points: [
+                'Nunca use pétalas de rosas de floriculturas, pois contêm agrotóxicos.',
+                'Certifique-se de que as rosas são de cultivo orgânico e próprias para consumo.',
+            ]
+        }
     }
 ];

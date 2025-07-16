@@ -1,11 +1,14 @@
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
+import { ClientOnly } from '@/components/client-only';
 
 export default function DicasPage() {
   return (
     <>
-      <Header />
-      <Nav activePath="/dicas" />
+      <ClientOnly>
+        <Header />
+        <Nav activePath="/dicas" />
+      </ClientOnly>
       <main className="max-w-6xl mx-auto px-6 py-8">
         <section id="tips" className="section-content active">
             <div className="bg-white rounded-2xl shadow-xl p-8 mb-8">

@@ -1,6 +1,7 @@
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { recipes, Recipe } from '@/lib/recipes';
+import { ClientOnly } from '@/components/client-only';
 
 function RecipeCard({ recipe }: { recipe: Recipe }) {
   const cardColors: { [key: string]: string } = {
@@ -99,8 +100,10 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
 export default function ReceitasPage() {
   return (
     <>
-      <Header />
-      <Nav activePath="/receitas"/>
+      <ClientOnly>
+        <Header />
+        <Nav activePath="/receitas"/>
+      </ClientOnly>
       <main className="max-w-6xl mx-auto px-6 py-8">
         <section id="recipes" className="section-content active">
             <div className="bg-white rounded-2xl shadow-xl p-8 mb-8">

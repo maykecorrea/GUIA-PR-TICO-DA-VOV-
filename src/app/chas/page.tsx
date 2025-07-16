@@ -1,6 +1,7 @@
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { teas, Tea } from '@/lib/teas';
+import { ClientOnly } from '@/components/client-only';
 
 function TeaCard({ tea }: { tea: Tea }) {
   const cardColors: { [key: string]: string } = {
@@ -114,8 +115,10 @@ function TeaCard({ tea }: { tea: Tea }) {
 export default function ChasPage() {
   return (
     <>
-      <Header />
-      <Nav activePath="/chas"/>
+      <ClientOnly>
+        <Header />
+        <Nav activePath="/chas"/>
+      </ClientOnly>
       <main className="max-w-6xl mx-auto px-6 py-8">
         <section id="teas" className="section-content active">
             <div className="bg-white rounded-2xl shadow-xl p-8 mb-8">

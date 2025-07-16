@@ -2,6 +2,7 @@ import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { herbs, Herb } from '@/lib/herbs';
 import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart } from 'lucide-react';
+import { ClientOnly } from '@/components/client-only';
 
 function EyeIcon() {
   return (
@@ -133,8 +134,10 @@ function PlantCard({ herb }: { herb: Herb }) {
 export default function PlantasPage() {
   return (
     <>
-      <Header />
-      <Nav activePath="/plantas"/>
+      <ClientOnly>
+        <Header />
+        <Nav activePath="/plantas"/>
+      </ClientOnly>
       <main className="max-w-6xl mx-auto px-6 py-8">
          <section id="plants" className="section-content active">
             <div className="bg-white rounded-2xl shadow-xl p-8 mb-8">

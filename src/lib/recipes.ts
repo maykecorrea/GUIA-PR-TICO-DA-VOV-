@@ -35,6 +35,28 @@ export const recipes: Recipe[] = [
         ]
     },
     {
+        key: 'artemisia',
+        title: 'Sabonete Ritual da Bruxa Lunar',
+        herb: 'Artemísia',
+        description: 'Limpa, ativa e protege o campo intuitivo',
+        color: '#4338ca',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão de folhas e flores secas', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de lavanda, sálvia ou ylang-ylang', amount: '5-8 gotas' },
+            { name: 'Pó de artemísia seco (opcional)', amount: '1 colher de chá' },
+        ],
+        indications: {
+            idealFor: [
+                'Rituais de Lua Cheia e menstruação',
+                'Peles sensíveis emocionalmente (estresse, sobrecarga)',
+                'Mulheres que querem se reconectar com seu poder interior',
+            ],
+            bestTime: 'Uso ritualístico, especialmente em noites de lua cheia ou minguante.'
+        },
+        warning: 'Evitar em peles com feridas abertas. Não recomendado para gestantes.'
+    },
+    {
         key: 'aranto',
         title: 'Sabonete de Limpeza Profunda',
         herb: 'Aranto',

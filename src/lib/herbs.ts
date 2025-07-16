@@ -23,6 +23,7 @@ export interface Herb {
     oralHealth?: string[];
     general?: string[];
     thermoregulator?: string[];
+    visionAndDreams?: string[];
   };
   spiritualUses: {
     energeticCleansing?: string[];
@@ -71,6 +72,34 @@ export const herbs: Herb[] = [
     spiritualUses: {
       energeticCleansing: ['Remove energias densas', 'Cura do útero e feminino', 'Reconexão com a terra', 'Rituais pós-menstruação', 'Reprograma memórias uterinas'],
     },
+  },
+  {
+    id: 25,
+    slug: 'artemisia',
+    name: 'Artemísia',
+    icon: '🌕',
+    scientificName: 'Artemisia vulgaris',
+    subtitle: 'A Planta das Bruxas, dos Sonhos e do Útero Visionário',
+    color: '#4338ca',
+    activePrinciples: [
+        { name: 'Tujona', description: 'substância neuroativa e estimulante das visões' },
+        { name: 'Óleos essenciais', description: 'cineol, borneol (anti-inflamatórios e digestivos)' },
+        { name: 'Flavonoides e taninos', description: 'reguladores menstruais, protetores do útero' },
+        { name: 'Ácido absíntico', description: 'vermífugo e amargo tônico' }
+    ],
+    therapeuticUses: {
+        gynecological: ['Regula menstruação irregular ou ausente', 'Alivia cólicas, tensão pré-menstrual e bloqueios energéticos do ventre', 'Limpa memórias uterinas'],
+        visionAndDreams: ['Estimula sonhos lúcidos e experiências xamânicas noturnas', 'Desperta o inconsciente e as mensagens simbólicas'],
+        digestiveSystem: ['Elimina vermes intestinais', 'Estimula o fígado, desintoxica e melhora a digestão']
+    },
+    spiritualUses: {
+        psychicProtection: ['Abre a intuição e o canal onírico', 'Limpeza profunda de magia, aborto energético e luto uterino', 'Rituais de reconexão com a linhagem feminina, ancestrais e arquétipos de poder']
+    },
+    ritual: {
+        title: 'Banho Ritual Lunar',
+        description: 'Ferva 1L de água, desligue. Coloque 1 colher de sopa de artemísia seca, abafe e coe. Jogue do pescoço para baixo antes de dormir, preferencialmente na Lua Minguante ou Cheia, com a intenção: “Que a Lua me mostre o que dorme. Que meu ventre lembre sua missão. Que minha visão se abra como flor da noite.”'
+    },
+    specialWarning: 'Planta de poder, seu uso deve ser moderado. Contraindicada para gestantes, lactantes e em casos de epilepsia. A tujona pode ser tóxica em altas doses ou uso prolongado.'
   },
   {
     id: 11,

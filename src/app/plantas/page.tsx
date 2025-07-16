@@ -1,7 +1,7 @@
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { herbs, Herb } from '@/lib/herbs';
-import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart, Bone, HeartPulse, ShieldCheck, Footprints, Droplet, Sprout, Milestone, Dna, TestTube2, Gem, Thermometer } from 'lucide-react';
+import { Leaf, Droplets, Wind, BrainCircuit, Shield, HandHeart, Bone, HeartPulse, ShieldCheck, Footprints, Droplet, Sprout, Milestone, Dna, TestTube2, Gem, Thermometer, Moon } from 'lucide-react';
 import { ClientOnly } from '@/components/client-only';
 
 function MouthIcon() {
@@ -54,6 +54,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'pitanga': 'bg-gradient-to-br from-red-50 to-orange-100 border-red-200',
         'maria': 'bg-gradient-to-br from-green-100 to-lime-100 border-green-200',
         'rosas': 'bg-gradient-to-br from-rose-50 to-pink-100 border-rose-200',
+        'artemisia': 'bg-gradient-to-br from-indigo-100 to-purple-200 border-indigo-300',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
@@ -67,6 +68,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'pitanga': 'text-red-800',
         'maria': 'text-green-900',
         'rosas': 'text-rose-800',
+        'artemisia': 'text-indigo-900',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
@@ -80,6 +82,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'pitanga': 'text-red-600',
         'maria': 'text-green-700',
         'rosas': 'text-rose-600',
+        'artemisia': 'text-indigo-700',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';
@@ -121,6 +124,7 @@ function PlantCard({ herb }: { herb: Herb }) {
                         {herb.therapeuticUses.emotionalSystem && <div><strong className={titleColors[colorKey]}><HandHeart className="inline w-4 h-4 mr-1"/>Sistema Emocional:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.emotionalSystem.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.digestiveSystem && <div><strong className={titleColors[colorKey]}><Droplet className="inline w-4 h-4 mr-1"/>Sistema Digestivo:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.digestiveSystem.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.respiratory && <div><strong className={titleColors[colorKey]}><Wind className="inline w-4 h-4 mr-1"/>Respiratório:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.respiratory.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
+                        {herb.therapeuticUses.visionAndDreams && <div><strong className={titleColors[colorKey]}><Moon className="inline w-4 h-4 mr-1"/>Visão e Sonhos:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.visionAndDreams.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.urinarySystem && <div><strong className={titleColors[colorKey]}><Droplet className="inline w-4 h-4 mr-1"/>Sistema Urinário:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.urinarySystem.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.bonesAndNails && <div><strong className={titleColors[colorKey]}><Bone className="inline w-4 h-4 mr-1"/>Ossos, Unhas e Cabelos:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.bonesAndNails.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}
                         {herb.therapeuticUses.circulatorySystem && <div><strong className={titleColors[colorKey]}><HeartPulse className="inline w-4 h-4 mr-1"/>Sistema Circulatório:</strong><ul className="mt-1 ml-3 space-y-1 list-disc list-inside">{herb.therapeuticUses.circulatorySystem.map((i,idx) => <li key={idx}>{i}</li>)}</ul></div>}

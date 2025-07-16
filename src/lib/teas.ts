@@ -63,6 +63,44 @@ export const teas: Tea[] = [
         }
     },
     {
+        key: 'artemisia',
+        title: 'Chá de Artemísia',
+        subtitle: 'A Erva dos Sonhos e do Útero',
+        description: 'Para regular o ciclo menstrual, estimular sonhos e liberar emoções do ventre.',
+        canDrink: 'Sim, com moderação e apenas para mulheres fora da gestação. É uma planta muito poderosa e não deve ser usada de forma contínua.',
+        whoShouldNot: [
+            'Gestantes e lactantes (é abortiva)',
+            'Pessoas com epilepsia',
+            'Uso contínuo sem pausas'
+        ],
+        benefits: [
+            { icon: '🌸', title: 'Regulador Menstrual', text: 'Estimula a menstruação retida ou atrasada e alivia cólicas.' },
+            { icon: '🌙', title: 'Sonhos e Intuição', text: 'Estimula sonhos lúcidos e a visão interior.' },
+            { icon: '🌿', title: 'Digestivo Amargo', text: 'Ajuda a eliminar vermes e a desintoxicar o fígado.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🍃', text: '1 colher de chá de folhas secas' },
+                { icon: '💧', text: '250 ml de água quente (não fervente)' },
+                { icon: '⏰', text: 'Deixar em infusão por 5-10 minutos, tampado' },
+                { icon: '☕', text: 'Coar e beber 1 xícara por dia por no máximo 5 dias' }
+            ],
+            tip: {
+                title: 'Ciclo de Uso',
+                text: 'Ideal para usar nos dias que antecedem a menstruação para ajudar a regular o ciclo. Não use por mais de 5 dias seguidos.'
+            }
+        },
+        criticalWarning: {
+            title: 'Planta de Poder: Use com Respeito',
+            reasonTitle: 'A tujona, seu princípio ativo, pode ser neurotóxica em altas doses:',
+            reasons: [
+                'Nunca exceda a dose recomendada.',
+                'É estritamente proibida durante a gravidez e amamentação.',
+                'Pode desencadear crises em epiléticos.'
+            ]
+        }
+    },
+    {
         key: 'aranto',
         title: 'Chá de Aranto',
         subtitle: 'Uso Interno com Extrema Moderação',

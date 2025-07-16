@@ -512,5 +512,28 @@ export const teas: Tea[] = [
             title: 'Cuidados Importantes',
             points: ['Nunca ingira o óleo essencial puro.', 'Use com moderação para evitar qualquer irritação gástrica.']
         }
+    },
+    {
+        key: 'jabuticabeira',
+        title: 'Chá de Folha de Jabuticabeira',
+        subtitle: 'O Silêncio que Cura',
+        description: 'Chá suave para relaxamento, digestão e equilíbrio',
+        canDrink: 'Sim, o chá das folhas é seguro e tradicionalmente usado como um calmante leve e para equilibrar o sistema digestivo.',
+        whoShouldNot: [
+            'Nenhuma contraindicação significativa conhecida em doses moderadas.'
+        ],
+        benefits: [
+            { icon: '🧘', title: 'Calmante Suave', text: 'Ajuda a relaxar e pode auxiliar em casos de insônia leve.' },
+            { icon: '🌿', title: 'Equilíbrio Digestivo', text: 'Tradicionalmente usado para tratar diarreias leves.' },
+            { icon: '💧', title: 'Saúde Urinária', text: 'Pode auxiliar em infecções urinárias leves.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🍃', text: '1 colher de sopa de folhas frescas ou secas' },
+                { icon: '💧', text: '250 ml de água fervente' },
+                { icon: '⏰', text: 'Deixar em infusão por 10 minutos, tampado' },
+                { icon: '☕', text: 'Coar e beber 1 a 2 xícaras ao dia.' }
+            ]
+        }
     }
 ];

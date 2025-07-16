@@ -419,5 +419,33 @@ export const recipes: Recipe[] = [
             'Despeje nas formas e pode adicionar pétalas de calêndula para decorar.',
             'Aguarde a cura por 24 horas antes de usar.'
         ]
+    },
+    {
+        key: 'jabuticabeira',
+        title: 'Sabonete de Reconexão Ancestral',
+        herb: 'Folha de Jabuticabeira',
+        description: 'Para reconexão com o corpo, a natureza e a ancestralidade feminina',
+        color: '#4a044e',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão de folha de jabuticabeira', amount: '4 colheres (coada)' },
+            { name: 'Álcool de cereais', amount: '1 colher de sopa' },
+            { name: 'Óleo essencial de lavanda ou camomila', amount: '5-8 gotas' }
+        ],
+        steps: [
+            'Prepare a infusão com as folhas, ferva por 5 minutos e coe.',
+            'Derreta a base em banho-maria (60-70°C).',
+            'Incorpore a infusão coada e o álcool de cereais.',
+            'Adicione o óleo essencial, misture e despeje nas formas.',
+            'Aguarde endurecer (3-4h) e cure por 24h.'
+        ],
+        indications: {
+            idealFor: [
+                'Crianças, gestantes (uso externo) e peles sensíveis.',
+                'Banhos de descanso e enraizamento.',
+                'Rituais de autocuidado e conexão com o feminino.',
+            ],
+            bestTime: 'Uso diário, especialmente em banhos noturnos.'
+        }
     }
 ];

@@ -15,7 +15,7 @@ function MouthIcon() {
 
 function EyeIcon() {
   return (
-     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-2xl mr-2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-2xl mr-2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10 7Z"/><circle cx="12" cy="12" r="3"/></svg>
   );
 }
 
@@ -50,6 +50,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'guine': 'bg-gradient-to-br from-gray-800 to-gray-900 border-gray-700',
         'guaco': 'bg-gradient-to-br from-emerald-50 to-teal-100 border-emerald-200',
         'siciliano': 'bg-gradient-to-br from-yellow-50 to-amber-100 border-yellow-200',
+        'jabuticabeira': 'bg-gradient-to-br from-purple-100 to-purple-200 border-purple-300',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
@@ -59,6 +60,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'cravo': 'text-red-800', 'arruda': 'text-green-900', 'doce': 'text-lime-800',
         'melissa': 'text-emerald-800', 'boldo': 'text-green-900', 'guine': 'text-green-100',
         'guaco': 'text-emerald-800', 'siciliano': 'text-yellow-800',
+        'jabuticabeira': 'text-purple-900',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
@@ -68,6 +70,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'cravo': 'text-red-600', 'arruda': 'text-green-700', 'doce': 'text-lime-600',
         'melissa': 'text-emerald-600', 'boldo': 'text-green-700', 'guine': 'text-green-300',
         'guaco': 'text-emerald-600', 'siciliano': 'text-yellow-600',
+        'jabuticabeira': 'text-purple-700',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';

@@ -20,6 +20,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'guine': 'bg-gradient-to-r from-gray-800 to-gray-900 border-gray-700',
     'guaco': 'bg-gradient-to-r from-emerald-50 to-teal-50 border-emerald-200',
     'siciliano': 'bg-gradient-to-r from-yellow-50 to-amber-100 border-yellow-200',
+    'jabuticabeira': 'bg-gradient-to-r from-purple-50 to-violet-50 border-purple-200',
   };
 
   const titleColors: { [key: string]: string } = {
@@ -30,6 +31,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'guine': 'text-green-100',
     'guaco': 'text-emerald-800',
     'siciliano': 'text-yellow-800',
+    'jabuticabeira': 'text-purple-800',
   };
    const textColors: { [key: string]: string } = {
     'goiaba': 'text-pink-700', 'mamao': 'text-orange-700', 'alecrim': 'text-blue-700',
@@ -39,6 +41,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'guine': 'text-green-200',
     'guaco': 'text-emerald-700',
     'siciliano': 'text-yellow-700',
+    'jabuticabeira': 'text-purple-700',
   };
    const stepColors: { [key: string]: string } = {
     'goiaba': 'bg-pink-500', 'mamao': 'bg-orange-500', 'alecrim': 'bg-blue-500',
@@ -48,6 +51,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'guine': 'bg-green-600',
     'guaco': 'bg-emerald-500',
     'siciliano': 'bg-yellow-500',
+    'jabuticabeira': 'bg-purple-500',
   };
   
   const colorKey = recipe.key;

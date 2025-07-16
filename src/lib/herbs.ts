@@ -595,5 +595,39 @@ export const herbs: Herb[] = [
       description: 'Faça um “chá de aura” com folhas de limão-siciliano, camomila e um cristal citrino dentro da jarra. Deixe ao sol por 2h e use como água de banho, limpeza de altar ou borrifador de ambiente.'
     },
     specialWarning: 'Uso interno deve ser moderado e sempre com infusão leve (nunca ingerir óleo essencial puro!)'
+  },
+  {
+    id: 20,
+    slug: 'folha-de-jabuticabeira',
+    name: 'Folha de Jabuticabeira',
+    icon: '🌳',
+    scientificName: 'Plinia cauliflora',
+    subtitle: 'A Guardiã do Silêncio Interior, da Ancestralidade e da Pele',
+    color: '#4a044e',
+    activePrinciples: [
+      { name: 'Compostos fenólicos e flavonoides', description: 'potentes antioxidantes' },
+      { name: 'Taninos', description: 'ação adstringente e cicatrizante' },
+      { name: 'Propriedades calmantes e anti-inflamatórias', description: 'para a pele e mucosas' }
+    ],
+    therapeuticUses: {
+      skin: ['Calmante para peles irritadas ou sensíveis', 'Ajuda em coceiras leves, dermatites e assaduras', 'Infecções cutâneas de fundo emocional'],
+      gynecological: ['Banho de assento para desconfortos leves'],
+      digestiveSystem: ['Tradicionalmente usado para tratar diarreia'],
+      urinarySystem: ['Auxilia em infecções urinárias leves'],
+      nervousSystem: ['Suave sedativo, auxilia no relaxamento e insônia leve']
+    },
+    spiritualUses: {
+      emotionalHealing: ['Cura traumas silenciosos', 'Acalma espíritos agitados', 'Reconexão com o corpo após perdas ou repressões'],
+      psychicProtection: ['Protege a casa com ternura e firmeza']
+    },
+    ritual: {
+      title: 'Banho Ritual de Enraizamento',
+      description: 'Ferva um punhado de folhas em 1L de água. Coe e, após o banho, derrame lentamente do coração para baixo, meditando em silêncio com os pés no chão. Frase de poder: “Eu me nutro das raízes que me sustentam. A cura do tempo vive em mim. Minha pele é minha história, e nela repousa a luz da Terra.”'
+    },
+    extraInfo: {
+        title: 'Dica de Xamã',
+        description: 'Se puder, sente-se ao pé de uma jabuticabeira. Encoste as costas no tronco, respire fundo e diga mentalmente: “Avó Terra, me cura em silêncio. Me dá força sem grito, me dá amor sem ruído.”'
+    }
   }
 ];
+

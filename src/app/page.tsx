@@ -1,6 +1,6 @@
 import { Header } from '@/components/header';
-import { Check, Heart, Sprout } from 'lucide-react';
-import { Badge } from '@/components/ui/badge';
+import { Nav } from '@/components/nav';
+import { Check, Sprout } from 'lucide-react';
 import Link from 'next/link';
 import { herbs } from '@/lib/herbs';
 
@@ -18,32 +18,6 @@ function JuremaIcon() {
       <path d="M6 8l-2 2" />
       <path d="M18 8l2 2" />
     </svg>
-  );
-}
-
-function Nav() {
-  const navItems = [
-    { name: 'Introdução', href: '#introducao' },
-    { name: 'Plantas Medicinais', href: '/#plantas' },
-    { name: 'Receitas de Sabonetes', href: '/#plantas' },
-    { name: 'Chás Medicinais', href: '#' },
-    { name: 'Dicas & Cuidados', href: '#' },
-  ];
-
-  return (
-    <nav className="bg-primary shadow-md">
-      <div className="container mx-auto flex justify-center items-center py-3">
-        <ul className="flex items-center space-x-6">
-          {navItems.map((item, index) => (
-            <li key={item.name}>
-              <Link href={item.href} className={`px-4 py-2 text-sm font-medium rounded-md transition-colors duration-300 ${index === 0 ? 'bg-primary-foreground/20 text-white' : 'text-primary-foreground/80 hover:bg-primary-foreground/10 hover:text-white'}`}>
-                  {item.name}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </nav>
   );
 }
 

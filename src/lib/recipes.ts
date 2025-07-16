@@ -638,5 +638,26 @@ export const recipes: Recipe[] = [
             ],
             bestTime: 'Uso diário para equilíbrio e revitalização.'
         }
+    },
+    {
+        key: 'louro',
+        title: 'Sabonete da Força e Vigor',
+        herb: 'Louro',
+        description: 'Para força, proteção e vigor dos antigos.',
+        color: '#22543d',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de folhas de louro', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de louro ou alecrim', amount: '5-8 gotas' },
+            { name: 'Folha de louro pequena (opcional)', amount: 'para decorar cada sabonete' }
+        ],
+        indications: {
+            idealFor: [
+                'Rituais de limpeza e consagração pessoal.',
+                'Peles normais ou inflamadas.',
+                'Banhos matinais de energia e foco.',
+            ],
+            bestTime: 'Uso matinal ou antes de eventos importantes.'
+        }
     }
 ];

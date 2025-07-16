@@ -60,6 +60,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'copaiba': 'bg-gradient-to-br from-amber-100 to-yellow-200 border-amber-300',
         'anis-estrelado': 'bg-gradient-to-br from-indigo-50 to-violet-100 border-indigo-200',
         'mangueira': 'bg-gradient-to-br from-yellow-50 to-orange-100 border-yellow-200',
+        'louro': 'bg-gradient-to-br from-green-100 to-emerald-100 border-green-300',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
@@ -79,6 +80,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'copaiba': 'text-amber-900',
         'anis-estrelado': 'text-indigo-800',
         'mangueira': 'text-yellow-800',
+        'louro': 'text-green-900',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
@@ -98,6 +100,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'copaiba': 'text-amber-700',
         'anis-estrelado': 'text-indigo-600',
         'mangueira': 'text-yellow-600',
+        'louro': 'text-green-700',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';

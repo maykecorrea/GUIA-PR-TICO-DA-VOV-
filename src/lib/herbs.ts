@@ -927,5 +927,31 @@ export const herbs: Herb[] = [
       description: 'Ferva 1L de água com 7 folhas frescas de mangueira. Adicione 1 colher de mel ou camomila (opcional). Coe e jogue do pescoço para baixo ao entardecer, com a intenção: "Que minha alma se adoce. Que meu corpo se purifique. Que a folha da mangueira me equilibre com leveza.”',
     },
     specialWarning: 'Evitar em grandes quantidades ou uso prolongado sem acompanhamento, especialmente em pessoas com hipotensão ou em uso de medicamentos para glicemia.',
+  },
+  {
+    id: 32,
+    slug: 'louro',
+    name: 'Louro',
+    icon: '👑',
+    scientificName: 'Laurus nobilis',
+    subtitle: 'A Folha da Vitória, da Proteção e da Conquista',
+    color: '#22543d',
+    activePrinciples: [
+      { name: 'Eugenol, cineol e linalol', description: 'ação analgésica, antimicrobiana e expectorante' },
+      { name: 'Taninos e flavonoides', description: 'antioxidantes e adstringentes' },
+      { name: 'Óleos essenciais', description: 'purificadores e revigorantes do sistema nervoso' },
+    ],
+    therapeuticUses: {
+      respiratory: ['Expectorante natural, ótimo para tosses, bronquites e gripes', 'Fortalece o sistema imunológico', 'Alivia congestão nasal e melhora a respiração'],
+      nervousSystem: ['Calmante suave, mas com efeito tônico e revigorante', 'Estimula a clareza mental e combate a fadiga emocional', 'Usado em banhos e inalações para aliviar tensão e estresse'],
+      digestiveSystem: ['Melhora a digestão e alivia gases', 'Estimula fígado e vesícula', 'Tem leve efeito diurético e detoxificante'],
+    },
+    spiritualUses: {
+      psychicProtection: ['Atrair vitória em disputas (trabalhos, causas judiciais, superações)', 'Ritualizar metas e sonhos com clareza e poder pessoal', 'Proteção contra mal-olhado, inveja e insegurança espiritual'],
+    },
+    ritual: {
+      title: 'Banho Ritual de Vitória',
+      description: 'Ferver 7 folhas de louro em 1 litro de água. Coar e jogar do pescoço para baixo, com intenção de proteção e força, especialmente em dias de decisões importantes.',
+    },
   }
 ];

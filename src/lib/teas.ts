@@ -824,5 +824,29 @@ export const teas: Tea[] = [
                 'Pode potencializar efeitos de medicamentos para glicemia.'
             ]
         }
+    },
+    {
+        key: 'louro',
+        title: 'Chá de Louro',
+        subtitle: 'A Folha da Vitória',
+        description: 'Para digestão, respiração e fortalecimento do sistema imune.',
+        canDrink: 'Sim, é um chá seguro e tradicional.',
+        whoShouldNot: [
+            'Gestantes devem evitar grandes quantidades.',
+            'Não usar continuamente por mais de 7 dias sem pausa.',
+        ],
+        benefits: [
+            { icon: '💨', title: 'Digestivo', text: 'Estimula a digestão, combate gases e cólicas.' },
+            { icon: '🌿', title: 'Respiratório', text: 'Acalma dores musculares e cólicas menstruais.' },
+            { icon: '🛡️', title: 'Imunidade', text: 'Auxilia na limpeza hepática e na retenção de líquidos.' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🍃', text: '2 folhas secas de louro' },
+                { icon: '💧', text: '250 ml de água fervente' },
+                { icon: '⏰', text: 'Deixar em infusão por 10 minutos, tampado.' },
+                { icon: '☕', text: 'Beber até 2 vezes ao dia.' },
+            ],
+        },
     }
 ];

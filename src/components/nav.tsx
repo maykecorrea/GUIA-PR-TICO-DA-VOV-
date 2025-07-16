@@ -26,7 +26,7 @@ export function Nav() {
   };
 
   return (
-    <nav className="bg-primary shadow-md">
+    <nav className="bg-primary shadow-md sticky top-0 z-10">
       <div className="container mx-auto flex justify-center items-center py-3">
         <ul className="flex items-center space-x-6">
           {navItems.map((item) => (

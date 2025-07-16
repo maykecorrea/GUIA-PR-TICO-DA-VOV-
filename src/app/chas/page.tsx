@@ -8,18 +8,21 @@ function TeaCard({ tea }: { tea: Tea }) {
     'pinha': 'bg-gradient-to-r from-green-50 to-emerald-50 border-green-200',
     'hortela': 'bg-gradient-to-r from-mint-50 to-green-50 border-green-200',
     'alecrim': 'bg-gradient-to-r from-blue-50 to-sky-50 border-blue-200',
+    'babosa': 'bg-gradient-to-r from-green-100 to-emerald-100 border-green-200',
   };
 
   const titleColors: { [key: string]: string } = {
     'pinha': 'text-green-800',
     'hortela': 'text-green-800',
     'alecrim': 'text-blue-800',
+    'babosa': 'text-green-800',
   };
 
   const textColors: { [key: string]: string } = {
     'pinha': 'text-green-700',
     'hortela': 'text-green-700',
     'alecrim': 'text-blue-700',
+    'babosa': 'text-green-700',
   };
 
   const colorKey = tea.key;
@@ -107,6 +110,21 @@ function TeaCard({ tea }: { tea: Tea }) {
             </div>
         </div>
       )}
+
+      {tea.careWarning && (
+        <div className="bg-amber-50 border-l-4 border-amber-400 p-4 rounded-r-lg mt-4">
+            <div className="flex items-start">
+                <div className="text-2xl mr-3">⚠️</div>
+                <div>
+                    <h5 className="font-semibold text-amber-800 mb-1">{tea.careWarning.title}</h5>
+                     <ul className="text-amber-700 text-sm space-y-1">
+                       {tea.careWarning.points.map((point, i) => <li key={i}>• {point}</li>)}
+                    </ul>
+                </div>
+            </div>
+        </div>
+       )}
+
     </div>
   );
 }

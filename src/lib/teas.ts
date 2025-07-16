@@ -75,6 +75,40 @@ export const teas: Tea[] = [
         }
     },
     {
+        key: 'babosa',
+        title: 'Uso Interno do Gel de Babosa',
+        subtitle: 'Com Muita Atenção e Cuidado',
+        description: 'Para regeneração digestiva e fortalecimento da imunidade',
+        canDrink: 'Sim, pode ser consumida em pequenas doses, mas somente o gel cristalino interno, SEM a parte amarela da casca (aloína), que é tóxica e irritante.',
+        whoShouldNot: [
+            'Gestantes, lactantes e crianças pequenas',
+            'Pessoas com problemas renais ou intestino muito sensível',
+            'Não fazer uso prolongado (máximo 7 dias seguidos)'
+        ],
+        benefits: [
+            { icon: '🌿', title: 'Gastrite e Refluxo', text: 'Regenera a mucosa do estômago e intestino' },
+            { icon: '🛡️', title: 'Fortalece Imunidade', text: 'Estimula as defesas do corpo e realiza uma limpeza intestinal leve' },
+            { icon: '🔥', title: 'Anti-inflamatório', text: 'Apoio a doenças autoimunes e inflamatórias (com cautela)' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🔪', text: 'Corte a folha e retire o gel transparente com uma colher' },
+                { icon: '💧', text: 'Lave bem o gel em água corrente para remover resíduos amarelos' },
+                { icon: '🍹', text: 'Bata 1 colher de sopa do gel com um suco natural (laranja, limão)' },
+                { icon: '🌙', text: 'Tome em jejum ou antes de dormir' }
+            ],
+        },
+        criticalWarning: {
+            title: 'Atenção Máxima com a Aloína!',
+            reasonTitle: 'A casca e a seiva amarelada são tóxicas:',
+            reasons: [
+                'Causam forte irritação intestinal e cólicas.',
+                'O uso excessivo ou incorreto pode sobrecarregar os rins.',
+                'Use apenas o gel puro, transparente e bem lavado.'
+            ]
+        }
+    },
+    {
         key: 'hortela',
         title: 'Chá de Hortelã',
         subtitle: 'A Guardiã do Alento, do Movimento e da Liberdade Interna',

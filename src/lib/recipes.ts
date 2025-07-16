@@ -35,6 +35,28 @@ export const recipes: Recipe[] = [
         ]
     },
     {
+        key: 'babosa',
+        title: 'Sabonete de Regeneração Profunda',
+        herb: 'Babosa',
+        description: 'Da pele ferida e da vagina sensível',
+        color: '#22c55e',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Gel fresco de babosa', amount: '3-4 colheres (filtrado, sem aloína)' },
+            { name: 'Óleo de calêndula ou coco', amount: '1 colher de sopa' },
+            { name: 'Óleo essencial (opcional)', amount: '5-10 gotas (lavanda ou melaleuca)' }
+        ],
+        indications: {
+            idealFor: [
+                'Pele irritada, ressecada, com micoses ou queimaduras',
+                'Higiene íntima natural (candidíase, coceira, pós-parto)',
+                'Rosto, cabelo, corpo e banho de assento'
+            ],
+            bestTime: 'Uso diário, especialmente à noite para regeneração.'
+        },
+        warning: 'Certifique-se de usar apenas o gel puro da babosa, removendo completamente a casca e a seiva amarelada (aloína).'
+    },
+    {
         key: 'mamao',
         title: 'Sabonete Detox Energético',
         herb: 'Folha de Mamão',

@@ -55,6 +55,35 @@ export const herbs: Herb[] = [
     },
   },
   {
+    id: 6,
+    slug: 'babosa',
+    name: 'Babosa',
+    scientificName: 'Aloe barbadensis miller',
+    subtitle: 'A guardiã da regeneração celular, da cura íntima e da força ancestral do deserto',
+    color: '#22c55e',
+    activePrinciples: [
+      { name: 'Aloína (na casca)', description: 'laxante e tóxica em excesso' },
+      { name: 'Polissacarídeos', description: 'fortalecem o sistema imunológico' },
+      { name: 'Enzimas digestivas', description: 'ajudam na regeneração do intestino' },
+      { name: 'Vitaminas e Minerais', description: 'A, C, E, complexo B, zinco, magnésio, cálcio' },
+      { name: 'Saponinas e ligninas', description: 'ação antibiótica, antifúngica e penetrante profunda' },
+    ],
+    therapeuticUses: {
+      skin: ['Cicatriza feridas, queimaduras, dermatites', 'Trata acne, psoríase, coceiras e alergias', 'Lubrifica mucosa vaginal (uso externo)'],
+      digestiveSystem: ['Regenera mucosa do estômago e intestino (uso interno do gel)', 'Útil em gastrite, úlceras e constipação leve'],
+      hair: ['Fortalece, hidrata e estimula o crescimento', 'Trata caspa, queda e oleosidade'],
+    },
+    spiritualUses: {
+      energeticCleansing: ['Serve como escudo energético contra invasões', 'Limpa mágoas antigas e doenças vibracionais'],
+      emotionalHealing: ['Traz vida onde houve dor', 'Reconecta com a força da mulher medicina interna', 'Protege o útero e a pele da alma'],
+    },
+    ritual: {
+      title: 'Banho Ritual de Regeneração',
+      description: 'Bata o gel de 1 folha com 500 ml de água morna e um punhado de camomila. Coe e aplique no corpo (inclusive em regiões íntimas), deixe agir por 10 minutos e enxague. Ideal após relações tóxicas, abusos ou adoecimentos do útero e da libido.',
+    },
+    specialWarning: 'Atenção ao uso interno! Consumir apenas o gel cristalino, SEM a casca ou a seiva amarela (aloína), que é tóxica. O uso prolongado pode ser prejudicial. Contraindicado para gestantes, lactantes e crianças pequenas sem orientação profissional.',
+  },
+  {
     id: 2,
     slug: 'folha-de-mamao',
     name: 'Folha de Mamão',

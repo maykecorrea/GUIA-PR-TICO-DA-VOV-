@@ -10,19 +10,20 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'alecrim': 'bg-gradient-to-r from-blue-50 to-sky-50 border-blue-200',
     'manjericao': 'bg-gradient-to-r from-purple-50 to-violet-50 border-purple-200',
     'hortela': 'bg-gradient-to-r from-green-50 to-emerald-50 border-green-200',
+    'babosa': 'bg-gradient-to-r from-green-100 to-emerald-100 border-green-200',
   };
 
   const titleColors: { [key: string]: string } = {
     'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
-    'manjericao': 'text-purple-800', 'hortela': 'text-green-800',
+    'manjericao': 'text-purple-800', 'hortela': 'text-green-800', 'babosa': 'text-green-800',
   };
    const textColors: { [key: string]: string } = {
     'goiaba': 'text-pink-700', 'mamao': 'text-orange-700', 'alecrim': 'text-blue-700',
-    'manjericao': 'text-purple-700', 'hortela': 'text-green-700',
+    'manjericao': 'text-purple-700', 'hortela': 'text-green-700', 'babosa': 'text-green-700',
   };
    const stepColors: { [key: string]: string } = {
     'goiaba': 'bg-pink-500', 'mamao': 'bg-orange-500', 'alecrim': 'bg-blue-500',
-    'manjericao': 'bg-purple-500', 'hortela': 'bg-green-500',
+    'manjericao': 'bg-purple-500', 'hortela': 'bg-green-500', 'babosa': 'bg-green-500',
   };
   
   const colorKey = recipe.key;

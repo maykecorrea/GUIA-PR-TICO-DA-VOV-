@@ -837,5 +837,34 @@ export const herbs: Herb[] = [
         description: 'Ferva 7 cravos em 1L de água (pode adicionar canela). Tome do pescoço para baixo com intenção de expulsar inveja e apatia, e firmar seu poder pessoal.'
     },
     specialWarning: 'Evitar o uso em gestantes. Usar com cautela em peles sensíveis.'
+  },
+  {
+    id: 29,
+    slug: 'copaiba',
+    name: 'Copaíba',
+    icon: '🌳',
+    scientificName: 'Copaifera spp.',
+    subtitle: 'O Ouro da Floresta Amazônica para Cura e Proteção',
+    color: '#b45309',
+    activePrinciples: [
+      { name: 'Sesquiterpenos e diterpenos', description: 'potentes anti-inflamatórios e antimicrobianos' },
+      { name: 'Ácidos resinosos', description: 'cicatrizantes e regeneradores celulares' },
+      { name: 'Óleos essenciais', description: 'ação analgésica e antisséptica' },
+      { name: 'Taninos', description: 'adstringentes' },
+    ],
+    therapeuticUses: {
+      skin: ['Favorece a cicatrização de feridas, queimaduras e úlceras', 'Protege contra infecções cutâneas e acelera a recuperação da pele'],
+      musculoskeletal: ['Reduz inflamações articulares, musculares e da pele', 'Ajuda no tratamento de artrites, tendinites e reumatismos'],
+      respiratory: ['Auxilia no combate a infecções respiratórias e sinusites'],
+      general: ['Fortalece as defesas naturais do organismo'],
+    },
+    spiritualUses: {
+      energeticCleansing: ['Limpeza energética profunda e proteção contra energias densas', 'Banhos de descarrego e fortalecimento do campo áurico', 'Defumações para harmonizar ambientes e fortalecer o campo espiritual'],
+    },
+    ritual: {
+      title: 'Banho Ritual de Limpeza da Floresta',
+      description: 'Misture 1L de água morna com algumas gotas do óleo-resina de copaíba. Aplique do pescoço para baixo em momentos de limpeza energética intensa, visualizando uma luz dourada protetora vindo da terra.'
+    },
+    specialWarning: 'O uso interno do óleo de copaíba deve ser feito com cuidado e sob orientação profissional. Sempre faça um teste de toque na pele antes do uso para verificar possíveis alergias.',
   }
 ];

@@ -574,5 +574,27 @@ export const recipes: Recipe[] = [
             bestTime: 'Uso ritualístico para atração e abertura de caminhos.'
         },
         warning: 'Testar antes em pele sensível. Pode causar ardência.'
+    },
+    {
+        key: 'copaiba',
+        title: 'Sabonete Protetor de Copaíba',
+        herb: 'Copaíba',
+        description: 'Para regeneração, proteção e cicatrização da pele.',
+        color: '#b45309',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Óleo-resina de copaíba', amount: '1 colher de sopa (5-10 gotas por barra)' },
+            { name: 'Infusão da resina (opcional)', amount: '2 colheres de sopa' },
+            { name: 'Óleo essencial de lavanda ou alecrim', amount: '5-8 gotas' }
+        ],
+        indications: {
+            idealFor: [
+                'Peles com irritações, feridas leves, dermatites ou inflamações.',
+                'Uso diário para prevenção de infecções e manutenção da saúde da pele.',
+                'Rituais de limpeza profunda e proteção energética.'
+            ],
+            bestTime: 'Uso diário ou em momentos que a pele necessita de regeneração.'
+        },
+        warning: 'Alergias são raras, mas possíveis. Faça um teste de toque antes do uso generalizado.'
     }
 ];

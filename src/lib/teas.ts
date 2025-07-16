@@ -732,5 +732,37 @@ export const teas: Tea[] = [
                 'Hipertensos devem consumir com moderação.'
             ]
         }
+    },
+    {
+        key: 'copaiba',
+        title: 'Chá/Uso Interno de Copaíba',
+        subtitle: 'O Ouro da Amazônia (Uso com Cuidado)',
+        description: 'Potente anti-inflamatório e fortalecedor da imunidade.',
+        canDrink: 'O uso interno do óleo-resina deve ser feito com extremo cuidado, em doses mínimas (1 a 2 gotas diluídas) e, idealmente, sob orientação profissional. O chá das cascas/folhas é menos comum, mas também potente.',
+        whoShouldNot: [
+            'Gestantes e lactantes sem orientação médica.',
+            'Pessoas com alergia à planta.',
+            'Uso contínuo e em altas doses do óleo pode ser prejudicial.'
+        ],
+        benefits: [
+            { icon: '🔥', title: 'Anti-inflamatório Poderoso', text: 'Reduz inflamações internas, articulares e da pele.' },
+            { icon: '🛡️', title: 'Fortalece a Imunidade', text: 'Aumenta as defesas do organismo contra infecções.' },
+            { icon: '💨', title: 'Saúde Respiratória', text: 'Auxilia em casos de sinusite e infecções respiratórias.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '💧', text: 'Uso do Óleo: 1 a 2 gotas diluídas em água, mel ou suco.' },
+                { icon: '🌿', text: 'Chá da Casca: Ferver um pequeno pedaço em 200ml de água por 5 min.' },
+                { icon: '⏰', text: 'Consumir 1 vez ao dia, por ciclos curtos.' }
+            ]
+        },
+        careWarning: {
+            title: 'Atenção ao Uso Interno',
+            points: [
+                'O óleo é muito concentrado. A dose faz o remédio ou o veneno.',
+                'Comece sempre com a menor dose possível.',
+                'O uso tópico (na pele) é mais seguro para a maioria das pessoas.',
+            ]
+        }
     }
 ];

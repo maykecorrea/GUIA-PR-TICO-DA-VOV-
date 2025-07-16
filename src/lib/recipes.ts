@@ -446,5 +446,26 @@ export const recipes: Recipe[] = [
             ],
             bestTime: 'Uso diário, especialmente em banhos noturnos.'
         }
+    },
+    {
+        key: 'pitanga',
+        title: 'Sabonete Tropical de Purificação',
+        herb: 'Folha de Pitanga',
+        description: 'Para purificação e vigor da mata.',
+        color: '#ef4444',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de folhas de pitanga', amount: '4 colheres (coada)' },
+            { name: 'Folhas trituradas (opcional)', amount: '1 colher de chá (esfoliante)' },
+            { name: 'Argila verde (opcional)', amount: '1 colher de sopa' }
+        ],
+        indications: {
+            idealFor: [
+                'Peles oleosas, com acne ou expostas ao calor',
+                'Rituais de renovação corporal e limpeza energética',
+                'Despertar o corpo com um aroma refrescante e energizante'
+            ],
+            bestTime: 'Uso matinal para vigor ou quando sentir necessidade de renovação.'
+        }
     }
 ];

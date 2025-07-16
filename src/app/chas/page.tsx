@@ -18,6 +18,7 @@ function TeaCard({ tea }: { tea: Tea }) {
     'boldo': 'bg-gradient-to-r from-green-100 to-lime-200 border-green-300',
     'guaco': 'bg-gradient-to-r from-emerald-50 to-teal-100 border-emerald-200',
     'siciliano': 'bg-gradient-to-r from-yellow-50 to-amber-100 border-yellow-200',
+    'pitanga': 'bg-gradient-to-r from-red-50 to-orange-100 border-red-200',
   };
 
   const titleColors: { [key: string]: string } = {
@@ -34,6 +35,7 @@ function TeaCard({ tea }: { tea: Tea }) {
     'boldo': 'text-green-900',
     'guaco': 'text-emerald-800',
     'siciliano': 'text-yellow-800',
+    'pitanga': 'text-red-800',
   };
 
   const textColors: { [key: string]: string } = {
@@ -50,6 +52,7 @@ function TeaCard({ tea }: { tea: Tea }) {
     'boldo': 'text-green-700',
     'guaco': 'text-emerald-700',
     'siciliano': 'text-yellow-700',
+    'pitanga': 'text-red-700',
   };
 
   const colorKey = tea.key;

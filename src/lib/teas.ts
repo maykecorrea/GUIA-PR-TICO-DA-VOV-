@@ -545,5 +545,28 @@ export const teas: Tea[] = [
                 { icon: '☕', text: 'Coar e beber 1 a 2 xícaras ao dia.' }
             ]
         }
+    },
+    {
+        key: 'pitanga',
+        title: 'Chá de Folha de Pitanga',
+        subtitle: 'O Vigor da Mata',
+        description: 'Chá tradicional para alívio de dores, febre e digestão.',
+        canDrink: 'Sim, é seguro e tradicionalmente usado na medicina popular brasileira.',
+        whoShouldNot: [
+            'Evitar em grandes quantidades durante a gestação.'
+        ],
+        benefits: [
+            { icon: '🌡️', title: 'Febre e Dores', text: 'Alivia dores de cabeça e febres leves.' },
+            { icon: '🌿', title: 'Digestivo', text: 'Melhora a digestão e combate vermes intestinais.' },
+            { icon: '💧', title: 'Antisséptico', text: 'Excelente para infecções urinárias leves.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🍃', text: '1 colher de sopa de folhas frescas (ou 1 de chá secas)' },
+                { icon: '💧', text: '200 ml de água quente' },
+                { icon: '⏰', text: 'Infundir por 10 minutos, tampado' },
+                { icon: '☕', text: 'Tomar até 2 xícaras por dia.' }
+            ]
+        }
     }
 ];

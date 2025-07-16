@@ -630,5 +630,37 @@ export const herbs: Herb[] = [
         title: 'Dica de Xamã',
         description: 'Se puder, sente-se ao pé de uma jabuticabeira. Encoste as costas no tronco, respire fundo e diga mentalmente: “Avó Terra, me cura em silêncio. Me dá força sem grito, me dá amor sem ruído.”'
     }
+  },
+  {
+    id: 21,
+    slug: 'folha-de-pitanga',
+    name: 'Folha de Pitanga',
+    icon: '🌿',
+    scientificName: 'Eugenia uniflora',
+    subtitle: 'A Guardiã do Corpo Tropical, da Pele e do Espírito Vibrante',
+    color: '#ef4444',
+    activePrinciples: [
+      { name: 'Óleo essencial', description: 'antisséptico, antimicrobiano, repelente natural' },
+      { name: 'Taninos', description: 'adstringentes, cicatrizantes' },
+      { name: 'Flavonoides', description: 'antioxidantes, anti-inflamatórios' },
+      { name: 'Ácido gálico e polifenóis', description: 'tonificantes e digestivos' }
+    ],
+    therapeuticUses: {
+      skin: ['Combate oleosidade e acne', 'Trata feridas leves, picadas, inflamações cutâneas'],
+      hair: ['Tônico capilar natural para brilho e força'],
+      general: ['Reduz febres leves', 'Alivia dores de cabeça e musculares'],
+      digestiveSystem: ['Combate infecções intestinais leves', 'Auxilia na digestão'],
+      urinarySystem: ['Auxilia em infecções urinárias leves']
+    },
+    spiritualUses: {
+      psychicProtection: ['Proteção contra inveja', 'Cansaço espiritual', 'Energia de doenças'],
+      energeticCleansing: ['Limpeza energética', 'Fortalece o campo áurico'],
+      associatedTo: ['Oxóssi', 'Encantos da mata']
+    },
+    ritual: {
+      title: 'Banho Ritual de Proteção e Vigor',
+      description: 'Ferva 1L de água com folhas de pitanga e alecrim. Coe, deixe esfriar e jogue do pescoço para baixo ao entardecer, com a intenção de renovar suas energias e se proteger.'
+    },
+    pregnancyWarning: 'Evitar em grandes quantidades durante a gestação.',
   }
 ];

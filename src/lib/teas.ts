@@ -899,7 +899,7 @@ export const teas: Tea[] = [
         ],
         preparation: {
             steps: [
-                { icon: '🫚', text: 'Fatie 2 a 3 rodelas finas de gengibre fresco' },
+                { icon: '🔥', text: 'Fatie 2 a 3 rodelas finas de gengibre fresco' },
                 { icon: '💧', text: 'Ferva por 5 a 10 minutos em 300 ml de água' },
                 { icon: '🍯', text: 'Coe, adoce com mel se desejar, e tome quente.' }
             ]

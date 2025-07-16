@@ -989,7 +989,7 @@ export const herbs: Herb[] = [
     id: 34,
     slug: 'gengibre',
     name: 'Gengibre',
-    icon: '🫚',
+    icon: '🔥',
     scientificName: 'Zingiber officinale',
     subtitle: 'A Raiz do Fogo, do Movimento e da Cura Profunda',
     color: '#f97316',

@@ -953,5 +953,35 @@ export const herbs: Herb[] = [
       title: 'Banho Ritual de Vitória',
       description: 'Ferver 7 folhas de louro em 1 litro de água. Coar e jogar do pescoço para baixo, com intenção de proteção e força, especialmente em dias de decisões importantes.',
     },
+  },
+  {
+    id: 33,
+    slug: 'oregano',
+    name: 'Orégano',
+    icon: '🔥',
+    scientificName: 'Origanum vulgare',
+    subtitle: 'A Erva do Fogo Interno, da Purificação e da Proteção Espiritual',
+    color: '#8c4a2f',
+    activePrinciples: [
+      { name: 'Carvacrol', description: 'potente antibacteriano e antifúngico' },
+      { name: 'Timol', description: 'antisséptico, anti-inflamatório e broncodilatador' },
+      { name: 'Flavonoides e ácido rosmarínico', description: 'antioxidantes e anti-alérgicos' },
+      { name: 'Óleos essenciais voláteis', description: 'ativam circulação, aquecem e desintoxicam' }
+    ],
+    therapeuticUses: {
+      respiratory: ['Combate gripes, sinusites, bronquites e alergias respiratórias', 'Ajuda a soltar muco e aliviar tosse seca', 'Estimula o sistema imunológico e combate vírus e bactérias'],
+      nervousSystem: ['Relaxante leve, alivia ansiedade e tensão'],
+      digestiveSystem: ['Potente carminativo: reduz gases, cólicas e digestão lenta', 'Ativa o “fogo digestivo” e limpa o trato intestinal'],
+      general: ['Excelente antifúngico tópico (especialmente na forma de óleo essencial)', 'Auxilia no tratamento de candidíase, micose e frieira']
+    },
+    spiritualUses: {
+      psychicProtection: ['Limpezas pesadas e rituais de descarrego', 'Banhos de proteção contra feitiços, olho gordo e energias obscuras'],
+      energeticCleansing: ['Defumações para “queimar” larvas astrais e sombras emocionais', 'Fortalecer o chakra do plexo solar (centro do poder pessoal)']
+    },
+    ritual: {
+      title: 'Banho Ritual de Corte e Proteção',
+      description: 'Ferva 1L de água com um punhado de orégano seco. Coe e jogue do pescoço para baixo em Lua Minguante, com a intenção de cortar energias negativas e fortalecer seu poder pessoal.'
+    },
+    specialWarning: 'O óleo essencial de orégano é muito forte e deve ser usado diluído. Evitar em gestantes, casos de gastrite severa ou hipertensão não controlada.'
   }
 ];

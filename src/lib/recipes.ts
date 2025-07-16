@@ -659,5 +659,27 @@ export const recipes: Recipe[] = [
             ],
             bestTime: 'Uso matinal ou antes de eventos importantes.'
         }
+    },
+    {
+        key: 'oregano',
+        title: 'Sabonete de Purificação Quente',
+        herb: 'Orégano',
+        description: 'Ideal para limpeza de pele e do campo sutil, com energia de proteção e quebra de estagnação.',
+        color: '#8c4a2f',
+        ingredients: [
+            { name: 'Base glicerinada com argila verde', amount: '500g' },
+            { name: 'Infusão concentrada de orégano', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de orégano (diluído)', amount: '2-3 gotas' },
+            { name: 'Óleo essencial de alecrim (opcional)', amount: '5 gotas' },
+        ],
+        indications: {
+            idealFor: [
+                'Peles com acne, inflamações ou micoses.',
+                'Limpezas espirituais profundas e pós-rituais densos.',
+                'Ativação de energia e quebra de estagnação.',
+            ],
+            bestTime: 'Uso pontual para limpezas energéticas ou tratamento de pele.'
+        },
+        warning: 'O óleo essencial de orégano é muito forte. Use extremamente diluído e faça um teste de toque antes.'
     }
 ];

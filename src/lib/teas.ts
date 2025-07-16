@@ -848,5 +848,37 @@ export const teas: Tea[] = [
                 { icon: '☕', text: 'Beber até 2 vezes ao dia.' },
             ],
         },
+    },
+    {
+        key: 'oregano',
+        title: 'Chá de Orégano',
+        subtitle: 'O Antibiótico Natural',
+        description: 'Para gripes, digestão e limpeza energética.',
+        canDrink: 'Sim, é muito eficaz e tradicional.',
+        whoShouldNot: [
+            'Gestantes (por ser emenagogo, estimula a menstruação).',
+            'Pessoas com gastrite severa ou hipertensão não controlada.'
+        ],
+        benefits: [
+            { icon: '🦠', title: 'Antibiótico Natural', text: 'Combate sintomas de gripes, tosse e infecções leves.' },
+            { icon: '💨', title: 'Alívio Digestivo', text: 'Melhora a digestão, reduzindo gases e cólicas.' },
+            { icon: '🩸', title: 'Regulador Menstrual', text: 'Ajuda a estimular a menstruação em casos de atraso.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '1 colher de chá de orégano seco' },
+                { icon: '💧', text: '200 ml de água fervente' },
+                { icon: '⏰', text: 'Deixar em infusão por 5 a 7 minutos, tampado.' },
+                { icon: '☕', text: 'Coar e beber 1 a 2 vezes por dia.' }
+            ]
+        },
+        careWarning: {
+            title: 'Cuidados Importantes',
+            points: [
+                'É um chá forte, use com moderação.',
+                'Não é recomendado para gestantes.',
+                'O óleo essencial é muito potente e deve ser usado com extrema cautela.'
+            ]
+        }
     }
 ];

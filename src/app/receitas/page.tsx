@@ -33,6 +33,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'anis-estrelado': 'bg-gradient-to-r from-indigo-50 to-violet-100 border-indigo-200',
     'mangueira': 'bg-gradient-to-r from-yellow-50 to-orange-50 border-yellow-200',
     'louro': 'bg-gradient-to-r from-yellow-50 to-amber-50 border-amber-200',
+    'oregano': 'bg-gradient-to-r from-amber-50 to-orange-100 border-amber-200',
   };
 
   const titleColors: { [key: string]: string } = {
@@ -56,6 +57,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'anis-estrelado': 'text-indigo-800',
     'mangueira': 'text-yellow-800',
     'louro': 'text-amber-800',
+    'oregano': 'text-amber-800',
   };
    const textColors: { [key: string]: string } = {
     'goiaba': 'text-pink-700', 'mamao': 'text-orange-700', 'alecrim': 'text-blue-700',
@@ -78,6 +80,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'anis-estrelado': 'text-indigo-700',
     'mangueira': 'text-yellow-700',
     'louro': 'text-amber-700',
+    'oregano': 'text-amber-700',
   };
    const stepColors: { [key: string]: string } = {
     'goiaba': 'bg-pink-500', 'mamao': 'bg-orange-500', 'alecrim': 'bg-blue-500',
@@ -100,6 +103,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'anis-estrelado': 'bg-indigo-500',
     'mangueira': 'bg-yellow-500',
     'louro': 'bg-yellow-500',
+    'oregano': 'bg-amber-500',
   };
   
   const colorKey = recipe.key;

@@ -39,7 +39,7 @@ function PlantCard({ herb }: { herb: Herb }) {
     const colorKey = herb.slug.split('-').pop() || 'goiaba';
 
     return (
-        <div className={`plant-card p-8 rounded-2xl border-2 shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${cardColors[colorKey]}`}>
+        <div id={herb.slug} className={`plant-card p-8 rounded-2xl border-2 shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${cardColors[colorKey]}`}>
             <div className="text-center mb-6">
                 <div className="text-6xl mb-4">🌿</div>
                 <h3 className={`text-3xl font-serif font-bold mb-2 ${titleColors[colorKey]}`}>{herb.name}</h3>

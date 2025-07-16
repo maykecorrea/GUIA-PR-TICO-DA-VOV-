@@ -1,2 +1,6 @@
-// This file was removed as it is no longer needed.
-// The content was moved to /src/app/plantas/page.tsx to show all plants on one page.
+import { redirect } from 'next/navigation';
+
+export default function HerbPage({ params }: { params: { slug: string } }) {
+  // Redirect to the corresponding anchor on the main plantas page
+  redirect(`/plantas#${params.slug}`);
+}

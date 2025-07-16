@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --background: 120 75% 97%;
+    --background: 101 55% 96%;
     --foreground: 145 55% 20%;
     --card: 0 0% 100%;
     --card-foreground: 145 55% 20%;
@@ -16,7 +16,7 @@
     --secondary-foreground: 145 55% 20%;
     --muted: 145 20% 88%;
     --muted-foreground: 145 30% 45%;
-    --accent: 150 45% 45%;
+    --accent: 336 71% 49%;
     --accent-foreground: 0 0% 98%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
@@ -38,7 +38,7 @@
     --secondary-foreground: 0 0% 98%;
     --muted: 240 3.7% 15.9%;
     --muted-foreground: 0 0% 63.9%;
-    --accent: 150 45% 55%;
+    --accent: 336 71% 59%;
     --accent-foreground: 240 5.9% 10%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;

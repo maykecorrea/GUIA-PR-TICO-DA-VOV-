@@ -3,11 +3,11 @@ import Link from 'next/link';
 
 export function Nav() {
   const navItems = [
-    { name: 'Introdução', href: '#introducao' },
+    { name: 'Introdução', href: '/' },
     { name: 'Plantas Medicinais', href: '/#plantas' },
     { name: 'Receitas de Sabonetes', href: '/#plantas' },
     { name: 'Chás Medicinais', href: '#' },
-    { name: 'Dicas & Cuidados', href: '#' },
+    { name: 'Dicas & Cuidados', href: '/dicas' },
   ];
 
   return (

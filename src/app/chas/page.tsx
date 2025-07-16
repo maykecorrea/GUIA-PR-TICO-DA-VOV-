@@ -6,7 +6,7 @@ import { ClientOnly } from '@/components/client-only';
 function TeaCard({ tea }: { tea: Tea }) {
   const cardColors: { [key: string]: string } = {
     'pinha': 'bg-gradient-to-r from-green-50 to-emerald-50 border-green-200',
-    'hortela': 'bg-gradient-to-r from-green-50 to-emerald-50 border-green-200',
+    'hortela': 'bg-gradient-to-r from-cyan-50 to-sky-100 border-cyan-200',
     'alecrim': 'bg-gradient-to-r from-blue-50 to-sky-50 border-blue-200',
     'babosa': 'bg-gradient-to-r from-green-100 to-emerald-100 border-green-200',
     'cavalinha': 'bg-gradient-to-r from-stone-50 to-slate-100 border-stone-200',
@@ -22,7 +22,7 @@ function TeaCard({ tea }: { tea: Tea }) {
 
   const titleColors: { [key: string]: string } = {
     'pinha': 'text-green-800',
-    'hortela': 'text-green-800',
+    'hortela': 'text-cyan-800',
     'alecrim': 'text-blue-800',
     'babosa': 'text-green-800',
     'cavalinha': 'text-stone-800',
@@ -38,7 +38,7 @@ function TeaCard({ tea }: { tea: Tea }) {
 
   const textColors: { [key: string]: string } = {
     'pinha': 'text-green-700',
-    'hortela': 'text-green-700',
+    'hortela': 'text-cyan-700',
     'alecrim': 'text-blue-700',
     'babosa': 'text-green-700',
     'cavalinha': 'text-stone-700',
@@ -182,5 +182,3 @@ export default function ChasPage() {
     </>
   );
 }
-
-    

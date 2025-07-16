@@ -230,25 +230,24 @@ export const recipes: Recipe[] = [
     },
     {
         key: 'hortela',
-        title: 'Sabonete Refrescante',
-        herb: 'Hortelã',
-        description: 'Para clareza mental e frescor energético',
-        color: '#10b981',
+        title: 'Sabonete da Limpeza Vibracional',
+        herb: 'Menta (Hortelã-pimenta)',
+        description: 'Para clareza mental, foco e despertar energético',
+        color: '#5eead4',
         ingredients: [
             { name: 'Base glicerinada vegetal', amount: '500g' },
-            { name: 'Infusão forte de hortelã fresca', amount: '4 colheres (coada)' },
-            { name: 'Óleo essencial de hortelã-pimenta', amount: '5-10 gotas' },
-            { name: 'Álcool de cereais', amount: '1 colher de sopa' },
-            { name: 'Argila verde (opcional)', amount: '1 colher de chá' }
+            { name: 'Infusão forte de folhas de menta', amount: '4 colheres (coada)' },
+            { name: 'Óleo essencial de menta', amount: '3-5 gotas' },
+            { name: 'Argila verde ou carvão ativado (opcional)', amount: '1 colher de chá' }
         ],
-        steps: [
-            'Faça uma infusão bem forte com a hortelã e coe.',
-            'Derreta a base glicerinada em banho-maria.',
-            'Se for usar, misture a argila verde na base derretida.',
-            'Adicione a infusão de hortelã e o álcool de cereais.',
-            'Retire do fogo e acrescente o óleo essencial.',
-            'Despeje nas formas e aguarde a cura.'
-        ]
+        indications: {
+            idealFor: [
+                'Pele oleosa ou acneica (ação adstringente e antisséptica)',
+                'Banhos matinais para foco e energia',
+                'Rituais de corte de laços mentais confusos',
+            ],
+            bestTime: 'Uso matinal para despertar corpo e mente.'
+        }
     },
     {
         key: 'cravo',

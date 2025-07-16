@@ -22,6 +22,7 @@ export interface Herb {
     cellularAction?: string[];
     oralHealth?: string[];
     general?: string[];
+    thermoregulator?: string[];
   };
   spiritualUses: {
     energeticCleansing?: string[];
@@ -335,25 +336,26 @@ export const herbs: Herb[] = [
   {
     id: 5,
     slug: 'hortela',
-    name: 'Hortelã',
-    icon: '🌿',
-    scientificName: 'Mentha spp.',
-    subtitle: 'A Guardiã do Alento e da Liberdade Interna',
-    color: '#10b981',
+    name: 'Menta (Hortelã-pimenta)',
+    icon: '❄️',
+    scientificName: 'Mentha piperita',
+    subtitle: 'A Guardiã da Clareza Mental, do Alívio e da Renovação',
+    color: '#5eead4',
     activePrinciples: [
-      { name: 'Mentol e mentona', description: 'ação refrescante, anestésica e antimicrobiana' },
-      { name: 'Flavonoides', description: 'antioxidantes e anti-inflamatórios' },
-      { name: 'Ácido rosmarínico', description: 'poderoso anti-histamínico natural' },
-      { name: 'Óleo essencial volátil', description: 'estimula sistema nervoso, pulmão e fígado' },
+      { name: 'Mentol', description: 'analgésico, descongestionante, antisséptico' },
+      { name: 'Flavonoides e taninos', description: 'anti-inflamatórios, antioxidantes' },
+      { name: 'Óleos essenciais', description: 'revigorantes, estimulantes circulatórios' },
+      { name: 'Ácido rosmarínico', description: 'antialérgico e neuroprotetor' },
     ],
     therapeuticUses: {
-      respiratory: ['Desobstrui as vias aéreas', 'Ajuda em gripes, tosses, congestão nasal', 'Pode ser usada em inalações ou compressas quentes no peito'],
-      digestiveSystem: ['Estimula bile e sucos gástricos', 'Alivia enjoo, má digestão, gases e cólicas', 'Excelente pós-alimentação pesada ou TPM'],
-      nervousSystem: ['Estimulante cerebral leve (melhora foco e atenção)', 'Alivia dores de cabeça de tensão', 'Refresca estados emocionais sufocantes'],
+      respiratory: ['Descongestiona vias aéreas (rinite, sinusite, gripes)'],
+      nervousSystem: ['Estimula o foco, combate a fadiga mental', 'Alivia dores de cabeça e enxaqueca (uso externo e inalado)'],
+      digestiveSystem: ['Potente carminativo (diminui gases e cólicas)', 'Alivia náuseas e má digestão', 'Refresca o trato gastrointestinal irritado'],
+      thermoregulator: ['Reduz a sensação de calor corporal', 'Revigora em casos de cansaço extremo', 'Usada para baixar febre naturalmente (compressas)'],
     },
     spiritualUses: {
-      clarityAndProtection: ['Limpadora da mente e dos "pensamentos-espíritos"', 'Quebra ruminações, obsessões, palavras presas', 'Libertação energética'],
-      associatedTo: ['Oxóssi (senhor do ar, da floresta e da inteligência)', 'Arcanjo Rafael (cura, respiração e sabedoria)', 'Elementais do ar (fadas, duendes, silfos)'],
+      clarityAndProtection: ['Limpeza de pensamentos densos', 'Corte de laços mentais confusos', 'Restauração do frescor interior', 'Expulsão de obsessores e energias pegajosas'],
+      associatedTo: ['Elemento Ar', 'Lua Crescente'],
     },
   },
   {
@@ -630,4 +632,3 @@ export const herbs: Herb[] = [
     }
   }
 ];
-

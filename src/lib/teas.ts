@@ -289,20 +289,30 @@ export const teas: Tea[] = [
     },
     {
         key: 'hortela',
-        title: 'Chá de Hortelã',
-        subtitle: 'A Guardiã do Alento, do Movimento e da Liberdade Interna',
-        description: 'Para digestão, respiração e clareza mental',
+        title: 'Chá de Menta (Hortelã-pimenta)',
+        subtitle: 'A Guardiã da Clareza Mental e Renovação',
+        description: 'Para digestão, respiração, foco e alívio de dores de cabeça.',
+        canDrink: 'Sim, é um dos chás mais seguros e eficazes.',
+        whoShouldNot: [
+            'Casos de refluxo gastroesofágico severo (pode relaxar o esfíncter).',
+            'Uso excessivo em crianças pequenas e lactantes.'
+        ],
+        benefits: [
+            { icon: '💨', title: 'Alívio Digestivo', text: 'Reduz gases, cólicas, náuseas e má digestão.' },
+            { icon: '🧠', title: 'Foco e Clareza', text: 'Estimula a mente, combate a fadiga e alivia dores de cabeça.' },
+            { icon: '🫁', title: 'Descongestionante', text: 'Refresca e abre as vias aéreas, auxiliando em gripes e sinusites.' },
+        ],
         preparation: {
             steps: [
-                { icon: '🌿', text: '1 colher de sopa de folhas frescas ou secas' },
-                { icon: '💧', text: '250 ml de água fervente' },
-                { icon: '⏰', text: 'Tampar e deixar em infusão por 10 minutos' },
-                { icon: '☕', text: 'Beber morno, até 3 xícaras por dia' }
-            ]
-        },
-        careWarning: {
-            title: 'Cuidados Importantes',
-            points: ['Evitar excesso em casos de refluxo ácido severo, pois o mentol relaxa o esfíncter do estômago.', 'A hortelã é uma das melhores ervas para uso interno cotidiano - segura, eficaz e amplamente recomendada.']
+                { icon: '🌿', text: '1 colher de sopa de folhas frescas (ou 1 de chá secas)' },
+                { icon: '💧', text: '200 ml de água quente (não fervente)' },
+                { icon: '⏰', text: 'Deixar em infusão por 5-10 minutos, tampado' },
+                { icon: '☕', text: 'Coar e beber até 3x ao dia.' }
+            ],
+            tip: {
+                title: 'Horário de Uso',
+                text: 'Pode ser tomado a qualquer hora, mas evite muito próximo de dormir se for sensível a estímulos.'
+            }
         }
     },
     {

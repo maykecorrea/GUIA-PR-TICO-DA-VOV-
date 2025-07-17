@@ -1,3 +1,4 @@
+
 export interface Herb {
   id: number;
   slug: string;
@@ -289,24 +290,28 @@ export const herbs: Herb[] = [
     name: 'Folha de Mamão',
     icon: '🌿',
     scientificName: 'Carica papaya',
-    subtitle: 'O remédio da força vital, da desintoxicação e da reconstrução',
+    subtitle: 'A Cura Amarga da Sabedoria',
     color: '#f97316',
     activePrinciples: [
-      { name: 'Papaína e quimopapaína', description: 'enzimas digestivas potentes' },
-      { name: 'Alcaloides (carpaína)', description: 'atua no sistema circulatório e parasitas' },
-      { name: 'Flavonoides, taninos e saponinas', description: 'ação antioxidante' },
-      { name: 'Antioxidantes, cálcio e vitamina C', description: 'alta concentração' },
+      { name: 'Papaína e Quimopapaína', description: 'enzimas digestivas e de limpeza hepática' },
+      { name: 'Alcaloides (Carpaína)', description: 'ação antiviral e antiparasitária' },
+      { name: 'Flavonoides e Taninos', description: 'antioxidantes e anti-inflamatórios' },
+      { name: 'Compostos Hematopoiéticos', description: 'ajudam na recuperação de plaquetas e glóbulos vermelhos' },
     ],
     therapeuticUses: {
-      skin: ['Dermatites e feridas', 'Micoses e coceiras crônicas', 'Psoríase e eczema', 'Renovação celular'],
-      gynecological: ['Infecções fúngicas', 'Higienização profunda', 'Desinflamação energética'],
-      hair: ['Antifúngico para couro cabeludo', 'Fortalece a raiz'],
+      digestiveSystem: ['Combate vermes intestinais', 'Auxilia na digestão de proteínas', 'Limpeza do fígado'],
+      general: ['Fortalece o sistema imunológico', 'Combate febres virais (dengue, malária)', 'Alivia dores e inflamações internas'],
+      skin: ['Trata acne, verrugas, micoses e inflamações de pele'],
     },
     spiritualUses: {
-      energeticCleansing: ['Remove larvas astrais', 'Limpa obsessores', '"Descama" traumas antigos', 'Pós-rituais espirituais'],
-      archetypes: ['Oxóssi (cura natural)', 'Omolu/Obaluaié (regeneração)', 'Arcanjo Rafael (cura vibracional)'],
+      energeticCleansing: ['Purificação profunda do corpo sutil', 'Retira cargas pesadas e energias parasitárias', 'Limpa miasmas do plexo solar'],
+      emotionalHealing: ['Corta energias de inveja', 'Ideal para banhos de limpeza após doenças'],
     },
-    specialWarning: 'Não usar internamente sem orientação! A folha tem princípios ativos fortes que podem ser tóxicos em alta dose. Para uso interno, sempre com supervisão e em microdoses, pois o excesso sobrecarrega rins e fígado.'
+    ritual: {
+        title: 'Banho Ritual de Purificação Amarga',
+        description: 'Faça uma infusão de 1 folha picada em 1 litro de água. Deixe amornar, coe e jogue do pescoço para baixo, com a intenção de purificar o corpo e fortalecer o espírito. Pode ser combinado com arruda para defesa.'
+    },
+    specialWarning: 'O uso interno (chá ou suco) deve ser moderado (máximo 5 dias). Contraindicado para gestantes e lactantes. O excesso pode irritar o estômago.'
   },
   {
     id: 3,

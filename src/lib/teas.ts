@@ -1,3 +1,4 @@
+
 export interface Tea {
     key: string;
     title: string;
@@ -322,6 +323,42 @@ export const teas: Tea[] = [
             points: [
                 'É um chá medicinal, não para uso diário indiscriminado.',
                 'Sempre faça pausas entre os ciclos de uso para não forçar os rins.'
+            ]
+        }
+    },
+    {
+        key: 'mamao',
+        title: 'Chá de Folha de Mamão',
+        subtitle: 'A Cura Amarga da Sabedoria',
+        description: 'Potente chá antiviral, desintoxicante e regenerador do sangue. Usado em casos de dengue, febres e para limpeza do fígado.',
+        canDrink: 'Sim, com moderação e por curtos períodos. É um remédio forte.',
+        whoShouldNot: [
+            'Gestantes e lactantes',
+            'Uso por mais de 5 dias seguidos sem pausa',
+            'Pessoas com estômago muito sensível (pelo amargor)'
+        ],
+        benefits: [
+            { icon: '🦠', title: 'Antiviral e Imunoestimulante', text: 'Ajuda na recuperação de plaquetas (dengue) e fortalece o sistema imune.' },
+            { icon: '🌿', title: 'Digestivo Intenso', text: 'Limpa o fígado e auxilia na digestão de proteínas.' },
+            { icon: '🦟', title: 'Antiparasitário', text: 'Tradicionalmente usado contra vermes intestinais.' },
+        ],
+        preparation: {
+            steps: [
+                { icon: '🍃', text: '1 folha fresca picada' },
+                { icon: '💧', text: 'Ferva em 500ml de água por 5 minutos' },
+                { icon: '⏰', text: 'Deixe amornar, coe bem' },
+                { icon: '☕', text: 'Tomar 1 xícara, até 2x ao dia.' }
+            ],
+            tip: {
+                title: 'Suco Concentrado',
+                text: 'Para um efeito mais forte, bata 1 folha com um pouco de água e coe. Tome 1 colher de sopa do suco amargo, no máximo 2x ao dia.'
+            }
+        },
+        careWarning: {
+            title: 'Uso Consciente',
+            points: [
+                'Use sempre folhas verdes e frescas.',
+                'O sabor é extremamente amargo. Não exceda a dose.',
             ]
         }
     },

@@ -15,7 +15,37 @@ const powerPlants = [
     origin: 'Amazônia',
     actives: 'DMT & IMAO',
     function: 'Expansão da consciência, cura emocional, comunicação espiritual.',
-    details: `A Chacrona (Psychotria viridis) contém DMT, e o Jagube (Banisteriopsis caapi) contém inibidores da MAO. Juntos, formam a Ayahuasca, uma bebida sagrada que permite a ativação da DMT no corpo, levando a profundas experiências visionárias e curas emocionais. É usada para desvendar o subconsciente, curar traumas e reconectar o indivíduo ao seu propósito divino.`
+    details: (
+       <div className="space-y-4">
+        <p className="text-sm text-gray-600">
+          A Ayahuasca, também conhecida como "o vinho das almas", é uma bebida sacramental produzida a partir da decocção de duas plantas mestras da Amazônia: o cipó Jagube (Banisteriopsis caapi), que traz a força e a introspecção, e a folha da Chacrona (Psychotria viridis), que traz a luz e a visão. Juntas, elas abrem um portal para o autoconhecimento profundo e a cura espiritual.
+        </p>
+        <blockquote className="border-l-4 border-purple-300 pl-4 italic text-purple-800">
+          "Sou a união da força com a luz. A serpente que te enraíza na terra e a folha que te mostra o céu. Em minha medicina, você não foge de si, você se encontra."
+        </blockquote>
+        <div>
+          <h4 className="font-semibold text-purple-700 mb-2">✨ Uso Terapêutico e Cura Profunda</h4>
+          <p className="text-sm text-gray-700">
+            A Ayahuasca é utilizada em contextos cerimoniais para tratar questões profundas da psique, como depressão, ansiedade e traumas. Ela promove uma "purga" (limpeza) física e emocional, permitindo que o participante libere bloqueios energéticos e ressignifique experiências dolorosas.
+          </p>
+        </div>
+        <div>
+          <h4 className="font-semibold text-purple-700 mb-2">🔥 Uso em Rituais Sagrados</h4>
+          <p className="text-sm text-gray-700">
+            As cerimônias são conduzidas por guias experientes, geralmente à noite, em um ambiente seguro e com propósitos claros de cura e autoconhecimento. Os cânticos (icaros) são ferramentas essenciais para guiar a energia do ritual e a jornada de cada participante.
+          </p>
+        </div>
+        <div>
+          <h4 className="font-semibold text-purple-700 mb-2">🍵 Receita de Infusão (Uso Tradicional e Cerimonial)</h4>
+          <p className="text-sm text-red-600 font-medium mb-2">⚠️ Importante: esta receita é para fins informativos. O preparo e o uso da Ayahuasca devem ser feitos apenas por pessoas com conhecimento profundo da tradição.</p>
+          <ul className="list-disc list-inside text-sm text-gray-700 space-y-1">
+            <li><strong>Ingredientes:</strong> Cipó Jagube (Banisteriopsis caapi) limpo e macerado, folhas frescas de Chacrona (Psychotria viridis), água pura.</li>
+            <li><strong>Preparo:</strong> As plantas são cozidas em camadas alternadas em grandes caldeirões por muitas horas, ou até dias. O processo é acompanhado de cânticos, rezas e intenções de cura. O líquido é coado e reduzido até se tornar um chá concentrado.</li>
+            <li><strong>Uso:</strong> A bebida é consagrada em pequenas doses durante a cerimônia, sob a condução de um guia experiente.</li>
+          </ul>
+        </div>
+      </div>
+    )
   },
   {
     key: 'peyote',

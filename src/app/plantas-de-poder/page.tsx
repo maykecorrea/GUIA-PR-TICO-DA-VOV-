@@ -56,6 +56,51 @@ const powerPlants = [
       </div>
     )
   },
+  {
+    key: 'jurema',
+    icon: '🌳',
+    title: 'Jurema Preta (Mimosa tenuiflora)',
+    origin: 'Brasil (Caatinga)',
+    actives: 'DMT',
+    function: 'Visão, cura e conexão com o mundo dos encantados.',
+    details: (
+      <div className="space-y-4">
+        <p className="text-sm text-gray-600">
+          A Jurema preta é uma árvore nativa da Caatinga brasileira, reverenciada há séculos por povos indígenas e em rituais afro-indígenas. É considerada uma Mestra Encantada, capaz de abrir portais para o mundo espiritual, conectando o ser humano à ancestralidade, à cura e ao reino invisível de luz.
+        </p>
+        <blockquote className="border-l-4 border-purple-300 pl-4 italic text-purple-800">
+          "Sou o ventre da terra nordestina, árvore de sabedoria e encantamento. Em meu caule pulsa a força dos antigos, e no chá que me consagra há caminho de luz e revelação."
+        </blockquote>
+        <div>
+          <h4 className="font-semibold text-purple-700 mb-2">✨ Usos Espirituais e de Cura</h4>
+          <p className="text-sm text-gray-700">
+            A Jurema atua como medicina da alma, despertando a cura de traumas ancestrais, liberação emocional profunda, reencontro com guias espirituais e a expansão da intuição e da mediunidade. É também usada para fortalecer defesas psíquicas e abrir caminhos.
+          </p>
+        </div>
+        <div>
+          <h4 className="font-semibold text-purple-700 mb-2">🔥 Uso em Rituais Sagrados</h4>
+          <p className="text-sm text-gray-700">
+            Nas tradições do Catimbó e da Jurema Sagrada, os rituais incluem o chá sagrado da raiz, tomado com cantos e tambores para o chamamento dos Encantados, trabalhos de limpeza espiritual e incorporação. Não é um enteógeno recreativo; é uma entidade viva que exige respeito.
+          </p>
+        </div>
+        <div>
+          <h4 className="font-semibold text-purple-700 mb-2">🍵 Receita de Infusão (Vinho da Jurema)</h4>
+          <p className="text-sm text-red-600 font-medium mb-2">⚠️ Importante: esta receita é para fins informativos e não estimula o uso sem acompanhamento espiritual adequado.</p>
+          <ul className="list-disc list-inside text-sm text-gray-700 space-y-1">
+            <li><strong>Ingredientes:</strong> 30 a 50g de raiz da Jurema preta triturada, 500 ml de água pura, elementos de intenção (louro, canela).</li>
+            <li><strong>Preparo:</strong> Ferva a água e cozinhe a raiz por 30-45 minutos em oração. Coe.</li>
+            <li><strong>Uso:</strong> Tomado em rituais noturnos, pode induzir estados alterados de consciência e visões. Deve ser usado com guia espiritual.</li>
+          </ul>
+        </div>
+         <div>
+          <h4 className="font-semibold text-purple-700 mb-2">🛁 Banho Espiritual de Jurema</h4>
+          <p className="text-sm text-gray-700">
+            Para limpeza e proteção, faça uma infusão com 3 punhados de folhas secas de Jurema em 1 litro de água fervente. Pode adicionar pétalas de rosa branca ou alfazema. Após amornar, tome o banho do pescoço para baixo, com intenção e agradecimento.
+          </p>
+        </div>
+      </div>
+    )
+  },
   // As proximas plantas serao adicionadas aqui
 ];
 

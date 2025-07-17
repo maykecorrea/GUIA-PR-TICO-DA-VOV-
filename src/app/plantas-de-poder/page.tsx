@@ -131,6 +131,54 @@ const powerPlants = [
       </div>
     )
   },
+  {
+    key: 'iboga',
+    icon: '🌳',
+    title: 'Iboga (Tabernanthe iboga)',
+    origin: 'África Central',
+    actives: 'Ibogaína',
+    function: 'Cura de vícios, conexão com ancestrais e morte do ego.',
+    details: (
+      <div className="space-y-4">
+        <p className="text-sm text-gray-600">
+          A Iboga é uma planta de poder ancestral originária das florestas do Gabão, reverenciada pelos Bwiti como um portal à cura profunda e ao autoconhecimento radical. Seu princípio ativo, a ibogaína, induz um estado onde o indivíduo confronta suas verdades internas para um renascimento espiritual.
+        </p>
+        <blockquote className="border-l-4 border-purple-300 pl-4 italic text-purple-800">
+           “Eu sou tua raiz, tua verdade esquecida. Venho te mostrar aquilo que escondeste de ti mesmo. Não temas a dor: nela habita tua liberdade.”
+        </blockquote>
+        <div>
+          <h4 className="font-semibold text-purple-700 mb-2">✨ Uso Terapêutico e Cura Profunda</h4>
+          <p className="text-sm text-gray-700">
+            A Iboga é reconhecida por suas propriedades terapêuticas no tratamento de dependências químicas, regeneração neurológica e acesso a memórias profundas (infância, ancestralidade). Ela promove uma desintoxicação emocional, física e energética, levando a uma morte simbólica do ego e resgate da essência.
+          </p>
+        </div>
+        <div>
+          <h4 className="font-semibold text-purple-700 mb-2">🔥 Uso em Rituais Sagrados</h4>
+          <p className="text-sm text-gray-700">
+            No culto Bwiti, a Iboga é um "espírito professor" que guia o iniciado em jornadas intensas de morte e renascimento. As cerimônias são noturnas, com a casca da raiz sendo ralada e consumida ao som de música e dança, com o objetivo de despertar a missão da alma e confrontar verdades internas.
+          </p>
+        </div>
+        <div>
+          <h4 className="font-semibold text-purple-700 mb-2">🧉 Receita Ritualística Tradicional</h4>
+          <p className="text-sm text-red-600 font-medium mb-2">⚠️ ATENÇÃO: A ingestão de ibogaína pode ser perigosa e deve ocorrer apenas em contextos iniciáticos com guias experientes.</p>
+          <ul className="list-disc list-inside text-sm text-gray-700 space-y-1">
+            <li><strong>Preparo:</strong> Na tradição Bwiti, a casca da raiz é ralada e mastigada em cerimônias. A dosagem depende do peso corporal e da intenção.</li>
+            <li><strong>Jornada:</strong> A substância pode induzir uma jornada de 12 a 24 horas com visões profundas e introspecção total, exigindo jejum e ambiente controlado.</li>
+            <li><strong>Acompanhamento:</strong> O uso é sempre acompanhado por guias Bwiti ou xamãs preparados, com tambores e canções para guiar a alma.</li>
+          </ul>
+        </div>
+         <div className="bg-amber-50/70 border-l-4 border-amber-400 p-4 rounded-r-lg mt-4">
+            <div className="flex items-start">
+                <div className="text-2xl mr-3">💡</div>
+                <div>
+                    <h5 className="font-semibold text-amber-800 mb-1">Cuidado e Respeito</h5>
+                    <p className="text-amber-700 text-sm">A Iboga é uma das plantas de poder mais fortes do planeta, um "cirurgião da alma". Seu uso deve ser sagrado, respeitoso e nunca recreativo, indicada para quem está pronto para morrer para si mesmo e renascer.</p>
+                </div>
+            </div>
+        </div>
+      </div>
+    )
+  },
   // As proximas plantas serao adicionadas aqui
 ];
 

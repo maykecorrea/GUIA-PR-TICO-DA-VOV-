@@ -1,6 +1,7 @@
 "use client"
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
+import { Sparkles } from 'lucide-react';
 
 export function Nav({ activePath }: { activePath?: string }) {
   const navItems = [
@@ -8,6 +9,7 @@ export function Nav({ activePath }: { activePath?: string }) {
     { name: 'Plantas Medicinais', href: '/plantas' },
     { name: 'Receitas de Sabonetes', href: '/receitas' },
     { name: 'Chás Medicinais', href: '/chas' },
+    { name: 'Plantas de Poder', href: '/plantas-de-poder' },
     { name: 'Dicas & Cuidados', href: '/dicas' },
   ];
 
@@ -19,10 +21,11 @@ export function Nav({ activePath }: { activePath?: string }) {
             <Link key={item.name} href={item.href}>
               <button 
                 className={cn(
-                  "nav-btn px-3 md:px-4 py-2 rounded-lg text-sm md:text-base hover:bg-green-600 transition-colors whitespace-nowrap",
+                  "nav-btn px-3 md:px-4 py-2 rounded-lg text-sm md:text-base hover:bg-green-600 transition-colors whitespace-nowrap flex items-center gap-2",
                   activePath === item.href ? "bg-green-600 text-white" : ""
                 )}
               >
+                {item.href === '/plantas-de-poder' && <Sparkles className="h-4 w-4" />}
                 {item.name}
               </button>
             </Link>

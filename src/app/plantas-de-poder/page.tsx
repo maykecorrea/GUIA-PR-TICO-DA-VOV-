@@ -179,7 +179,53 @@ const powerPlants = [
       </div>
     )
   },
-  // As proximas plantas serao adicionadas aqui
+  {
+    key: 'soma',
+    icon: '🌕',
+    title: 'Soma - O Néctar dos Deuses',
+    origin: 'Índia (Védica)',
+    actives: 'Mistério (Amanita, Ephedra, Cannabis, etc.)',
+    function: 'Expansão da consciência cósmica, visão da unidade e despertar do fogo interno.',
+    details: (
+      <div className="space-y-4">
+        <p className="text-sm text-gray-600">
+          O Soma é uma das plantas de poder mais enigmáticas da história espiritual da humanidade. Celebrado nos antigos textos védicos da Índia como a bebida sagrada dos deuses, o Soma era considerado um elixir divino, capaz de conferir sabedoria, vigor, êxtase e imortalidade espiritual. Seu verdadeiro conteúdo botânico é até hoje um mistério, mas seu espírito simboliza o néctar da consciência divina.
+        </p>
+        <blockquote className="border-l-4 border-purple-300 pl-4 italic text-purple-800">
+          “Eu sou o néctar entre mundos, o fluxo da eternidade que embriaga com verdade. Quando me bebes com pureza, revelo os segredos do tempo e dissolvo os véus da ilusão.”
+        </blockquote>
+        <div>
+          <h4 className="font-semibold text-purple-700 mb-2">✨ Uso Terapêutico e Espiritual</h4>
+          <p className="text-sm text-gray-700">
+            A medicina do Soma é a da expansão da consciência cósmica, acesso a planos superiores de realidade e a visão da unidade entre todas as coisas. Ele promove a cura emocional, a abertura do coração e a vitalização do corpo energético, despertando o fogo interno (Agni).
+          </p>
+        </div>
+        <div>
+          <h4 className="font-semibold text-purple-700 mb-2">🔥 Uso em Rituais</h4>
+          <p className="text-sm text-gray-700">
+            Nos rituais védicos, era consumido por sacerdotes para alcançar o êxtase místico. Hoje, seu espírito pode ser invocado em rituais modernos com outras plantas de poder, ou em práticas de meditação profunda.
+          </p>
+        </div>
+        <div>
+          <h4 className="font-semibold text-purple-700 mb-2">🧉 Receita Simbólica de Soma (Não-Enteógena)</h4>
+           <p className="text-sm text-gray-700 mb-2">Este é um elixir para rituais de Lua Cheia ou práticas de devoção (bhakti).</p>
+          <ul className="list-disc list-inside text-sm text-gray-700 space-y-1">
+            <li><strong>Ingredientes:</strong> 1 copo de leite de coco fresco, 1 colher de mel, pó de açafrão (cúrcuma), cardamomo em pó, pitada de noz-moscada, gotas de essência de rosa (opcional).</li>
+            <li><strong>Preparo:</strong> Misture tudo em um ritual de silêncio, entoando o mantra “Soma Soma Amrita”, e beba visualizando a luz dourada fluindo por sua coluna vertebral até o topo da cabeça.</li>
+          </ul>
+        </div>
+        <div className="bg-amber-50/70 border-l-4 border-amber-400 p-4 rounded-r-lg mt-4">
+            <div className="flex items-start">
+                <div className="text-2xl mr-3">💡</div>
+                <div>
+                    <h5 className="font-semibold text-amber-800 mb-1">Soma é Você</h5>
+                    <p className="text-amber-700 text-sm">O Soma, mais do que uma planta, é um estado de consciência. Ele é ativado no coração puro, no olhar devocional e na entrega ao Mistério. Você pode beber o Soma ao tocar o sagrado com reverência.</p>
+                </div>
+            </div>
+        </div>
+      </div>
+    )
+  },
 ];
 
 
@@ -191,7 +237,7 @@ function PowerPlantCard({ plant }: { plant: {
     actives: string;
     function: string;
     details: string | React.ReactNode;
-} }) {
+}; }) {
   return (
     <AccordionItem value={plant.key} className="border-b-0 rounded-2xl mb-4 overflow-hidden shadow-lg bg-gradient-to-br from-gray-50 to-slate-200 border-slate-300">
         <AccordionTrigger className="p-6 text-left hover:no-underline group">

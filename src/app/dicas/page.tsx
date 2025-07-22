@@ -3,7 +3,7 @@ import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { ClientOnly } from '@/components/client-only';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
-import { AlertTriangle, Flame, HeartHand, Moon, Shield, Sprout } from 'lucide-react';
+import { AlertTriangle, Flame, HandHeart, Moon, Shield, Sprout } from 'lucide-react';
 
 
 export default function DicasPage() {
@@ -246,7 +246,7 @@ export default function DicasPage() {
                         </div>
                     </div>
                      <div>
-                        <h3 className="text-xl font-semibold text-green-700 mb-4 flex items-center gap-2"><HeartHand /> Para Quem é Indicado</h3>
+                        <h3 className="text-xl font-semibold text-green-700 mb-4 flex items-center gap-2"><HandHeart /> Para Quem é Indicado</h3>
                         <div className="bg-purple-50 border border-purple-200 p-4 rounded-lg">
                            <ul className="space-y-2 text-purple-800 text-sm">
                                 <li>• Mulheres em transição menopausal ou com amenorreia por trauma</li>
@@ -332,3 +332,4 @@ export default function DicasPage() {
     </>
   );
 }
+ 

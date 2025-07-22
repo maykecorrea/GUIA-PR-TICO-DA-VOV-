@@ -1,7 +1,9 @@
+
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { ClientOnly } from '@/components/client-only';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import { AlertTriangle, Flame, HeartHand, Moon, Shield, Sprout } from 'lucide-react';
 
 
 export default function DicasPage() {
@@ -15,7 +17,7 @@ export default function DicasPage() {
         <section id="tips" className="section-content active">
             <div className="bg-white rounded-2xl shadow-xl p-8 mb-8">
                 <h2 className="text-3xl font-serif font-bold text-green-800 mb-8 text-center">
-                    💡 Dicas Importantes &amp; Cuidados Sagrados
+                    💡 Dicas Importantes & Cuidados Sagrados
                 </h2>
                 
                 <div className="grid md:grid-cols-2 gap-8">
@@ -129,7 +131,7 @@ export default function DicasPage() {
                             <div className="text-white text-lg font-bold w-10 h-10 rounded-full flex items-center justify-center mr-4 mt-1 shrink-0 bg-green-600">1</div>
                             <div>
                                 <h4 className="font-semibold text-green-700">Mistura da Soda (com cuidado)</h4>
-                                <p className="text-gray-600 text-sm">Em um recipiente de vidro ou plástico resistente, adicione a água e, aos poucos, a soda cáustica. Misture com colher de plástico/silicone. A mistura vai esquentar! Deixe esfriar até 40–45°C.</p>
+                                <p className="text-gray-600 text-sm">Em um recipiente de vidro ou plástico resistente, adicione a água e, aos poucos, a soda cáustrica. Misture com colher de plástico/silicone. A mistura vai esquentar! Deixe esfriar até 40–45°C.</p>
                             </div>
                         </div>
                          <div className="flex items-start">
@@ -213,6 +215,117 @@ export default function DicasPage() {
                     </div>
                 </div>
 
+            </div>
+
+             <div className="bg-white rounded-2xl shadow-xl p-8 mt-8 border-t-4 border-red-700">
+                <h2 className="text-3xl font-serif font-bold text-red-800 mb-2 text-center flex items-center justify-center gap-3">
+                    <Flame className="h-8 w-8"/> Receita Ancestral – Pinga Flambada com Arruda
+                </h2>
+                <p className="text-center text-gray-600 mb-6 italic">Para limpezas uterinas profundas, emocionais e espirituais.</p>
+                
+                 <div className="bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg max-w-4xl mx-auto mb-8">
+                    <div className="flex items-start">
+                        <AlertTriangle className="h-6 w-6 mr-3 text-red-600 shrink-0 mt-1"/>
+                        <div>
+                            <h3 className="font-bold text-red-800">Uso Reservado e Advertências</h3>
+                             <p className="text-red-700 text-sm">Esta é uma medicina de poder. Seu uso é reservado a mulheres maduras, em menopausa ou com histórico de traumas, perdas ou abortos. É **PROIBIDO** para gestantes ou tentantes, pois há risco de aborto. Não recomendado para mulheres com doenças hepáticas ou sensibilidade ao álcool. Use com discernimento, respeito e fé.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h3 className="text-xl font-semibold text-green-700 mb-4 flex items-center gap-2"><Sprout /> Finalidade</h3>
+                        <div className="bg-green-50 border border-green-200 p-4 rounded-lg">
+                           <ul className="space-y-2 text-green-800 text-sm">
+                                <li>• Remover memórias dolorosas do útero</li>
+                                <li>• Liberar traumas emocionais e energias estagnadas no ventre</li>
+                                <li>• Curar o feminino ferido através do fogo e da planta sagrada</li>
+                                <li>• Trabalhar a reconexão com o ventre como templo da alma</li>
+                            </ul>
+                        </div>
+                    </div>
+                     <div>
+                        <h3 className="text-xl font-semibold text-green-700 mb-4 flex items-center gap-2"><HeartHand /> Para Quem é Indicado</h3>
+                        <div className="bg-purple-50 border border-purple-200 p-4 rounded-lg">
+                           <ul className="space-y-2 text-purple-800 text-sm">
+                                <li>• Mulheres em transição menopausal ou com amenorreia por trauma</li>
+                                <li>• Mulheres com histórico de violência, abuso ou relações tóxicas</li>
+                                <li>• Guardiãs do sagrado feminino que precisam purificar o ventre</li>
+                                <li>• Mulheres que passaram por aborto espontâneo ou provocado</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 className="text-2xl font-semibold text-red-800 mb-6 text-center flex items-center justify-center gap-3">
+                        <Flame className="h-7 w-7"/> Preparo e Ritual
+                    </h3>
+                    <div className="max-w-3xl mx-auto space-y-6">
+                        <div>
+                             <h4 className="font-semibold text-gray-700 mb-3 text-lg">🌿 Ingredientes:</h4>
+                            <ul className="list-disc list-inside text-gray-600 space-y-2">
+                                <li>1 copo pequeno de pinga artesanal ou cachaça de boa qualidade</li>
+                                <li>1 ramo pequeno de arruda fresca</li>
+                                <li>1 recipiente de metal, barro ou cerâmica (não inflamável)</li>
+                                <li>1 fósforo de madeira ou vela para acendimento</li>
+                            </ul>
+                        </div>
+                       
+                        <div>
+                            <h4 className="font-semibold text-gray-700 mb-3 text-lg">🔥 Passo a Passo:</h4>
+                             <ol className="list-decimal list-inside space-y-3 text-gray-700">
+                                <li>Coloque o ramo de arruda dentro do recipiente.</li>
+                                <li>Despeje a pinga por cima da arruda, o suficiente para umedecer bem.</li>
+                                <li>Com foco e presença, acenda cuidadosamente com fósforo. A chama será alta e rápida — observe com reverência enquanto queima.</li>
+                                <li>Após a flambagem, apague o fogo com um prato ou sopro consciente.</li>
+                                <li>Coe o líquido com atenção e recolha em um copinho.</li>
+                                <li>Leve o copo às mãos e declare: <em className="text-purple-700 block my-2 text-center">“Que o fogo da Mãe queime toda dor escondida. Que este remédio limpe o que não serve mais. Eu consagro esta medicina à libertação do meu ventre.”</em></li>
+                                <li>Tome <strong>uma única colher de sopa</strong>, de preferência em jejum ou antes de deitar.</li>
+                            </ol>
+                        </div>
+
+                         <div>
+                             <h4 className="font-semibold text-gray-700 mb-3 text-lg">🤍 Após o uso:</h4>
+                            <ul className="list-disc list-inside text-gray-600 space-y-2">
+                                <li>Deite-se em silêncio, coberta com um pano branco ou xale ritual.</li>
+                                <li>Coloque as mãos sobre o útero e respire lentamente.</li>
+                                <li>Permita-se suar, chorar, lembrar — o corpo sabe o que precisa eliminar.</li>
+                                <li>Pode surgir leve cólica, calor, arrepios, sonhos vívidos — isso é normal.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                 <div className="grid md:grid-cols-2 gap-8 mt-8">
+                     <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                        <h4 className="text-xl font-semibold text-blue-700 mb-3 flex items-center gap-2">
+                           <Moon className="h-6 w-6" /> Frequência de Uso
+                        </h4>
+                        <ul className="text-blue-800 text-sm space-y-2 list-disc list-inside">
+                           <li>Fazer 1 vez por mês, de preferência na Lua Minguante.</li>
+                           <li>Ideal após a menstruação (em mulheres que ainda menstruam).</li>
+                           <li>Pode ser repetido por até 3 ciclos consecutivos, com pausa após.</li>
+                        </ul>
+                    </div>
+
+                    <div className="bg-yellow-50 p-4 rounded-lg border border-yellow-200">
+                         <h4 className="text-xl font-semibold text-yellow-700 mb-3 flex items-center gap-2">
+                           <span className="text-2xl">🧿</span> Sugestões Complementares
+                        </h4>
+                        <ul className="text-yellow-800 text-sm space-y-2 list-disc list-inside">
+                            <li>Realizar um banho de assento com camomila, artemísia e sálvia.</li>
+                            <li>Acender vela branca e usar defumação de arruda ou palo santo.</li>
+                            <li>Meditar com a frase: <em className="italic">“Meu ventre é um templo sagrado. Eu liberto, eu curo, eu renasço.”</em></li>
+                        </ul>
+                    </div>
+                </div>
+                <div className="bg-gray-100 border-t-2 border-gray-300 p-4 rounded-b-lg mt-8 text-center">
+                    <h4 className="font-semibold text-gray-700 flex items-center justify-center gap-2"><Shield className="h-5 w-5" /> Aviso de Consciência</h4>
+                    <p className="text-gray-600 text-xs mt-2 max-w-2xl mx-auto">
+                        Este remédio é um sacramento popular ancestral. Não substitui acompanhamento ginecológico ou terapêutico. Deve ser usado com discernimento, respeito e fé, honrando a linhagem de mulheres curandeiras e parteiras do passado.
+                    </p>
+                </div>
             </div>
         </section>
       </main>

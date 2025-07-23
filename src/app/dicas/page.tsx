@@ -3,7 +3,7 @@ import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { ClientOnly } from '@/components/client-only';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
-import { AlertTriangle, Flame, HandHeart, Moon, Shield, Sprout } from 'lucide-react';
+import { AlertTriangle, Flame, HandHeart, Moon, Shield, Sprout, TestTube } from 'lucide-react';
 
 
 export default function DicasPage() {
@@ -285,6 +285,87 @@ export default function DicasPage() {
                 </div>
             </div>
 
+            <div className="bg-white rounded-2xl shadow-xl p-8 mt-8 border-t-4 border-red-800">
+                <h2 className="text-3xl font-serif font-bold text-red-900 mb-2 text-center flex items-center justify-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-8 w-8"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" x2="12" y1="9" y2="13"></line><line x1="12" x2="12.01" y1="17" y2="17"></line></svg>
+                    Plantas com Potencial Antiofídico
+                </h2>
+                 <p className="text-center text-gray-600 mb-6 italic">Saberes Tradicionais sobre o Uso de Plantas em Acidentes com Animais Peçonhentos</p>
+
+                <div className="bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg max-w-4xl mx-auto mb-8">
+                    <div className="flex items-start">
+                        <AlertTriangle className="h-6 w-6 mr-3 text-red-600 shrink-0 mt-1"/>
+                        <div>
+                            <h3 className="font-bold text-red-800">ATENÇÃO GERAL</h3>
+                             <p className="text-red-700 text-sm">Nenhuma planta neutraliza completamente o veneno de cobra. A ação antiofídica das plantas é coadjuvante: ajuda a reduzir o impacto do veneno e fortalece o corpo até o atendimento. <strong>Sempre procure um hospital imediatamente</strong> e, se possível, leve o animal (ou uma foto) para identificação. Jamais substitua o soro antiofídico por tratamentos alternativos.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="space-y-6">
+                    <div>
+                        <h3 className="text-xl font-semibold text-green-700 mb-3 flex items-center gap-2">
+                           1. Samambaia Antiofídica (Phlebodium decumanum)
+                        </h3>
+                        <p className="text-gray-600 text-sm mb-3">Também chamada de Samambaia Azul ou Samambaia-do-Mato, é muito usada na medicina popular amazônica, no Cerrado e em regiões do Nordeste.</p>
+                        <div className="bg-green-50 p-4 rounded-lg border border-green-200 text-sm">
+                           <p><strong>🧪 Propriedades:</strong> Antiofídica, anti-inflamatória, imunoestimulante, desintoxicante.</p>
+                           <p className="mt-2"><strong>✅ Como é usada:</strong> Infusão das folhas secas (chá) ou decocção da raiz, tomada em pequenas doses após a picada, sempre como complemento ao atendimento médico.</p>
+                           <p className="mt-2"><strong>⚠️ Observações:</strong> Só deve ser usada se houver certeza da identificação. Nunca substituir o soro. Não indicada para gestantes ou crianças.</p>
+                        </div>
+                    </div>
+
+                     <div>
+                        <h3 className="text-xl font-semibold text-red-700 mb-3 flex items-center gap-2">
+                           2. Jarrinha ou Cipó-Timbó (Aristolochia spp.)
+                        </h3>
+                        <div className="bg-red-100 p-4 rounded-lg border border-red-300 text-sm">
+                           <p className="text-red-800"><strong>⚠️ Muito perigosa se usada de forma errada!</strong> Apesar de muito usada como antiofídica, essa planta contém aristolactonas e ácido aristolóquico, substâncias com alto potencial tóxico e cancerígeno. Por isso, <strong>NÃO se recomenda o uso interno atualmente</strong>, mesmo que a tradição traga registros.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 className="text-xl font-semibold text-green-700 mb-3 flex items-center gap-2">
+                           3. Aroeira (Schinus terebinthifolius)
+                        </h3>
+                         <div className="bg-green-50 p-4 rounded-lg border border-green-200 text-sm">
+                            <p>Usada externamente e em banhos, e ocasionalmente em chás fracos. Possui propriedades anti-inflamatórias e pode ajudar no tratamento auxiliar de picadas leves, mas não é específica contra veneno de cobra.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div className="mt-8">
+                    <h3 className="text-2xl font-semibold text-green-800 mb-4 text-center">Outras plantas com estudo ou uso tradicional (com cautela)</h3>
+                    <Table>
+                        <TableHeader>
+                            <TableRow>
+                                <TableHead className="text-green-800">Planta</TableHead>
+                                <TableHead className="text-green-800">Nome Popular</TableHead>
+                                <TableHead className="text-green-800">Uso Tradicional</TableHead>
+                            </TableRow>
+                        </TableHeader>
+                        <TableBody className="text-gray-700">
+                            <TableRow>
+                                <TableCell>Mastruz (Chenopodium ambrosioides)</TableCell>
+                                <TableCell>Mastruz, erva-de-santa-maria</TableCell>
+                                <TableCell>Em suco (pouquíssimo) como purificador do sangue, inclusive em casos de mordidas.</TableCell>
+                            </TableRow>
+                            <TableRow>
+                                <TableCell>Jucá (Libidibia ferrea)</TableCell>
+                                <TableCell>Pau-ferro</TableCell>
+                                <TableCell>Chá ou banho com casca, usado contra inflamações, inclusive de mordidas de animais.</TableCell>
+                            </TableRow>
+                            <TableRow>
+                                <TableCell>Sucupira (Pterodon emarginatus)</TableCell>
+                                <TableCell>Sucupira-branca</TableCell>
+                                <TableCell>Suco e chá da semente usados como antídoto natural e anti-inflamatório.</TableCell>
+                            </TableRow>
+                        </TableBody>
+                    </Table>
+                </div>
+            </div>
+
+
              <div className="bg-white rounded-2xl shadow-xl p-8 mt-8 border-t-4 border-red-700">
                 <h2 className="text-3xl font-serif font-bold text-red-800 mb-2 text-center flex items-center justify-center gap-3">
                     <Flame className="h-8 w-8"/> Receita Ancestral – Pinga Flambada com Arruda
@@ -401,4 +482,6 @@ export default function DicasPage() {
   );
 }
  
+    
+
     

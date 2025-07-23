@@ -216,6 +216,74 @@ export default function DicasPage() {
                 </div>
 
             </div>
+            
+             <div className="bg-white rounded-2xl shadow-xl p-8 mt-8 border-t-4 border-amber-700">
+                <h2 className="text-3xl font-serif font-bold text-amber-800 mb-2 text-center flex items-center justify-center gap-3">
+                    🌿 Cuidados Especiais: A Seiva da Bananeira
+                </h2>
+                <p className="text-center text-gray-600 mb-6 italic">Nome popular: Seiva, leite ou látex da bananeira | Nome científico: Musa spp.</p>
+
+                <div className="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h3 className="text-xl font-semibold text-green-700 mb-4 flex items-center gap-2"><Sprout /> Propriedades Medicinais</h3>
+                        <div className="bg-green-50 border border-green-200 p-4 rounded-lg">
+                           <ul className="space-y-2 text-green-800 text-sm">
+                                <li>• <strong>Anti-inflamatória e Antisséptica</strong></li>
+                                <li>• <strong>Cicatrizante e Hemostática</strong> (estanca sangramentos)</li>
+                                <li>• <strong>Antivenenosa</strong> (uso popular em picadas)</li>
+                                <li>• <strong>Calmante local</strong> para dores e irritações</li>
+                            </ul>
+                        </div>
+                        <div className="bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg mt-4">
+                            <div className="flex items-start">
+                                <AlertTriangle className="h-6 w-6 mr-3 text-red-600 shrink-0 mt-1"/>
+                                <div>
+                                    <h3 className="font-bold text-red-800">Uso em Picadas de Cobra</h3>
+                                    <p className="text-red-700 text-sm">Na medicina popular, a seiva é aplicada como primeiro socorro em picadas para neutralizar parcialmente o veneno. <strong>Este uso é complementar e NÃO substitui o atendimento médico emergencial e o soro antiofídico.</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                     <div>
+                        <h3 className="text-xl font-semibold text-green-700 mb-4 flex items-center gap-2"><HandHeart /> Outros Usos Tradicionais</h3>
+                        <div className="bg-purple-50 border border-purple-200 p-4 rounded-lg">
+                           <ul className="space-y-2 text-purple-800 text-sm list-disc list-inside">
+                                <li><strong>Feridas e cortes:</strong> aplicar diretamente para acelerar a cicatrização.</li>
+                                <li><strong>Verrugas e calos:</strong> uso tópico diário até desaparecerem.</li>
+                                <li><strong>Inflamações de pele e furúnculos:</strong> usar em compressas.</li>
+                                <li><strong>Gargarejos (com cuidado):</strong> seiva diluída em água para inflamações na garganta (consulte um profissional).</li>
+                                <li><strong>Mistura com argila:</strong> potencializa a ação cicatrizante.</li>
+                           </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="grid md:grid-cols-2 gap-8 mt-8">
+                     <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                        <h4 className="text-xl font-semibold text-blue-700 mb-3 flex items-center gap-2">
+                           <span className="text-2xl">🧪</span> Como Coletar e Usar
+                        </h4>
+                        <ul className="text-blue-800 text-sm space-y-2 ">
+                           <li>• <strong>Coleta:</strong> Corte o caule ou um talo de folha e recolha a seiva que escorre. Use-a imediatamente, pois oxida rápido.</li>
+                           <li>• <strong>Uso Tópico:</strong> Aplique com algodão ou gaze na área afetada, 2x ao dia.</li>
+                           <li>• <strong>Compressa:</strong> Embeba uma gaze na seiva e aplique por 15-20 minutos.</li>
+                        </ul>
+                    </div>
+
+                    <div className="bg-yellow-50 p-4 rounded-lg border border-yellow-200">
+                         <h4 className="text-xl font-semibold text-yellow-700 mb-3 flex items-center gap-2">
+                           <span className="text-2xl">⚠️</span> Cuidados e Contraindicações
+                        </h4>
+                        <ul className="text-yellow-800 text-sm space-y-2 list-disc list-inside">
+                            <li>Pode causar irritação em peles sensíveis. Faça um teste antes.</li>
+                            <li>Não aplicar diretamente em mucosas (olhos, boca).</li>
+                            <li>Evite o uso interno sem orientação profissional.</li>
+                            <li>Gestantes e lactantes devem evitar.</li>
+                            <li>Lembre-se: em caso de picada de cobra, procure um hospital imediatamente.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
 
              <div className="bg-white rounded-2xl shadow-xl p-8 mt-8 border-t-4 border-red-700">
                 <h2 className="text-3xl font-serif font-bold text-red-800 mb-2 text-center flex items-center justify-center gap-3">
@@ -333,3 +401,4 @@ export default function DicasPage() {
   );
 }
  
+    

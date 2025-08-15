@@ -1,6 +1,7 @@
 
 export interface Tea {
     key: string;
+    icon: string;
     title: string;
     subtitle: string;
     description: string;
@@ -34,6 +35,7 @@ export interface Tea {
 export const teas: Tea[] = [
     {
         key: 'guine',
+        icon: '☠️',
         title: 'Chá de Guiné',
         subtitle: 'Uso Interno PROIBIDO sem Orientação Profissional',
         description: 'A Guiné é uma planta de poder para uso externo em banhos e defumações. A ingestão é tóxica e perigosa sem o conhecimento adequado.',
@@ -49,6 +51,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'arruda',
+        icon: '☠️',
         title: 'Chá de Arruda',
         subtitle: 'Uso Interno PROIBIDO',
         description: 'A arruda é uma planta de uso exclusivamente externo. Sua ingestão é TÓXICA e pode ser venenosa e abortiva.',
@@ -65,6 +68,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'artemisia',
+        icon: '🌕',
         title: 'Chá de Artemísia',
         subtitle: 'A Erva dos Sonhos e do Útero',
         description: 'Para regular o ciclo menstrual, estimular sonhos e liberar emoções do ventre.',
@@ -103,6 +107,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'aranto',
+        icon: '🌿',
         title: 'Chá de Aranto',
         subtitle: 'Uso Interno com Extrema Moderação',
         description: 'Potente anti-inflamatório e auxiliar na limpeza celular',
@@ -132,6 +137,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'camomila',
+        icon: '🌼',
         title: 'Chá de Camomila',
         subtitle: 'A Guardiã da Paz Celular',
         description: 'Para calma, sono, digestão e saúde da pele',
@@ -160,6 +166,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'amora',
+        icon: '🍇',
         title: 'Chá de Folha de Amora',
         subtitle: 'O Fitohormonal da Mulher',
         description: 'Para equilíbrio hormonal, TPM, menopausa e saúde óssea',
@@ -188,6 +195,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'cannabis',
+        icon: '🌿',
         title: 'Chá da Folha de Cannabis',
         subtitle: 'Uso Interno Natural e Não-Psicoativo',
         description: 'Para alívio da ansiedade, inflamações e auxílio no sono',
@@ -217,6 +225,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'pinha',
+        icon: '🍃',
         title: 'Chá da Folha de Pinha',
         subtitle: 'Uso Interno com Cuidado e Sabedoria',
         description: 'Para purificação celular e espiritual profunda',
@@ -260,6 +269,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'babosa',
+        icon: '🌵',
         title: 'Uso Interno do Gel de Babosa',
         subtitle: 'Com Muita Atenção e Cuidado',
         description: 'Para regeneração digestiva e fortalecimento da imunidade',
@@ -294,6 +304,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'cavalinha',
+        icon: '🌾',
         title: 'Chá de Cavalinha',
         subtitle: 'O Purificador dos Rins e da Pele',
         description: 'Para retenção de líquidos, beleza e fortalecimento',
@@ -328,6 +339,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'mamao',
+        icon: '🥭',
         title: 'Chá de Folha de Mamão',
         subtitle: 'A Cura Amarga da Sabedoria',
         description: 'Potente chá antiviral, desintoxicante e regenerador do sangue. Usado em casos de dengue, febres e para limpeza do fígado.',
@@ -364,6 +376,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'hortela',
+        icon: '🍃',
         title: 'Chá de Menta (Hortelã-pimenta)',
         subtitle: 'A Guardiã da Clareza Mental e Renovação',
         description: 'Para digestão, respiração, foco e alívio de dores de cabeça.',
@@ -392,6 +405,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'alecrim',
+        icon: '🌿',
         title: 'Chá de Alecrim',
         subtitle: 'O Guardião da Clareza, Alegria e Vitalidade',
         description: 'Para memória, energia e proteção espiritual',
@@ -425,6 +439,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'cravo-da-india',
+        icon: '🔥',
         title: 'Chá de Cravo-da-Índia',
         subtitle: 'O Fogo Digestivo e Protetor',
         description: 'Para digestão, cólicas, gripes e vitalidade',
@@ -450,6 +465,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'erva-doce',
+        icon: '🌱',
         title: 'Chá de Erva-Doce',
         subtitle: 'O Alívio do Vento Interno',
         description: 'Calmante, digestivo e carinhoso com o ventre',
@@ -475,6 +491,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'melissa',
+        icon: '✨',
         title: 'Chá de Melissa',
         subtitle: 'O Guardião do Coração Calmo',
         description: 'Para ansiedade, sono e equilíbrio emocional',
@@ -502,6 +519,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'boldo',
+        icon: '🍃',
         title: 'Chá de Boldo-da-terra',
         subtitle: 'A Folha do Fígado e da Verdade',
         description: 'Para limpeza digestiva, alívio de náuseas e descarrego energético.',
@@ -531,6 +549,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'guaco',
+        icon: '🐍',
         title: 'Chá de Guaco',
         subtitle: 'O Xarope da Natureza',
         description: 'Para tosse, gripe, asma, bronquite e congestão.',
@@ -560,6 +579,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'siciliano',
+        icon: '🍋',
         title: 'Chá de Folha de Limão-Siciliano',
         subtitle: 'A Luz Solar que Purifica',
         description: 'Para clareza mental, alívio respiratório e digestivo leve.',
@@ -592,6 +612,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'jabuticabeira',
+        icon: '🌳',
         title: 'Chá de Folha de Jabuticabeira',
         subtitle: 'O Silêncio que Cura',
         description: 'Chá suave para relaxamento, digestão e equilíbrio',
@@ -615,6 +636,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'pitanga',
+        icon: '🍒',
         title: 'Chá de Folha de Pitanga',
         subtitle: 'O Vigor da Mata',
         description: 'Chá tradicional para alívio de dores, febre e digestão.',
@@ -638,6 +660,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'maria',
+        icon: '🌿',
         title: 'Chá de Erva-de-Santa-Maria (Mastruz)',
         subtitle: 'O Grande Purificador (Uso com Cautela)',
         description: 'Para limpeza de vermes, parasitas e auxílio em quadros infecciosos.',
@@ -670,6 +693,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'rosas',
+        icon: '🌹',
         title: 'Chá de Rosas',
         subtitle: 'A Frequência do Coração',
         description: 'Chá suave para equilíbrio emocional, hormonal e digestivo.',
@@ -704,6 +728,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'hibisco',
+        icon: '🌺',
         title: 'Chá de Hibisco',
         subtitle: 'A Flor do Sangue Feminino e da Desintoxicação',
         description: 'Para emagrecimento, TPM, pressão e saúde do fígado.',
@@ -741,6 +766,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'canela',
+        icon: '🪵',
         title: 'Chá de Canela',
         subtitle: 'O Fogo Criador',
         description: 'Para estimular circulação, metabolismo e aliviar cólicas.',
@@ -772,6 +798,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'copaiba',
+        icon: '🌳',
         title: 'Chá/Uso Interno de Copaíba',
         subtitle: 'O Ouro da Amazônia (Uso com Cuidado)',
         description: 'Potente anti-inflamatório e fortalecedor da imunidade.',
@@ -804,6 +831,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'anis-estrelado',
+        icon: '🌟',
         title: 'Chá de Anis-estrelado',
         subtitle: 'A Estrela da Calma e da Digestão',
         description: 'Para digestão, relaxamento e combate a gripes.',
@@ -834,6 +862,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'mangueira',
+        icon: '🥭',
         title: 'Chá de Folha de Mangueira',
         subtitle: 'O Doce Equilíbrio Tropical',
         description: 'Para controle da glicose, digestão e purificação.',
@@ -864,6 +893,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'louro',
+        icon: '👑',
         title: 'Chá de Louro',
         subtitle: 'A Folha da Vitória',
         description: 'Para digestão, respiração e fortalecimento do sistema imune.',
@@ -888,6 +918,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'oregano',
+        icon: '🌿',
         title: 'Chá de Orégano',
         subtitle: 'O Antibiótico Natural',
         description: 'Para gripes, digestão e limpeza energética.',
@@ -920,6 +951,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'gengibre',
+        icon: '🔥',
         title: 'Chá de Gengibre',
         subtitle: 'A Raiz do Fogo e do Movimento',
         description: 'Para náuseas, gripes, inflamações e vitalidade.',
@@ -944,6 +976,7 @@ export const teas: Tea[] = [
     },
     {
         key: 'peixinho',
+        icon: '🐟',
         title: 'Chá de Peixinho',
         subtitle: 'A Planta que Cura e Alimenta',
         description: 'Para suavizar mucosas, acalmar tosses e como anti-inflamatório leve.',

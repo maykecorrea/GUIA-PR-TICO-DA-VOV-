@@ -86,7 +86,7 @@ function TeaCard({ tea }: { tea: Tea }) {
         <AccordionTrigger className="p-8 text-left hover:no-underline group relative">
             <div className="w-full">
                 <div className="text-center">
-                    <div className="text-5xl mb-4">🍵</div>
+                    <div className="text-5xl mb-4">{tea.icon}</div>
                     <h3 className={`text-3xl font-serif font-bold mb-2 ${titleColors[colorKey]}`}>{tea.title}</h3>
                     <h4 className={`text-2xl font-serif mb-3 ${textColors[colorKey]}`}>{tea.subtitle}</h4>
                     <p className={`text-lg ${textColors[colorKey]}`}>{tea.description}</p>
@@ -239,7 +239,7 @@ export default function ChasPage() {
       <main className="max-w-6xl mx-auto px-6 py-8">
         <section id="teas" className="section-content active">
             <div className="bg-white rounded-2xl shadow-xl p-8 mb-8">
-                <h2 className="text-3xl font-serif font-bold text-green-800 mb-4 text-center">
+                <h2 className="text-3xl font-serif font-bold text-green-800 mb-8 text-center">
                     🍵 Chás Medicinais Sagrados
                 </h2>
 

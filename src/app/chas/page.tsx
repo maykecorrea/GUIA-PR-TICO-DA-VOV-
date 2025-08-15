@@ -255,7 +255,7 @@ export default function ChasPage() {
                             placeholder="Busque por chá, uso ou problema (ex: cólica, gripe...)"
                             value={searchTerm}
                             onChange={(e) => setSearchTerm(e.target.value)}
-                            className="w-full pl-10 pr-4 py-2 border rounded-full shadow-sm"
+                            className="w-full pl-10 pr-4 py-2 border rounded-full shadow-sm focus-visible:ring-orange-500"
                         />
                     </div>
                 </div>
@@ -278,5 +278,7 @@ export default function ChasPage() {
     </>
   );
 }
+
+    
 
     

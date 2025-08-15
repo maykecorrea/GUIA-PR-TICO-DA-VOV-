@@ -300,7 +300,7 @@ export default function PlantasPage() {
       <main className="max-w-6xl mx-auto px-6 py-8">
          <section id="plants" className="section-content active">
             <div className="bg-white rounded-2xl shadow-xl p-8 mb-8">
-                <h2 className="text-3xl font-serif font-bold text-green-800 mb-4 text-center">
+                <h2 className="text-3xl font-serif font-bold text-green-800 mb-8 text-center">
                     🌳 Plantas Medicinais Sagradas
                 </h2>
                 <div className="mb-8 max-w-lg mx-auto">
@@ -338,3 +338,5 @@ export default function PlantasPage() {
     </>
   );
 }
+
+    

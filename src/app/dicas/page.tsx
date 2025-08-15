@@ -4,6 +4,7 @@ import { Nav } from '@/components/nav';
 import { ClientOnly } from '@/components/client-only';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { AlertTriangle, Flame, HandHeart, Moon, Shield, Sprout, TestTube } from 'lucide-react';
+import { AdBanner } from '@/components/ad-banner';
 
 
 export default function DicasPage() {
@@ -78,6 +79,8 @@ export default function DicasPage() {
                     </div>
                 </div>
             </div>
+
+            <AdBanner />
 
             <div className="bg-white rounded-2xl shadow-xl p-8 mt-8">
                 <h2 className="text-3xl font-serif font-bold text-green-800 mb-6 text-center">
@@ -481,7 +484,3 @@ export default function DicasPage() {
     </>
   );
 }
- 
-    
-
-    

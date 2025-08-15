@@ -2,6 +2,7 @@ import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { Sprout } from 'lucide-react';
 import { ClientOnly } from '@/components/client-only';
+import { AdBanner } from '@/components/ad-banner';
 
 export default function Home() {
   return (
@@ -73,6 +74,7 @@ export default function Home() {
                     </div>
                 </div>
             </div>
+            <AdBanner />
         </section>
       </main>
     </>

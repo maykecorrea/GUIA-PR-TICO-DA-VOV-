@@ -5,7 +5,8 @@ import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { ClientOnly } from '@/components/client-only';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { Sparkles, AlertTriangle } from 'lucide-react';
+import { Sparkles, AlertTriangle, ChevronDown } from 'lucide-react';
+import { AdBanner } from '@/components/ad-banner';
 
 const powerPlants = [
   {
@@ -229,18 +230,18 @@ const powerPlants = [
 ];
 
 
-function PowerPlantCard({ plant }: { plant: {
+function PowerPlantCard({ plant }: {
     key: string;
     icon: string;
     title: string;
     origin: string;
     actives: string;
     function: string;
-    details: string | React.ReactNode;
-}; }) {
+    details: React.ReactNode;
+}) {
   return (
     <AccordionItem value={plant.key} className="border-b-0 rounded-2xl mb-4 overflow-hidden shadow-lg bg-gradient-to-br from-gray-50 to-slate-200 border-slate-300">
-        <AccordionTrigger className="p-6 text-left hover:no-underline group">
+        <AccordionTrigger className="p-6 text-left hover:no-underline group relative">
             <div className="flex items-center w-full">
                 <div className="text-5xl mr-6">{plant.icon}</div>
                 <div className="flex-grow">
@@ -251,16 +252,13 @@ function PowerPlantCard({ plant }: { plant: {
                         <span><strong>Ativos:</strong> {plant.actives}</span>
                     </div>
                 </div>
+                 <ChevronDown className="h-6 w-6 shrink-0 text-gray-500 transition-transform duration-200 group-data-[state=open]:rotate-180 absolute top-1/2 -translate-y-1/2 right-6" />
             </div>
         </AccordionTrigger>
         <AccordionContent className="p-6 pt-2">
             <div className="border-t border-slate-300 pt-4">
                  <p className="text-lg font-semibold text-purple-800 mb-2">{plant.function}</p>
-                 {typeof plant.details === 'string' ? (
-                    <p className="text-slate-700 text-base">{plant.details}</p>
-                 ) : (
-                    <div className="text-slate-700 text-base">{plant.details}</div>
-                 )}
+                 <div className="text-slate-700 text-base">{plant.details}</div>
             </div>
         </AccordionContent>
     </AccordionItem>
@@ -300,6 +298,7 @@ export default function PlantasDePoderPage() {
                         <PowerPlantCard key={plant.key} plant={plant} />
                     ))}
                 </Accordion>
+                <AdBanner />
             </div>
         </section>
       </main>

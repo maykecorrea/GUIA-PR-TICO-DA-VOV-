@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { teas, Tea } from '@/lib/teas';
@@ -11,6 +11,7 @@ import { Search, LoaderCircle, ChevronDown } from 'lucide-react';
 import { searchHerbsOrTeas } from '@/ai/flows/search-flow';
 import { useDebounce } from '@/hooks/use-debounce';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { AdBanner } from '@/components/ad-banner';
 
 
 function TeaCard({ tea }: { tea: Tea }) {
@@ -82,7 +83,7 @@ function TeaCard({ tea }: { tea: Tea }) {
 
   return (
     <AccordionItem value={tea.key} className={`border-b-0 rounded-2xl mb-4 overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl ${cardColors[colorKey]}`}>
-        <AccordionTrigger className="p-8 text-left hover:no-underline group">
+        <AccordionTrigger className="p-8 text-left hover:no-underline group relative">
             <div className="w-full">
                 <div className="text-center">
                     <div className="text-5xl mb-4">🍵</div>
@@ -261,8 +262,11 @@ export default function ChasPage() {
                 
                 <Accordion type="single" collapsible className="w-full space-y-4">
                     {filteredTeas.length > 0 ? (
-                        filteredTeas.map(tea => (
-                            <TeaCard key={tea.key} tea={tea} />
+                        filteredTeas.map((tea, index) => (
+                           <React.Fragment key={tea.key}>
+                                <TeaCard tea={tea} />
+                                {(index + 1) % 5 === 0 && <AdBanner />}
+                            </React.Fragment>
                         ))
                     ) : (
                        !isSearching && <p className="text-center text-gray-500 py-8">Nenhum chá encontrado para sua busca.</p>

@@ -10,6 +10,7 @@ import { ClientOnly } from '@/components/client-only';
 import { Input } from '@/components/ui/input';
 import { searchHerbsOrTeas } from '@/ai/flows/search-flow';
 import { useDebounce } from '@/hooks/use-debounce';
+import { AdBanner } from '@/components/ad-banner';
 
 function MouthIcon() {
   return (
@@ -321,8 +322,11 @@ export default function PlantasPage() {
                 
                 <div className="space-y-8">
                     {filteredHerbs.length > 0 ? (
-                        filteredHerbs.map(herb => (
-                            <PlantCard key={herb.id} herb={herb} />
+                        filteredHerbs.map((herb, index) => (
+                           <React.Fragment key={herb.id}>
+                                <PlantCard herb={herb} />
+                                {(index + 1) % 5 === 0 && <AdBanner />}
+                            </React.Fragment>
                         ))
                     ) : (
                         !isSearching && <p className="text-center text-gray-500 py-8">Nenhuma planta encontrada para sua busca.</p>

@@ -7,6 +7,7 @@ import { recipes, Recipe } from '@/lib/recipes';
 import { ClientOnly } from '@/components/client-only';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { ChevronDown } from 'lucide-react';
+import { AdBanner } from '@/components/ad-banner';
 
 function RecipeCard({ recipe }: { recipe: Recipe }) {
   const cardColors: { [key: string]: string } = {
@@ -97,7 +98,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
 
   return (
     <AccordionItem value={recipe.key} className={`border-b-0 rounded-2xl mb-4 overflow-hidden shadow-lg transition-all duration-300 hover:shadow-2xl ${cardColors[colorKey]}`}>
-        <AccordionTrigger className="p-8 text-left hover:no-underline group">
+        <AccordionTrigger className="p-8 text-left hover:no-underline group relative">
             <div className="w-full">
                 <div className="text-center">
                     <div className="text-5xl mb-4">🧼</div>
@@ -190,6 +191,7 @@ export default function ReceitasPage() {
                         <RecipeCard key={recipe.key} recipe={recipe} />
                     ))}
                 </Accordion>
+                <AdBanner />
             </div>
         </section>
       </main>

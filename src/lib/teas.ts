@@ -375,6 +375,40 @@ export const teas: Tea[] = [
         }
     },
     {
+        key: 'manjericao',
+        icon: '🌿',
+        title: 'Chá de Manjericão',
+        subtitle: 'O Equilíbrio entre o Corpo e a Alma',
+        description: 'Para fortalecer a imunidade, aliviar gripes, melhorar a digestão e acalmar a mente.',
+        canDrink: 'Sim, é um chá muito seguro e tradicional.',
+        whoShouldNot: [
+            'Uso contínuo por mais de 2 semanas sem pausa.',
+            'Gestantes e lactantes devem evitar uso frequente.',
+            'Pessoas com pressão baixa (usar com cautela).'
+        ],
+        benefits: [
+            { icon: '🛡️', title: 'Fortalece a Imunidade', text: 'Rico em antioxidantes que ajudam a combater infecções.' },
+            { icon: '💨', title: 'Alívio Respiratório', text: 'Ajuda a soltar o muco e acalmar a garganta em gripes e tosses.' },
+            { icon: '🌿', title: 'Melhora a Digestão', text: 'Combate gases, cólicas e estimula o apetite.' },
+            { icon: '🧘', title: 'Reduz Estresse', text: 'Tem efeito calmante suave, equilibrando o sistema nervoso.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🍃', text: '10 folhas frescas ou 1 colher de sopa de folhas secas' },
+                { icon: '💧', text: '200 ml de água fervente' },
+                { icon: '⏰', text: 'Deixar em infusão por 5 a 10 minutos, tampado' },
+                { icon: '☕', text: 'Coar e beber 1 a 2 xícaras por dia.' }
+            ]
+        },
+        careWarning: {
+            title: 'Uso Consciente',
+            points: [
+                'Evite o uso contínuo por longos períodos para não sobrecarregar o fígado.',
+                'Use com moderação se tiver pressão baixa.'
+            ]
+        }
+    },
+    {
         key: 'hortela',
         icon: '🍃',
         title: 'Chá de Menta (Hortelã-pimenta)',

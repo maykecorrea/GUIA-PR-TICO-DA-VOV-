@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { Header } from '@/components/header';
 import { Nav } from '@/components/nav';
 import { herbs, Herb } from '@/lib/herbs';

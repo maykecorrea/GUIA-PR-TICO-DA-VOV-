@@ -67,6 +67,45 @@ export const teas: Tea[] = [
         }
     },
     {
+        key: 'maria-pretinha',
+        icon: '⚫',
+        title: 'Chá de Maria-pretinha',
+        subtitle: 'A PANC que exige sabedoria no preparo',
+        description: 'Usada para problemas de pele e inflamações, mas seu preparo correto é vital para eliminar a toxicidade.',
+        canDrink: 'Sim, mas SOMENTE após as folhas serem fervidas por 3-5 minutos para reduzir a toxicidade da solanina. Não é um chá de infusão simples.',
+        whoShouldNot: [
+            'Grávidas e crianças',
+            'Pessoas que consumirem as folhas cruas ou os frutos verdes (TÓXICO)',
+        ],
+        benefits: [
+            { icon: '🩹', title: 'Saúde da Pele', text: 'Alivia coceiras, eczemas e ajuda na cicatrização de feridas (uso externo em lavagens).' },
+            { icon: '🔥', title: 'Anti-inflamatório', text: 'Auxilia em casos de gastrite e dores leves (uso interno moderado e cozido).' },
+            { icon: '🥬', title: 'Nutritivo (PANC)', text: 'Fonte de ferro, cálcio e fósforo quando consumida como alimento após cozimento.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '1 colher de sobremesa de folhas secas (ou 2 frescas)' },
+                { icon: '💧', text: '1 xícara de água' },
+                { icon: '🔥', text: 'Ferver as folhas na água por 3 a 5 minutos' },
+                { icon: '⏰', text: 'Desligue, tampe e deixe em infusão por mais 10 minutos' },
+                { icon: '☕', text: 'Coar e beber no máximo 1 a 2 xícaras por dia' }
+            ],
+            tip: {
+                title: 'Fervura é Essencial',
+                text: 'Diferente de outros chás, a fervura aqui é um passo de segurança para reduzir a toxicidade da planta antes do consumo.'
+            }
+        },
+        criticalWarning: {
+            title: 'PERIGO: NÃO CONSUMA AS PARTES ERRADAS',
+            reasonTitle: 'A toxicidade da solanina é séria:',
+            reasons: [
+                'NUNCA consuma as folhas cruas.',
+                'NUNCA consuma os frutinhos VERDES. São altamente tóxicos.',
+                'O consumo seguro só acontece após o cozimento/fervura das folhas ou com os frutos bem pretos e maduros.'
+            ]
+        }
+    },
+    {
         key: 'artemisia',
         icon: '🌕',
         title: 'Chá de Artemísia',
@@ -693,7 +732,7 @@ export const teas: Tea[] = [
         }
     },
     {
-        key: 'maria',
+        key: 'erva-de-santa-maria',
         icon: '🌿',
         title: 'Chá de Erva-de-Santa-Maria (Mastruz)',
         subtitle: 'O Grande Purificador (Uso com Cautela)',

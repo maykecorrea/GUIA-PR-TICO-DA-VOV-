@@ -1046,4 +1046,27 @@ export const herbs: Herb[] = [
     },
     pregnancyWarning: 'Evitar uso prolongado sem orientação. Não indicado para gestantes ou lactantes em excesso.'
   },
+  {
+    id: 36,
+    slug: 'maria-pretinha',
+    name: 'Maria-pretinha',
+    icon: '⚫',
+    scientificName: 'Solanum americanum / S. nigrum',
+    subtitle: 'A PANC que cura e alimenta, mas exige sabedoria.',
+    color: '#475569',
+    activePrinciples: [
+      { name: 'Solanina', description: 'alcaloide que pode ser tóxico em folhas cruas' },
+      { name: 'Ferro, Cálcio e Fósforo', description: 'nutrientes essenciais' },
+      { name: 'Compostos antioxidantes', description: 'protegem as células' },
+    ],
+    therapeuticUses: {
+      skin: ['Lavagens para aliviar coceiras, eczemas e feridas (uso externo)'],
+      general: ['Ação anti-inflamatória: Auxílio em casos de gastrite ou dores leves (uso interno moderado e cozido)'],
+      digestiveSystem: ['PANC: As folhas cozidas são consumidas como espinafre, sendo nutritivas e seguras após o cozimento'],
+    },
+    spiritualUses: {
+      emotionalHealing: ['Ensina sobre a dualidade da vida: o que pode ser veneno, também pode ser cura.', 'Trabalha a sabedoria de transformar o que é tóxico em nutrição.'],
+    },
+    specialWarning: 'Nunca consuma os frutinhos verdes, pois são altamente tóxicos. Apenas os frutos pretos e bem maduros são comestíveis. Grávidas e crianças devem evitar o chá. O consumo seguro das folhas exige cozimento ou fervura para reduzir a toxicidade.',
+  },
 ];

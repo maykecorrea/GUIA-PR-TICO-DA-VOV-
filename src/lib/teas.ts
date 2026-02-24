@@ -201,6 +201,46 @@ export const teas: Tea[] = [
         }
     },
     {
+        key: 'picao-preto',
+        icon: '🌼',
+        title: 'Chá de Picão-Preto',
+        subtitle: 'A Cura que Vem do Chão',
+        description: 'Poderoso desintoxicante, protetor do fígado e anti-inflamatório.',
+        canDrink: 'Sim, o chá de Picão é extremamente benéfico, especialmente para o sistema digestivo e urinário. Ele é famoso por ser um "limpador" natural, ajudando o corpo a expulsar o que não presta. É uma planta segura, mas como é muito diurética, deve-se manter a hidratação.',
+        whoShouldNot: [
+            'Pessoas com alergia a plantas da família Asteraceae (como margaridas).',
+            'Gestantes e lactantes: Por precaução, como a maioria das ervas medicinais fortes.',
+            'Quem usa medicamentos para pressão: Por ser muito diurético, pode potencializar o efeito do remédio.'
+        ],
+        benefits: [
+            { icon: '💛', title: 'Saúde do Fígado', text: 'É um dos melhores remédios para icterícia (amarelão) e para ajudar o fígado a se recuperar de excessos ou inflamações.' },
+            { icon: '🔥', title: 'Combate Infecções', text: 'Excelente para ajudar a curar infecções urinárias e dores de garganta devido à sua ação antibiótica natural.' },
+            { icon: '🩺', title: 'Controle do Açúcar', text: 'Estudos mostram que ele auxilia no equilíbrio dos níveis de açúcar no sangue.' }
+        ],
+        preparation: {
+            steps: [
+                { icon: '🌿', text: '1 colher de sopa da planta seca' },
+                { icon: '💧', text: '500 ml de água fervente' },
+                { icon: '⏰', text: 'Deixar em infusão por 10 minutos, tampado' },
+                { icon: '☕', text: 'Coar e beber 2 a 3 xícaras por dia.' }
+            ],
+            tip: {
+                title: "Dica da Vovó",
+                text: '"Não pise no Picão com desprezo, meu filho. Onde tem gente doente do fígado ou da alma, ele nasce no quintal pedindo para ajudar. Se a vista estiver amarela e o corpo cansado, o Picão é o amigo que te levanta pelo braço."'
+            }
+        },
+        ritual: {
+            title: "Sabedoria Espiritual do Picão-Preto",
+            description: 'O Picão-Preto representa a humildade e a sobrevivência. Ele se prende na gente (os "carrapichos") para ser levado adiante, ensinando sobre resiliência. Em banhos, serve para puxar e remover as energias negativas que grudam na nossa aura, ajudando a focar no essencial.',
+            steps: [
+                "Faça uma infusão forte da planta.",
+                "Após seu banho de higiene, jogue a infusão do pescoço para baixo.",
+                "Peça para que a planta 'agarre' e leve embora todas as energias densas e pensamentos que não te servem mais."
+            ],
+            prayer: "Que o Picão-Preto, com sua força humilde, limpe meu campo e me ajude a caminhar com leveza e foco no que é essencial."
+        }
+    },
+    {
         key: 'maria-pretinha',
         icon: '⚫',
         title: 'Chá de Maria-pretinha',

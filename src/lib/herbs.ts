@@ -571,7 +571,7 @@ export const herbs: Herb[] = [
     },
     ritual: {
       title: 'Banho de Guiné (Corte e Limpeza)',
-      description: 'Ferva um punhado de guiné em 1 litro de água. Coe e, após seu banho normal, derrame do pescoço para baixo com firme intenção de corte e libertação.'
+      description: 'Ferva um punhado de guiné em 1L de água. Coe e, após seu banho normal, derrame do pescoço para baixo com firme intenção de corte e libertação.'
     },
     specialWarning: 'Planta de uso exclusivamente EXTERNO. A ingestão é TÓXICA e só deve ser feita com acompanhamento profissional experiente. Evite o uso por muitos dias seguidos. Não indicada para gestantes ou pessoas em depressão profunda sem acompanhamento.',
   },
@@ -1039,4 +1039,37 @@ export const herbs: Herb[] = [
     },
     specialWarning: 'Nunca consuma os frutinhos verdes, pois são altamente tóxicos. Apenas os frutos pretos e bem maduros são comestíveis. Grávidas e crianças devem evitar o chá. O consumo seguro das folhas exige cozimento ou fervura para reduzir a toxicidade.',
   },
+  {
+    id: 37,
+    slug: 'picao-preto',
+    name: 'Picão-Preto',
+    icon: '🌼',
+    scientificName: 'Bidens pilosa',
+    subtitle: 'A joia da farmácia da terra, mestre da limpeza do fígado e do sangue.',
+    color: '#facc15',
+    activePrinciples: [
+      { name: 'Flavonoides e compostos fenólicos', description: 'ação antioxidante e anti-inflamatória' },
+      { name: 'Poliacetilenos', description: 'propriedades antibacterianas e antifúngicas' },
+      { name: 'Terpenos', description: 'protetores do fígado e digestivos' },
+    ],
+    therapeuticUses: {
+        digestiveSystem: ['Protetor hepático, usado em casos de icterícia', 'Estimula a digestão'],
+        urinarySystem: ['Diurético, auxilia em infecções urinárias'],
+        skin: ['Anti-inflamatório e cicatrizante para alergias e brotoejas (uso externo)'],
+        general: ['Ajuda a regular os níveis de açúcar no sangue']
+    },
+    spiritualUses: {
+      energeticCleansing: ['Descarrego de inveja e energias "grudentas"', 'Limpa o campo áurico'],
+      emotionalHealing: ['Ensina sobre resiliência e humildade', 'Ajuda a focar no essencial e desapegar do superficial'],
+    },
+    ritual: {
+      title: 'Banho Ritual de Limpeza e Descarrego',
+      description: 'Faça uma infusão forte com a planta. Após o banho, jogue a infusão do pescoço para baixo, pedindo que a erva "agarre" e retire todas as energias negativas presas em sua aura.',
+    },
+    extraInfo: {
+        title: 'Dica da Vovó',
+        description: '"Não pise no Picão com desprezo, meu filho. Onde tem gente doente do fígado ou da alma, ele nasce no quintal pedindo para ajudar. Se a vista estiver amarela e o corpo cansado, o Picão é o amigo que te levanta pelo braço."'
+    },
+    pregnancyWarning: 'Gestantes e lactantes devem usar com precaução, assim como pessoas que usam medicamentos para pressão, por seu forte efeito diurético.',
+  }
 ];

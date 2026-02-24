@@ -722,4 +722,32 @@ export const recipes: Recipe[] = [
             bestTime: 'Uso diário, especialmente para peles que precisam de cuidado extra.'
         }
     },
+    {
+        key: 'picao-preto',
+        title: 'Sabonete Calmante de Picão-Preto',
+        herb: 'Picão-Preto',
+        description: 'Para acalmar a pele, brotoejas e alergias',
+        color: '#facc15',
+        ingredients: [
+            { name: 'Base glicerinada vegetal', amount: '500g' },
+            { name: 'Infusão forte de picão-preto', amount: '4 colheres (coada)' },
+            { name: 'Óleo de calêndula (opcional)', amount: '1 colher de sopa' },
+            { name: 'Óleo essencial de camomila', amount: '5-8 gotas' }
+        ],
+        indications: {
+            idealFor: [
+                'Banhos em crianças com brotoejas ou alergias de pele.',
+                'Acalmar irritações cutâneas e picadas.',
+                'Cicatrizante suave para feridas leves.'
+            ],
+            bestTime: 'Uso diário para peles sensíveis ou irritadas.'
+        },
+        steps: [
+            'Prepare a infusão forte de picão-preto e coe bem.',
+            'Derreta a base em banho-maria (60-70°C).',
+            'Incorpore a infusão e o óleo de calêndula, misturando bem.',
+            'Retire do fogo, adicione o óleo essencial e misture.',
+            'Despeje nas formas e aguarde a cura.'
+        ]
+    }
 ];

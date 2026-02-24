@@ -42,6 +42,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'oregano': 'bg-gradient-to-r from-amber-50 to-orange-100 border-amber-200',
     'gengibre': 'bg-gradient-to-r from-orange-50 to-amber-100 border-orange-200',
     'peixinho': 'bg-gradient-to-r from-gray-100 to-slate-200 border-gray-300',
+    'picao-preto': 'bg-gradient-to-r from-yellow-50 to-amber-100 border-yellow-200',
   };
 
   const titleColors: { [key: string]: string } = {
@@ -56,6 +57,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'copaiba': 'text-amber-800', 'anis-estrelado': 'text-indigo-800', 'mangueira': 'text-yellow-800',
     'louro': 'text-amber-800', 'oregano': 'text-amber-800', 'gengibre': 'text-orange-800',
     'peixinho': 'text-gray-700',
+    'picao-preto': 'text-amber-800',
   };
 
    const textColors: { [key: string]: string } = {
@@ -70,6 +72,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'copaiba': 'text-amber-700', 'anis-estrelado': 'text-indigo-700', 'mangueira': 'text-yellow-700',
     'louro': 'text-amber-700', 'oregano': 'text-amber-700', 'gengibre': 'text-orange-700',
     'peixinho': 'text-gray-600',
+    'picao-preto': 'text-amber-700',
   };
 
    const stepColors: { [key: string]: string } = {
@@ -84,6 +87,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'copaiba': 'bg-amber-500', 'anis-estrelado': 'bg-indigo-500', 'mangueira': 'bg-yellow-500',
     'louro': 'bg-yellow-500', 'oregano': 'bg-amber-500', 'gengibre': 'bg-orange-500',
     'peixinho': 'bg-gray-500',
+    'picao-preto': 'bg-yellow-500',
   };
   
   const colorKey = recipe.key;

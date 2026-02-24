@@ -73,6 +73,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'gengibre': 'bg-gradient-to-br from-orange-100 to-amber-200 border-orange-300',
         'peixinho': 'bg-gradient-to-br from-gray-100 to-slate-200 border-gray-300',
         'pretinha': 'bg-gradient-to-br from-gray-100 to-slate-200 border-gray-300',
+        'preto': 'bg-gradient-to-br from-yellow-100 to-amber-200 border-yellow-300',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
@@ -97,6 +98,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'gengibre': 'text-orange-900',
         'peixinho': 'text-gray-700',
         'pretinha': 'text-gray-800',
+        'preto': 'text-amber-800',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
@@ -121,6 +123,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'gengibre': 'text-orange-700',
         'peixinho': 'text-gray-500',
         'pretinha': 'text-gray-600',
+        'preto': 'text-amber-700',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';
@@ -347,3 +350,4 @@ export default function PlantasPage() {
     
 
     
+

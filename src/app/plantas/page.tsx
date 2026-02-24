@@ -72,7 +72,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'oregano': 'bg-gradient-to-br from-amber-100 to-orange-200 border-amber-300',
         'gengibre': 'bg-gradient-to-br from-orange-100 to-amber-200 border-orange-300',
         'peixinho': 'bg-gradient-to-br from-gray-100 to-slate-200 border-gray-300',
-        'pretinha': 'bg-gradient-to-br from-slate-800 to-gray-900 border-slate-700',
+        'pretinha': 'bg-gradient-to-br from-gray-100 to-slate-200 border-gray-300',
     };
     const titleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-800', 'mamao': 'text-orange-800', 'alecrim': 'text-blue-800',
@@ -96,7 +96,7 @@ function PlantCard({ herb }: { herb: Herb }) {
         'oregano': 'text-amber-900',
         'gengibre': 'text-orange-900',
         'peixinho': 'text-gray-700',
-        'pretinha': 'text-gray-200',
+        'pretinha': 'text-gray-800',
     };
     const subtitleColors: { [key: string]: string } = {
         'goiaba': 'text-pink-600', 'mamao': 'text-orange-600', 'alecrim': 'text-blue-600',
@@ -120,12 +120,12 @@ function PlantCard({ herb }: { herb: Herb }) {
         'oregano': 'text-amber-700',
         'gengibre': 'text-orange-700',
         'peixinho': 'text-gray-500',
-        'pretinha': 'text-gray-400',
+        'pretinha': 'text-gray-600',
     };
 
     const colorKey = herb.slug.split('-').pop() || 'goiaba';
 
-    const cardTextColor = colorKey === 'guine' || colorKey === 'pretinha' ? 'text-gray-300' : 'text-gray-700';
+    const cardTextColor = colorKey === 'guine' ? 'text-gray-300' : 'text-gray-700';
 
     return (
         <div id={herb.slug} className={`plant-card p-8 rounded-2xl border-2 shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${cardColors[colorKey]}`} style={{backgroundImage: "url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23059669' fill-opacity='0.03'%3E%3Cpath d='M30 30c0-11.046-8.954-20-20-20s-20 8.954-20 20 8.954 20 20 20 20-8.954 20-20zm0 0c0 11.046 8.954 20 20 20s20-8.954 20-20-8.954-20-20-20-20 8.954-20 20z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E\")"}}>
@@ -341,6 +341,8 @@ export default function PlantasPage() {
     </>
   );
 }
+
+    
 
     
 

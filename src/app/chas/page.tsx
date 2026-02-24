@@ -47,7 +47,7 @@ function TeaCard({ tea }: { tea: Tea }) {
     'jabuticabeira': 'bg-gradient-to-r from-purple-100 to-purple-200 border-purple-300',
     'gengibre': 'bg-gradient-to-r from-orange-100 to-amber-200 border-orange-300',
     'peixinho': 'bg-gradient-to-r from-gray-100 to-slate-200 border-gray-300',
-    'maria-pretinha': 'bg-gradient-to-r from-gray-800 to-gray-900 border-gray-700',
+    'maria-pretinha': 'bg-gradient-to-r from-gray-100 to-slate-200 border-gray-300',
   };
 
   const titleColors: { [key: string]: string } = {
@@ -63,7 +63,7 @@ function TeaCard({ tea }: { tea: Tea }) {
     'anis-estrelado': 'text-indigo-800', 'jabuticabeira': 'text-purple-900',
     'gengibre': 'text-orange-900',
     'peixinho': 'text-gray-700',
-    'maria-pretinha': 'text-gray-200',
+    'maria-pretinha': 'text-gray-800',
   };
 
   const textColors: { [key: string]: string } = {
@@ -79,7 +79,7 @@ function TeaCard({ tea }: { tea: Tea }) {
     'anis-estrelado': 'text-indigo-700', 'jabuticabeira': 'text-purple-700',
     'gengibre': 'text-orange-700',
     'peixinho': 'text-gray-600',
-    'maria-pretinha': 'text-gray-400',
+    'maria-pretinha': 'text-gray-700',
   };
 
   const colorKey = tea.key;
@@ -281,6 +281,8 @@ export default function ChasPage() {
     </>
   );
 }
+
+    
 
     
 

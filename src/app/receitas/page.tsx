@@ -23,7 +23,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'camomila': 'bg-gradient-to-r from-yellow-50 to-amber-100 border-yellow-200',
     'arruda': 'bg-gradient-to-r from-green-100 to-green-200 border-green-300',
     'boldo': 'bg-gradient-to-r from-green-100 to-lime-200 border-green-300',
-    'guine': 'bg-gradient-to-r from-gray-800 to-gray-900 border-gray-700',
+    'guine': 'bg-gradient-to-r from-gray-100 to-slate-200 border-gray-300',
     'guaco': 'bg-gradient-to-r from-emerald-50 to-teal-50 border-emerald-200',
     'siciliano': 'bg-gradient-to-r from-yellow-50 to-amber-100 border-yellow-200',
     'jabuticabeira': 'bg-gradient-to-r from-purple-50 to-violet-50 border-purple-200',
@@ -49,7 +49,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'manjericao': 'text-purple-800', 'hortela': 'text-cyan-800', 'babosa': 'text-green-800',
     'cavalinha': 'text-stone-800', 'cannabis': 'text-teal-800', 'amora': 'text-fuchsia-800',
     'camomila': 'text-yellow-800', 'arruda': 'text-green-900', 'boldo': 'text-green-900',
-    'guine': 'text-green-100', 'guaco': 'text-emerald-800', 'siciliano': 'text-yellow-800',
+    'guine': 'text-gray-800', 'guaco': 'text-emerald-800', 'siciliano': 'text-yellow-800',
     'jabuticabeira': 'text-purple-800', 'pitanga': 'text-red-800', 'maria': 'text-green-800',
     'rosas': 'text-rose-800', 'artemisia': 'text-indigo-800', 'hibisco': 'text-rose-800',
     'canela': 'text-amber-800', 'cravo-da-india': 'text-red-800', 'erva-doce': 'text-lime-800',
@@ -63,7 +63,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'manjericao': 'text-purple-700', 'hortela': 'text-cyan-700', 'babosa': 'text-green-700',
     'cavalinha': 'text-stone-700', 'cannabis': 'text-teal-700', 'amora': 'text-fuchsia-700',
     'camomila': 'text-yellow-700', 'arruda': 'text-green-700', 'boldo': 'text-green-700',
-    'guine': 'text-green-200', 'guaco': 'text-emerald-700', 'siciliano': 'text-yellow-700',
+    'guine': 'text-gray-700', 'guaco': 'text-emerald-700', 'siciliano': 'text-yellow-700',
     'jabuticabeira': 'text-purple-700', 'pitanga': 'text-red-700', 'maria': 'text-green-700',
     'rosas': 'text-rose-700', 'artemisia': 'text-indigo-700', 'hibisco': 'text-rose-700',
     'canela': 'text-amber-700', 'cravo-da-india': 'text-red-700', 'erva-doce': 'text-lime-700',
@@ -77,7 +77,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
     'manjericao': 'bg-purple-500', 'hortela': 'bg-cyan-500', 'babosa': 'bg-green-500',
     'cavalinha': 'bg-stone-500', 'cannabis': 'bg-teal-500', 'amora': 'bg-fuchsia-500',
     'camomila': 'bg-yellow-500', 'arruda': 'bg-green-800', 'boldo': 'bg-green-800',
-    'guine': 'bg-green-600', 'guaco': 'bg-emerald-500', 'siciliano': 'bg-yellow-500',
+    'guine': 'bg-gray-600', 'guaco': 'bg-emerald-500', 'siciliano': 'bg-yellow-500',
     'jabuticabeira': 'bg-purple-500', 'pitanga': 'bg-red-500', 'maria': 'bg-green-500',
     'rosas': 'bg-rose-500', 'artemisia': 'bg-indigo-500', 'hibisco': 'bg-rose-500',
     'canela': 'bg-amber-500', 'cravo-da-india': 'bg-red-500', 'erva-doce': 'bg-lime-500',
@@ -88,12 +88,12 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
   
   const colorKey = recipe.key;
 
-  const cardTextColor = colorKey === 'guine' ? 'text-gray-300' : `text-lg ${textColors[colorKey]}`;
-  const ingredientsBgColor = colorKey === 'guine' ? 'bg-gray-800/80' : 'bg-white/70';
-  const stepsBgColor = colorKey === 'guine' ? 'bg-gray-800/80' : 'bg-white/70';
-  const ingredientsTitleColor = colorKey === 'guine' ? 'text-green-200' : titleColors[colorKey];
-  const ingredientItemTextColor = colorKey === 'guine' ? 'text-gray-200' : titleColors[colorKey];
-  const stepTextColor = colorKey === 'guine' ? 'text-gray-300' : 'text-gray-700';
+  const cardTextColor = `text-lg ${textColors[colorKey]}`;
+  const ingredientsBgColor = 'bg-white/70';
+  const stepsBgColor = 'bg-white/70';
+  const ingredientsTitleColor = titleColors[colorKey];
+  const ingredientItemTextColor = titleColors[colorKey];
+  const stepTextColor = 'text-gray-700';
 
 
   return (
@@ -116,7 +116,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
                 <ul className="space-y-3">
                     {recipe.ingredients.map((item, index) => (
                     <li key={index} className="ingredient-item p-3 rounded-lg border hover:bg-green-50/10" style={{borderColor: recipe.color+'33'}}>
-                        <strong className={ingredientItemTextColor}>{item.name}:</strong> <span className={colorKey === 'guine' ? 'text-gray-300' : 'text-gray-700'}>{item.amount}</span>
+                        <strong className={ingredientItemTextColor}>{item.name}:</strong> <span className={'text-gray-700'}>{item.amount}</span>
                     </li>
                     ))}
                 </ul>
@@ -161,8 +161,8 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
                 </div>
             </div>
             {recipe.warning && (
-                <div className={`mt-6 ${colorKey === 'guine' ? 'bg-red-900/50 border-red-400' : 'bg-red-50 border-red-400'} border-l-4 p-4 rounded-r-lg`}>
-                    <p className={`${colorKey === 'guine' ? 'text-red-200' : 'text-red-700'} text-sm`}>
+                <div className={`mt-6 ${colorKey === 'guine' ? 'bg-red-100 border-red-400' : 'bg-red-50 border-red-400'} border-l-4 p-4 rounded-r-lg`}>
+                    <p className={`${colorKey === 'guine' ? 'text-red-800' : 'text-red-700'} text-sm`}>
                         <strong>⚠️ {recipe.warning}</strong>
                     </p>
                 </div>

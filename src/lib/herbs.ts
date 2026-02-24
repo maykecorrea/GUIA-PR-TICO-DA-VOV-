@@ -819,36 +819,6 @@ export const herbs: Herb[] = [
     specialWarning: 'Contraindicado para gestantes (pode induzir contrações) e pessoas com pressão alta descompensada. Testar antes em pele sensível, pois pode causar ardência.'
   },
   {
-    id: 28,
-    slug: 'cravo-da-india',
-    name: 'Cravo-da-Índia',
-    icon: '🔥',
-    scientificName: 'Syzygium aromaticum',
-    subtitle: 'O Guardião do Fogo Interno, da Proteção e da Cura Digestiva e Feminina',
-    color: '#dc2626',
-    activePrinciples: [
-        { name: 'Eugenol', description: 'potente analgésico, antifúngico e antiviral' },
-        { name: 'Taninos', description: 'adstringentes, cicatrizantes' },
-        { name: 'Flavonoides e triterpenos', description: 'antioxidantes' },
-        { name: 'Óleo essencial de cravo', description: 'ação aquecedora, estimulante, protetora' }
-    ],
-    therapeuticUses: {
-        digestiveSystem: ['Estimula os sucos digestivos', 'Alivia gases, náuseas e má digestão', 'Ajuda em casos de parasitas intestinais'],
-        gynecological: ['Ameniza cólicas menstruais', 'Reativa a libido e a circulação pélvica', 'Estimula o útero energeticamente (com moderação)'],
-        oralHealth: ['Anti-inflamatório e antisséptico para gengivas e aftas', 'Combate mau hálito e infecções leves na garganta'],
-        general: ['Combate fungos e bactérias, sendo útil para micoses (uso externo)']
-    },
-    spiritualUses: {
-        personalPower: ['Ativação do fogo do plexo solar (autoconfiança)', 'Aumenta o magnetismo pessoal', 'Banimento e blindagem'],
-        energeticCleansing: ['Banhos de proteção e corte de demandas', 'Expulsa inveja, frio espiritual e apatia'],
-    },
-    ritual: {
-        title: 'Banho Ritual de Poder Pessoal',
-        description: 'Ferva 7 cravos em 1L de água (pode adicionar canela). Tome do pescoço para baixo com intenção de expulsar inveja e apatia, e firmar seu poder pessoal.'
-    },
-    specialWarning: 'Evitar o uso em gestantes. Usar com cautela em peles sensíveis.'
-  },
-  {
     id: 29,
     slug: 'copaiba',
     name: 'Copaíba',

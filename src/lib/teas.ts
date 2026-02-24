@@ -67,6 +67,140 @@ export const teas: Tea[] = [
         }
     },
     {
+        key: 'jurema',
+        icon: '🌳',
+        title: 'Chá de Jurema Preta (Vinho da Jurema)',
+        subtitle: 'Uso Ritualístico Estrito e Guiado',
+        description: 'Uma bebida sacramental da tradição indígena e afro-brasileira, usada para visões e cura espiritual. Não é um chá para uso recreativo ou caseiro.',
+        criticalWarning: {
+            title: 'NÃO FAÇA OU BEBA ESTE CHÁ SEM INICIAÇÃO',
+            reasonTitle: 'Por que é extremamente perigoso?',
+            reasons: [
+                'Contém DMT, um potente psicoativo que pode causar surtos psicóticos, despersonalização e crises de pânico se usado sem preparo.',
+                'A experiência é intensa e exige um guia experiente para garantir a segurança física e espiritual.',
+                'O uso indevido é considerado uma profanação da medicina sagrada.'
+            ]
+        },
+        preparation: {
+            steps: [
+                { icon: '🌿', text: 'Raiz da Jurema preta triturada' },
+                { icon: '💧', text: 'Água pura' },
+                { icon: '🔥', text: 'Cozido em ritual com rezas e intenções por um guia preparado.' }
+            ],
+            tip: {
+                title: 'Preparado por um Mestre',
+                text: 'O preparo do Vinho da Jurema é um ato sagrado e só pode ser feito por quem detém o conhecimento da tradição.'
+            }
+        }
+    },
+    {
+        key: 'ayahuasca',
+        icon: '🌿',
+        title: 'Chá de Ayahuasca (Chacrona & Jagube)',
+        subtitle: 'Uso Ritualístico Estrito e Guiado',
+        description: 'Bebida sacramental amazônica que combina duas plantas para induzir a expansão da consciência e cura emocional profunda. Não é um chá para uso recreativo ou caseiro.',
+        criticalWarning: {
+            title: 'NÃO FAÇA OU BEBA ESTE CHÁ SEM INICIAÇÃO',
+            reasonTitle: 'Por que é extremamente perigoso?',
+            reasons: [
+                'A combinação de DMT e IMAO é potente e pode ser fatal se misturada com certos alimentos ou medicamentos.',
+                'Induz a uma "purga" (vômitos e diarreia) e a visões intensas que exigem um ambiente seguro e controlado.',
+                'O uso sem guia pode levar a experiências aterrorizantes e desequilíbrios psicológicos permanentes.'
+            ]
+        },
+        preparation: {
+            steps: [
+                { icon: '🌿', text: 'Cipó Jagube (Banisteriopsis caapi)' },
+                { icon: '🍃', text: 'Folha da Chacrona (Psychotria viridis)' },
+                { icon: '🔥', text: 'Cozidas juntas por horas em um processo ritualístico complexo e sagrado.' }
+            ],
+            tip: {
+                title: 'A Alquimia Sagrada',
+                text: 'A preparação da Ayahuasca é uma arte espiritual complexa, realizada apenas por mestres ayahuasqueiros.'
+            }
+        }
+    },
+    {
+        key: 'peyote',
+        icon: '🌵',
+        title: 'Chá de Peyote (Mescalina)',
+        subtitle: 'Uso Ritualístico Indígena Estrito',
+        description: 'Cacto sagrado usado por povos nativos para visões profundas e contato com o Divino. Seu consumo é estritamente cerimonial.',
+        criticalWarning: {
+            title: 'NÃO FAÇA OU BEBA ESTE CHÁ SEM PERMISSÃO E GUIA',
+            reasonTitle: 'Por que é extremamente perigoso?',
+            reasons: [
+                'Contém mescalina, um psicodélico poderoso que pode durar mais de 12 horas.',
+                'O uso indevido pode causar desorientação severa, pânico e problemas psicológicos duradouros.',
+                'É uma planta em risco de extinção e seu uso fora do contexto tradicional é desrespeitoso e predatório.'
+            ]
+        },
+        preparation: {
+            steps: [
+                { icon: '🌵', text: 'Botões secos do cacto Peyote' },
+                { icon: '💧', text: 'Água mineral pura' },
+                { icon: '🔥', text: 'Cozido em fogo baixo por horas, em cerimônia conduzida por um xamã autorizado pela tradição.' }
+            ],
+            tip: {
+                title: 'Planta Mestra',
+                text: 'O Peyote é considerado um espírito professor e só se revela em um contexto de profundo respeito, jejum e ritual.'
+            }
+        }
+    },
+    {
+        key: 'iboga',
+        icon: '🌳',
+        title: 'Chá/Uso da Iboga (Ibogaína)',
+        subtitle: 'Uso Ritualístico Africano para Cura Profunda',
+        description: 'Planta de poder africana usada em rituais de iniciação Bwiti para cura de vícios e morte do ego. Extremamente potente e perigosa sem guia.',
+        criticalWarning: {
+            title: 'NÃO CONSUMA IBOGA SEM UM GUIA BWITI EXPERIENTE',
+            reasonTitle: 'Por que é fatalmente perigoso?',
+            reasons: [
+                'A ibogaína tem efeitos cardiotóxicos e pode causar parada cardíaca, especialmente se houver condições pré-existentes.',
+                'A jornada pode durar mais de 24 horas, com visões intensas e confronto com verdades internas, o que exige supervisão médica e espiritual contínua.',
+                'É considerada uma das plantas de poder mais fortes do planeta; o uso recreativo é impensável e pode levar à morte.'
+            ]
+        },
+        preparation: {
+            steps: [
+                { icon: '🌳', text: 'Casca da raiz da planta Tabernanthe iboga' },
+                { icon: '🔥', text: 'Consumida ralada ou em pó durante cerimônias Bwiti, com dosagem calculada por um mestre iniciado.' }
+            ],
+            tip: {
+                title: 'Cirurgião da Alma',
+                text: 'A Iboga é um "cirurgião da alma". Procedimentos tão profundos só podem ser feitos por especialistas.'
+            }
+        }
+    },
+    {
+        key: 'soma',
+        icon: '🌕',
+        title: 'Chá de Soma (O Néctar dos Deuses)',
+        subtitle: 'Bebida Mítica e Misteriosa da Tradição Védica',
+        description: 'O Soma é uma bebida divina dos textos védicos, cuja planta original é um mistério. Representa o néctar da consciência divina. Não existe uma receita de chá como as outras.',
+        criticalWarning: {
+            title: 'O SOMA VERDADEIRO É UM ESTADO DE CONSCIÊNCIA',
+            reasonTitle: 'Não há um "chá de Soma" para fazer em casa:',
+            reasons: [
+                'A identidade botânica do Soma original se perdeu no tempo. As teorias incluem cogumelos (Amanita muscaria), Ephedra, ou uma combinação de plantas.',
+                'Qualquer tentativa de recriar a bebida original é especulativa e pode ser perigosa.',
+                'O verdadeiro Soma é invocado através de rituais, devoção e pureza de coração, não por uma receita simples.'
+            ]
+        },
+        preparation: {
+            steps: [
+                { icon: '🌕', text: 'Leite de coco, mel, açafrão, cardamomo (receita simbólica)' },
+                { icon: '🧘', text: 'Misturado em ritual de silêncio e devoção' },
+                { icon: '✨', text: 'Bebido para invocar a LUZ do Soma, não seus efeitos psicoativos.' }
+            ],
+            tip: {
+                title: 'Soma é Você',
+                text: 'O Soma, mais do que uma planta, é um estado de consciência. Ele é ativado no coração puro e na entrega ao Mistério.'
+            }
+        }
+    },
+    {
         key: 'maria-pretinha',
         icon: '⚫',
         title: 'Chá de Maria-pretinha',
